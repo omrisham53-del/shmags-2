@@ -3,15 +3,14 @@
 *Last updated: 2026-11-13 (full re-derivation after the weekly review: EcoTraders exit closed, Q4 goals set, HoTake and chess parked until laptop time, D&D and world-cup-party archived)*
 *Previous full re-derivation: 2026-10-19. Q4 goals live in `context/goals.md`.*
 
-## Priority 1: Europe trip, Portugal leg (farm volunteering near Lagos)
-The Sept 8 - ~Dec 8 trip is the main event, and the Dec 8 end date is flexible. Norway, Alta and Scotland (West Highland Way + Ben Nevis with Dad) are done, Ireland was dropped, and the Ericeira surf camp is over. Since ~2026-11-03 Omri has been volunteering on an Israeli-run farm near Lagos (bed + 2 meals a day, days off in Lagos, 2 weeks minimum, ideally a month or more). Full detail in `projects/travel/tracker.md`.
+## Priority 1: Europe/Asia trip, final leg (Thailand)
+The Sept 8 trip is now closing out. Norway, Alta, Scotland (West Highland Way + Ben Nevis with Dad), London and Portugal are all done -- the Lagos-area farm stint ended early on 2026-11-21 (bad weather) after ~2.5 weeks, followed by 4 nights in Madrid and a flight to Thailand. Omri arrived in **Pai, Thailand on 2026-11-28**, the trip's last destination, and plans to head back to **Israel in late December 2026**. Full detail in `projects/travel/tracker.md`.
 
 **Open:**
-- Whether to extend past Dec 8, and for how long.
-- Whether to add paid barista work in Lagos after or alongside the farm (needs NIF + NISS + contract; winter hiring is thin).
-- Whether to return to Israel during Q4. No decision date, by choice.
+- Exact return date to Israel in late December.
+- What, if anything, fills the remaining Thailand time before heading back.
 
-**Status:** Active, ongoing.
+**Status:** Active, winding down.
 
 ## Priority 2: Career direction clarity (Q4 Goal 1)
 The actual purpose of the trip. Decide which job roles to apply to and build a deeper understanding of the field and career path. The job search starts only after this goal is done, on a light schedule with no pressure while abroad. Prior applications are all closed (2026-07-10). The `job-tracker` skill still targets junior data analyst roles and needs a rewrite before the search restarts.

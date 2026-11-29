@@ -7,8 +7,8 @@ Running log of active applications. Found/unactioned jobs are in [tracker-archiv
 **One-off exception (2026-11-24):** Applying to two MoonActive roles (Product Economy Manager, Business Data Analyst) opportunistically despite the pause -- Omri's call, not a resumption of the broader search. CVs tailored in `C:\Users\User\Downloads\` (Product Economy Manager version primary, Business Data Analyst version secondary).
 
 ## Summary
-- Applied: 2 (MoonActive, 2026-11-24)
-- In review: 0
+- Applied: 0
+- In review: 2 (MoonActive, screening call scheduled 2026-11-29)
 - Rejected: 7
 - Paused: 1
 - Offer: 0
@@ -20,8 +20,8 @@ Running log of active applications. Found/unactioned jobs are in [tracker-archiv
 
 | Date Found | Job Title | Company | Location | Link | Fit | Status | Notes |
 |------------|-----------|---------|----------|------|-----|--------|-------|
-| 2026-11-24 | Product Economy Manager | MoonActive | Tel Aviv | | High | Applied | Primary target, confirmed applied 2026-11-24. Same family as the Game Economy Manager role rejected here in May ("looking for more experienced candidate") -- worth another shot under a different title. CV: Omri's own Canva template, edited in place (not a Claude-generated file -- see 2026-11-24 correction in decisions/log.md). Portfolio link: portfolio-2.0 (see projects/claude-code-lessons or `portfolio_location` memory). |
-| 2026-11-24 | Business Data Analyst | MoonActive | Tel Aviv | | Medium | Applied | Confirmed applied 2026-11-24 alongside the Economy Manager role. Posting asks for 2+ years analytical experience with strong SQL on large datasets -- Omri's EcoTraders stint is part-time/student and SQL is a basic skill, so this is the harder sell of the two. Same CV as above. |
+| 2026-11-24 | Product Economy Manager | MoonActive | Tel Aviv | | High | In Review | Primary target, confirmed applied 2026-11-24. Same family as the Game Economy Manager role rejected here in May ("looking for more experienced candidate") -- worth another shot under a different title. CV: Omri's own Canva template, edited in place (not a Claude-generated file -- see 2026-11-24 correction in decisions/log.md). Portfolio link: portfolio-2.0 (see projects/claude-code-lessons or `portfolio_location` memory). **MoonActive reached out; screening call scheduled 2026-11-29, 16:00 Pai (Thailand) / 11:00 Israel time.** Prep: schedule honesty (traveling, back in Israel late December, earlier than the late-January availability stated on the application), salary approach (ask their range first; fallback ₪13-16K/month), self-intro bridges EcoTraders incentive-modeling work to game economy design via the additionality-vs-deadweight framing (same question: does an incentive/offer change behavior or just subsidize what would've happened anyway). |
+| 2026-11-24 | Business Data Analyst | MoonActive | Tel Aviv | | Medium | In Review | Confirmed applied 2026-11-24 alongside the Economy Manager role. Posting asks for 2+ years analytical experience with strong SQL on large datasets -- Omri's EcoTraders stint is part-time/student and SQL is a basic skill, so this is the harder sell of the two. Same CV as above. Covered by the same MoonActive contact/call as the Economy Manager row above -- unclear if the 2026-11-29 call is about this role specifically or just the primary one. |
 | 2026-06-08 | Economic Analyst (referral) | Avishai's consulting firm | TBD | | High | Lead | Friend Avishai (from university) offered to bring Omri into his workplace, a small economics-consulting firm doing economic projects with kibbutzim. CV repositioned for the role 2026-06-08 (economics-forward, "אנליסט כלכלי" subtitle). Next: send CV / set up conversation with Avishai. |
 | 2026-05-31 | Global Share Plans Analyst | Mobileye | Jerusalem | | High | Rejected | Applied 2026-05-31. No response after 40+ days -- treated as declined by default. |
 | 2026-05-28 | Business Strategy Analyst | Realplay | Tel Aviv | | High | Rejected | Applied 2026-05-28. No response after 40+ days -- treated as declined by default. |

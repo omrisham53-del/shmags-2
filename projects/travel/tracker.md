@@ -2,7 +2,7 @@
 
 Solo backpacking trip through Northern/Western Europe, Sept 8 - ~Dec 8 2026 (~13 weeks). Doubles as the mechanism for [Career Direction Exploration](../job-search/tracker.md) -- alumni/professor conversations along the way, not a fixed job search.
 
-**Status:** Active -- **in Portugal as of 2026-10-19**. Ericeira surf camp done; as of 2026-11-03 heading to volunteer on a farm near Lagos (2+ weeks, ideally a month+). End date ~Dec 8 is now flexible. Norway, Scotland and London legs all complete.
+**Status:** Active -- **in Pai, Thailand as of 2026-11-28**. Farm volunteering near Lagos ended early (2026-11-21, bad weather) after ~2.5 weeks; 4 nights in Madrid followed, then a flight to Thailand. Pai is the trip's last destination -- Omri plans to head back to Israel in **late December 2026**. Norway, Scotland, London and Portugal legs all complete.
 **Travel style:** Solo, backpacking budget
 **Equipment:** full packing checklist in `equipment-list.md`
 
@@ -12,7 +12,9 @@ Solo backpacking trip through Northern/Western Europe, Sept 8 - ~Dec 8 2026 (~13
 
 ## Route
 
-**Norway → London → Scotland → Ireland → Portugal**
+**Norway → London → Scotland → Ireland → Portugal → Madrid → Thailand**
+
+Madrid and Thailand were never part of any prior plan -- added 2026-11-28 when Omri reported the farm ended early and the route had moved on without ever being logged here. See the Route & Dates table below.
 
 Reordered 2026-07-12 from the original Norway → Scotland → London → Ireland → Portugal after a London friends-meetup landed around Oct 8 -- see the Route & Dates table below and `decisions/log.md` (2026-07-01 for the original lock, 2026-07-12 for the reorder).
 
@@ -60,6 +62,9 @@ Surfing season (Nov-Dec) is peak Atlantic swell. Rota Vicentina Fishermen's Trai
 | Portugal (Sagres, Worldpackers) | ~~Nov 3~~ **NOT CONFIRMED -- no host replies (as of 2026-10-19)** | -- | Volunteering in exchange for accommodation. Omri applied to multiple hosts on Worldpackers and **has had no answers from any of them**. Stronger than "pending": there is no placement. **November is genuinely open and unplanned**, not waiting on a confirmation. If a placement is still wanted, this needs fresh applications, not patience. |
 | **Portugal (Algarve farm volunteering, near Lagos)** | **from ~2026-11-03** | min 2 weeks, ideally 1+ month | **Decided 2026-11-03.** Ericeira camp has ended. Volunteering on an Israeli-run farm close to Lagos. Terms (2026-11-03): bed + 2 meals/day, cannot hold a paid job at the same time, has days off in Lagos to canvass cafes. Farm is very remote, probably no usable postal address (matters for NIF). Replaces the dead Sagres Worldpackers plan and gives housing, which is the main blocker for any paid Algarve work. Trip end date is now flexible (no job waiting). Possible add-on: paid barista work in Lagos after or alongside (EU citizen via Polish passport, needs NIF + NISS + contract; winter hiring is thin). |
 | Portugal (rest -- Porto/Lisbon, Rota Vicentina) | TBD | -- | Needs to fit around the Ericeira Oct 25 anchor. Now has more room than before, since Nov 3 is no longer a commitment. |
+| **Portugal (Algarve farm, ended)** | ~2026-11-03 -- **2026-11-21** | ~2.5 weeks | **Ended early due to bad weather**, Omri's call. First reported here 2026-11-28, a week after it happened -- never logged in real time. |
+| Madrid | ~2026-11-21/22 -- ~2026-11-25/26 | 4 nights | Unplanned stop between the farm and Thailand. Not previously part of any route. |
+| **Thailand (Pai)** | arrived **2026-11-28** | last destination of the trip | Flew from Madrid. Good connection, working from cafes. Pai is where the trip ends -- Omri is heading back to **Israel in late December 2026** from here, no exact date yet. |
 
 **Route order changed 2026-09-18**, from Norway → London → Scotland → Ireland → Portugal to Norway → Scotland (with Dad) → London → Ireland → Portugal. See `decisions/log.md` (2026-09-18 entries) for why.
 

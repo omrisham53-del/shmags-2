@@ -11,7 +11,7 @@
 
 - **HoTake was not submitted.** No work happened after Oct 21 -- the Oct 22-24 build days, the Oct 23 safety submission, the Oct 24 freeze, the videos and the pitch all passed untouched, and the Oct 27 23:59 PT deadline closed with nothing entered. Confirmed by Omri 2026-11-02. The code that exists (match engine, ledger, 2 specialists, Clive, adjudicator, supervisor, polling web UI, full fallback path) is real and working locally. Per the Oct 19/21 decisions the full version was always framed as a no-deadline follow-on, so this is a reframe, not a loss: it continues as a **portfolio project with no external deadline**. Note: the Anthropic API key `hotake` expires 2026-11-20 (UTC); rotate it in the Console before the first live-LLM test.
 - **Chess learning system -- built and waiting on fuel.** M0, M1, M2, M3 and M6 all done. M4 (conversion drills) and M5 (book loop + position-pattern matcher) remain. The blocker is not code: **no rapid games since Sept 13 except one routine run ~Nov 3**, now five consecutive zero-rapid rows in the Rating Log on top of the earlier 6.5-week blackout. Parked until laptop time. HoTake is parked the same way: portfolio project, resumes once Omri has a place to work on the computer. Job search to restart on a light schedule at that point, no pressure while abroad.
-- **November is now planned (2026-11-03).** Ericeira camp is over. Omri is going to volunteer on an Israeli-run farm near Lagos, 2 weeks minimum, ideally a month or more. The ~Dec 8 trip end is flexible since there is no job waiting. Paid barista work in the Algarve is being considered as an add-on (see `decisions/log.md` 2026-11-03).
+- **Route moved on again, logged 2026-11-28, a week late.** The Lagos-area farm ended early on 2026-11-21 (bad weather), followed by 4 nights in Madrid, then a flight to Thailand -- Omri arrived in Pai on 2026-11-28. Pai is the trip's last destination; he's heading back to **Israel in late December 2026** from there. See `decisions/log.md` (2026-11-28) and `projects/travel/tracker.md`.
 - **EcoTraders exit -- DONE.** Ron's reference letter was received by email (confirmed 2026-11-13). Nothing left open.
 - **Next laptop session: deal with the Google Workspace email (added 2026-11-25).** Google Cloud notice "[Pricing Update] Changes to Google Workspace API usage limits starting Feb 2027 and new AI policies" (received 2026-11-24, unread in Gmail). Affects the `omri-gws-cli` project, i.e. the gws CLI setup. Not urgent: nothing breaks before Feb 1, 2027 (MCP enforcement for AI agents) and Apr 1, 2027 (Scaled tier billing; default is free Standard tier, so no action means no cost). To do: check usage in the Workspace API usage dashboard (likely well under Standard limits), skim the new Workspace AI Tools Addendum, and decide whether Claude's gws CLI access needs to move to the Workspace MCP server before Feb 1. Log a decision in `decisions/log.md` and a row in `projects/claude-code-lessons/tracker.md` once settled.
 - **University: DONE, degree complete.**
@@ -21,12 +21,16 @@
 
 ## Today's Completed
 
+1. **Prepped for MoonActive screening call** (scheduled 2026-11-29, 16:00 Pai/11:00 Israel) -- schedule framing, salary strategy, remote-interview logistics, and a self-intro bridging EcoTraders incentive-modeling work to game economy design via additionality-vs-deadweight. `projects/job-search/tracker.md` updated to In Review; full reasoning in `decisions/log.md`.
+2. **Reconciled the real travel route**, a week late -- farm near Lagos ended early 2026-11-21 (bad weather), Madrid (4 nights), then Thailand, arrived Pai 2026-11-28. Return to Israel now set for late December. Updated `projects/travel/tracker.md`, `context/current-priorities.md`, and `decisions/log.md`.
+
 ---
 
 ## Recent Work (November 24)
 
 1. **Applied to two MoonActive roles** (Product Economy Manager, Business Data Analyst) -- confirmed submitted. CV fixed via a plain list of text edits against Omri's real Canva-built CV (not a rebuild -- first pass wrongly rebuilt it from scratch and was rejected): Reichmann->Reichman typo, Techincal/willingnes typos, mixed British/American spelling, EcoTraders dates/past tense, distinction-track seminar paper added to the profile and Projects section. `projects/job-search/tracker.md` marked Applied.
 2. **Refreshed both of Omri's portfolios** -- portfolio-1.0 (`c:\עמרי\portfolio`, the wrong one at first) and portfolio-2.0 (the real one, a self-hosted Claude Artifact export, discovered only after Omri flagged the mix-up). Both: Student->Graduate, EcoTraders no longer reads as a current job, broken/stale links fixed, current CV swapped in. Portfolio-2.0 additionally: fixed a literal `index.html.html` filename bug that likely meant Vercel had no homepage to serve, added Ron's real signed reference letter (pulled from Gmail) as a download next to the CV, fixed two dead "Read full sheet" project links into in-page expansions, rewrote both project write-ups in plain language after Omri called the first version "gibberish" for anyone but him, and fixed a real factual error (data-center capacity: 100 MW -> 20 MW) plus an inconsistent LinkedIn URL caught proactively.
+3. **First real chess session routine since the system went live** -- 3 rapid games played (loss, win, win; rating 1191 -> 1212), then `/chess-review` (self-review questions before any engine output, per-game gap scoring in `projects/chess/study-log.md`) and the drill block (board regenerated with tonight's games prioritized, 20/20 drills now carry hand-written explanations, scored 14/20). Book block not done tonight. **Reminder for next session: read a Rozman chapter before playing, not after** -- Omri's explicit ask, flips the usual Play -> Book order for next time.
 
 ---
 
@@ -52,7 +56,7 @@
 
 ## This Week's Focus (Nov 2 onward)
 
-1. **Chess: run the full session routine for the first time.** Everything built is waiting on rapid games. Play -> self-review -> engine pass -> drill -> book, per `projects/chess/learning-system-plan.md`.
+1. **Chess: full session routine run for the first time tonight (2026-11-24)** -- play, self-review, engine pass and drill all done (see Today's Completed). Book (a Rozman chapter) still owed; do it **before** the next play session, not after.
 2. **HoTake as a portfolio project.** No deadline. Decide what "done" means now that the judging criteria are gone.
 3. **Farm volunteering near Lagos.** Confirm exact start date, length and what the farm covers (bed, meals). Decide whether to add paid barista work after.
 4. **Q4 goals.** Discuss and set them live (goals.md is still Q2-Q3 2026).

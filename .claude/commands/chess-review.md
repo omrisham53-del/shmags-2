@@ -35,7 +35,21 @@ Rules for asking them:
 
 If he skips this or says he doesn't have a guess, note that explicitly in the log rather than inventing one for him.
 
-## 3. Reveal the engine's findings, per game
+## 3. Start the drill regen the moment his answers land -- don't wait for him to ask
+
+He doesn't want to sit through a separate wait later for the drill block, so the regeneration happens now, using the dead time while he's about to read your findings in step 4, not after.
+
+As soon as his five answers are in (same turn, before or alongside writing step 4), run:
+```
+python scripts/chess/drills.py --priority-game-ids <this session's game ids, from step 1> --write
+```
+Then fill in every `explanation: null` entry it reports. For positions from tonight's games, you likely already have the multipv lines from writing step 4's findings -- reuse that work rather than re-deriving it. For older archive positions or own_null entries that need fresh context, pull a quick multipv read the same way (depth 18, 2-3 lines) and write a short, concrete explanation in the same style as the existing ones (see any `lichess_puzzle` entry for tone: 1-3 sentences, names the move, states the concrete reason, no padding). Then:
+```
+python scripts/chess/build_board.py
+```
+Do this inline in the same response that contains the review -- don't ask whether he wants to move to drills first, and don't make him wait once he does. If something blocks it (engine unavailable, a position that doesn't resolve cleanly), say so plainly rather than silently skipping it.
+
+## 4. Reveal the engine's findings, per game
 
 `review_session.py`'s output (from step 1) has, per unreviewed game: `cliffs` (single-move collapses >= 200cp, with the ply, move, cp_loss, time_spent, phase) and `decays` (a lead eroding over >= 10 plies with no single cliff -- the slow-bleed pattern, with the window's moves and their time_spent).
 
@@ -43,7 +57,7 @@ For each finding, write the natural-language explanation yourself -- don't just 
 
 cp_loss values are capped at 2000 -- a move showing exactly 2000 crossed into a decisively lost/mate position; don't read it as a precise number, just "very bad."
 
-## 4. Compare his guess to the engine's answer
+## 5. Compare his guess to the engine's answer
 
 State the gap plainly: did his guess land on the same moment the engine flagged, a different one, or nothing at all? This comparison is the actual metric this system tracks over time (`learning-system-plan.md` measurement table: "gap between his self-review guess and the engine" -- down is the goal). Don't soften it and don't oversell it either way.
 
@@ -59,11 +73,11 @@ Q1 and Q5 are not scored. They are there to anchor him and to catch his own read
 
 Call out the interesting failure explicitly when it happens: naming a move he would take back that the engine thinks was *fine*, while missing the one that actually cost 300cp, is a more useful finding than a clean miss, because it says the board-reading is active but mis-aimed.
 
-## 5. Write the study log entry
+## 6. Write the study log entry
 
 Append one dated entry to `projects/chess/study-log.md`: his guess (verbatim or close to it), the engine's findings (condensed, not the raw JSON), the gap assessment from step 4, and anything worth remembering as a pattern (e.g. "second time this week a cliff came in under 10s on the clock").
 
-## 6. Mark reviewed
+## 7. Mark reviewed
 
 ```
 python scripts/chess/review_session.py --mark-reviewed <comma-separated game ids>
