@@ -48,6 +48,7 @@ Rating progress and Improvers Club submission log.
 | 2026-11-25 | 1212 | 1871 | 781 | 3 | 3 | Rapid +9, Blitz +8 since Nov 22, Tactics unchanged -- first rapid play since Nov 4 |
 | 2026-11-28 | 1212 | 1871 | 781 | 0 | 0 | All three unchanged -- 0 games of either format since Nov 25, no play at all this window |
 | 2026-12-01 | 1182 | 1871 | 764 | 12 | 4 | Rapid -30, Blitz -17 since Nov 28, Tactics unchanged -- real volume this window (12 rapid games), first real rapid losses since the Nov 25 session, now in Pai/Thailand |
+| 2026-12-04 | 1165 | 1871 | 764 | 7 | 0 | Rapid -17 since Dec 1, Blitz/Tactics unchanged -- 7 more rapid games played, continued volume in Pai/Thailand |
 
 **Backfilled 2026-10-21** via direct chess.com archive query (Jul-Oct 2026), the same method the fixed routine now uses automatically. Confirms the laptop-access diagnosis from the 2026-10-19 decision in hard numbers: **zero rapid games played in every single window from Sept 4 through Oct 19** -- eight consecutive rows, about 6.5 weeks, with "Rapid unchanged" the only signal the old table carried. The lone rapid point gained Sept 13 (+8) came from exactly one game, not a return to volume. Blitz kept a low trickle (1-4 games per window) the whole time, which is why blitz numbers moved while rapid sat dead flat -- a pattern the old table had no way to distinguish from "playing rapid steadily and holding rating."
 
