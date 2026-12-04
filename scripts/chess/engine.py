@@ -20,8 +20,8 @@ import chess.pgn
 
 sys.path.insert(0, str(Path(__file__).parent))
 import store  # noqa: E402
+import config  # noqa: E402
 
-STOCKFISH_PATH = r"C:\Users\User\OneDrive\Documents\stockfish\stockfish-windows-x86-64-avx2.exe"
 DEPTH = 18
 THREADS = 3
 MATE_SCORE = 100000  # finite stand-in for mate scores, same convention as the retired bi-weekly routine
@@ -37,7 +37,7 @@ def pov(eval_white: int, color: str) -> int:
 
 class Engine:
     def __init__(self):
-        self.engine = chess.engine.SimpleEngine.popen_uci(STOCKFISH_PATH)
+        self.engine = chess.engine.SimpleEngine.popen_uci(config.find_stockfish())
         self.engine.configure({"Threads": THREADS})
 
     def close(self):

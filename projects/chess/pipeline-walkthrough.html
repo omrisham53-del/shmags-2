@@ -1,0 +1,400 @@
+<title>The Chess Pipeline</title>
+<style>
+  :root {
+    --bg: #f3e8d6;
+    --surface: #fbf4e6;
+    --surface-2: #efe0c4;
+    --ink: #2e2016;
+    --ink-muted: #6b5842;
+    --accent: #b8872e;
+    --accent-ink: #4a3410;
+    --good: #4b6b3f;
+    --bad: #9c4432;
+    --line: #d9c7a6;
+    --font-display: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif;
+    --font-body: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #221a12;
+      --surface: #2d2418;
+      --surface-2: #39301f;
+      --ink: #ede1cb;
+      --ink-muted: #b8a484;
+      --accent: #dba94a;
+      --accent-ink: #2a1c08;
+      --good: #84ad70;
+      --bad: #d37a63;
+      --line: #4a3c29;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #221a12;
+    --surface: #2d2418;
+    --surface-2: #39301f;
+    --ink: #ede1cb;
+    --ink-muted: #b8a484;
+    --accent: #dba94a;
+    --accent-ink: #2a1c08;
+    --good: #84ad70;
+    --bad: #d37a63;
+    --line: #4a3c29;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    line-height: 1.55;
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    display: flex;
+    justify-content: center;
+  }
+
+  main {
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+  }
+
+  h1 {
+    font-family: var(--font-display);
+    font-size: clamp(1.9rem, 5vw, 2.5rem);
+    font-weight: 600;
+    text-wrap: balance;
+    margin: 0 0 0.35rem;
+    color: var(--ink);
+  }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-ink);
+    background: var(--accent);
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 3px;
+    margin-bottom: 0.9rem;
+  }
+
+  .intro p {
+    margin: 0 0 0.9rem;
+    max-width: 38em;
+  }
+
+  .intro p:last-child { margin-bottom: 0; }
+
+  figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .diagram-frame {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.25rem 0.75rem;
+    overflow-x: auto;
+  }
+
+  svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+
+  figcaption {
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+    text-align: center;
+    max-width: 34em;
+    margin: 0 auto;
+  }
+
+  .stages {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+  }
+
+  .stage {
+    display: grid;
+    grid-template-columns: 2.4rem 1fr;
+    gap: 0.9rem;
+    align-items: start;
+  }
+
+  .stage-num {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--accent-ink);
+    background: var(--accent);
+    width: 2.4rem;
+    height: 2.4rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .stage.optional .stage-num {
+    background: transparent;
+    border: 1.5px dashed var(--ink-muted);
+    color: var(--ink-muted);
+  }
+
+  .stage h2 {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0.15rem 0 0.3rem;
+    color: var(--ink);
+  }
+
+  .stage p {
+    margin: 0;
+    color: var(--ink-muted);
+    max-width: 36em;
+  }
+
+  .stage code {
+    font-family: var(--font-mono);
+    font-size: 0.85em;
+    background: var(--surface-2);
+    padding: 0.08rem 0.35rem;
+    border-radius: 3px;
+    color: var(--ink);
+  }
+
+  .tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    padding: 0.1rem 0.45rem;
+    border-radius: 3px;
+    margin-left: 0.5rem;
+    vertical-align: 1px;
+  }
+
+  .tag.bad { background: color-mix(in srgb, var(--bad) 18%, transparent); color: var(--bad); }
+  .tag.good { background: color-mix(in srgb, var(--good) 18%, transparent); color: var(--good); }
+
+  hr {
+    border: none;
+    border-top: 1px solid var(--line);
+    margin: 0;
+  }
+
+  .closing p { margin: 0 0 0.9rem; max-width: 38em; }
+  .closing p:last-child { margin-bottom: 0; }
+  .closing strong { color: var(--ink); }
+</style>
+
+<main>
+
+  <div>
+    <span class="eyebrow">chess project &middot; how it works</span>
+    <h1>The Chess Pipeline</h1>
+  </div>
+
+  <div class="intro">
+    <p>This is the logic behind the whole chess learning system, start to finish. Seven stages, in order. Everything reads from and writes back to one shared local file &mdash; nothing talks to anything else directly.</p>
+    <p>Stages 1&ndash;4 run automatically after you play. Stage 5 happens in chat, right after a session. Stages 6&ndash;7 are the actual training. Stage 8 is optional and separate from the rest.</p>
+  </div>
+
+  <figure>
+    <div class="diagram-frame">
+      <svg viewBox="-40 0 720 900" role="img" aria-label="Flow diagram: games are pulled from chess.com into a shared local file, then the clock parser and Stockfish engine each add data to it, then two detectors find mistakes, which stay hidden until you guess what went wrong, then your worst moments become drills and full win replays, with an optional book-pattern branch off to the side, looping back to the next session.">
+
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
+          </marker>
+          <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="var(--ink-muted)"/>
+          </marker>
+        </defs>
+
+        <!-- shared store spine -->
+        <rect x="560" y="50" width="70" height="700" rx="10" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="2 3"/>
+        <text x="595" y="38" text-anchor="middle" font-size="11" fill="var(--accent)" font-family="ui-monospace, monospace">chess.db</text>
+
+        <!-- connector ticks from each script-driven stage to the spine (stage 5 is a chat step, not a script, so it has none) -->
+        <g stroke="var(--accent)" stroke-width="1.2">
+          <line x1="540" y1="66" x2="560" y2="66"/>
+          <line x1="540" y1="176" x2="560" y2="176"/>
+          <line x1="540" y1="286" x2="560" y2="286"/>
+          <line x1="540" y1="396" x2="560" y2="396"/>
+          <line x1="540" y1="616" x2="560" y2="616"/>
+          <line x1="540" y1="726" x2="560" y2="726"/>
+        </g>
+
+        <!-- main flow arrows -->
+        <g stroke="currentColor" stroke-width="1.5" fill="none" marker-end="url(#arrow)">
+          <line x1="300" y1="92" x2="300" y2="132"/>
+          <line x1="300" y1="202" x2="300" y2="242"/>
+          <line x1="300" y1="312" x2="300" y2="352"/>
+          <line x1="300" y1="422" x2="300" y2="462"/>
+          <line x1="300" y1="532" x2="300" y2="572"/>
+          <line x1="300" y1="642" x2="300" y2="682"/>
+        </g>
+        <text x="315" y="470" font-size="10" fill="var(--ink-muted)">kept hidden until you guess</text>
+        <text x="315" y="580" font-size="10" fill="var(--ink-muted)">the gap is what you're training</text>
+
+        <!-- stage boxes -->
+        <g font-family="Georgia, serif">
+          <!-- 1 -->
+          <rect x="60" y="40" width="480" height="52" rx="8" fill="var(--surface)" stroke="var(--line)"/>
+          <circle cx="90" cy="66" r="14" fill="var(--accent)"/>
+          <text x="90" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="var(--accent-ink)">1</text>
+          <text x="115" y="63" font-size="14" fill="currentColor">Pull your games</text>
+          <text x="115" y="80" font-size="10.5" fill="var(--ink-muted)" font-family="ui-monospace, monospace">chess.com public API &rarr; local file, no login</text>
+
+          <!-- 2 -->
+          <rect x="60" y="150" width="480" height="52" rx="8" fill="var(--surface)" stroke="var(--line)"/>
+          <circle cx="90" cy="176" r="14" fill="var(--accent)"/>
+          <text x="90" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="var(--accent-ink)">2</text>
+          <text x="115" y="173" font-size="14" fill="currentColor">Check the clock</text>
+          <text x="115" y="190" font-size="10.5" fill="var(--ink-muted)" font-family="ui-monospace, monospace">per-move time, patterns across every game</text>
+
+          <!-- 3 -->
+          <rect x="60" y="260" width="480" height="52" rx="8" fill="var(--surface)" stroke="var(--line)"/>
+          <circle cx="90" cy="286" r="14" fill="var(--accent)"/>
+          <text x="90" y="290" text-anchor="middle" font-size="13" font-weight="700" fill="var(--accent-ink)">3</text>
+          <text x="115" y="283" font-size="14" fill="currentColor">Grade every move</text>
+          <text x="115" y="300" font-size="10.5" fill="var(--ink-muted)" font-family="ui-monospace, monospace">local Stockfish, one grade per position</text>
+
+          <!-- 4 -->
+          <rect x="60" y="370" width="480" height="52" rx="8" fill="var(--surface)" stroke="var(--line)"/>
+          <circle cx="90" cy="396" r="14" fill="var(--bad)"/>
+          <text x="90" y="400" text-anchor="middle" font-size="13" font-weight="700" fill="var(--surface)">4</text>
+          <text x="115" y="393" font-size="14" fill="currentColor">Find real mistakes</text>
+          <text x="115" y="410" font-size="10.5" fill="var(--ink-muted)" font-family="ui-monospace, monospace">single blunders, and leads that slowly bled out</text>
+
+          <!-- 5 -->
+          <rect x="60" y="480" width="480" height="52" rx="8" fill="var(--surface)" stroke="var(--line)"/>
+          <circle cx="90" cy="506" r="14" fill="var(--accent)"/>
+          <text x="90" y="510" text-anchor="middle" font-size="13" font-weight="700" fill="var(--accent-ink)">5</text>
+          <text x="115" y="503" font-size="14" fill="currentColor">Guess, then compare</text>
+          <text x="115" y="520" font-size="10.5" fill="var(--ink-muted)" font-family="ui-monospace, monospace">your read on what went wrong, vs. the engine's</text>
+
+          <!-- 6 -->
+          <rect x="60" y="590" width="480" height="52" rx="8" fill="var(--surface)" stroke="var(--line)"/>
+          <circle cx="90" cy="616" r="14" fill="var(--good)"/>
+          <text x="90" y="620" text-anchor="middle" font-size="13" font-weight="700" fill="var(--surface)">6</text>
+          <text x="115" y="613" font-size="14" fill="currentColor">Drill your blunders</text>
+          <text x="115" y="630" font-size="10.5" fill="var(--ink-muted)" font-family="ui-monospace, monospace">cold, clocked, no hints &mdash; mixed with clean positions</text>
+
+          <!-- 7 -->
+          <rect x="60" y="700" width="480" height="52" rx="8" fill="var(--surface)" stroke="var(--line)"/>
+          <circle cx="90" cy="726" r="14" fill="var(--good)"/>
+          <text x="90" y="730" text-anchor="middle" font-size="13" font-weight="700" fill="var(--surface)">7</text>
+          <text x="115" y="723" font-size="14" fill="currentColor">Replay the win</text>
+          <text x="115" y="740" font-size="10.5" fill="var(--ink-muted)" font-family="ui-monospace, monospace">the whole conversion, not just the one right move</text>
+        </g>
+
+        <!-- optional branch -->
+        <line x1="540" y1="615" x2="605" y2="792" stroke="var(--ink-muted)" stroke-width="1.3" stroke-dasharray="3 3" marker-end="url(#arrow-muted)" fill="none"/>
+        <rect x="430" y="800" width="180" height="60" rx="8" fill="none" stroke="var(--ink-muted)" stroke-width="1.3" stroke-dasharray="3 3"/>
+        <circle cx="455" cy="820" r="12" fill="none" stroke="var(--ink-muted)" stroke-width="1.3" stroke-dasharray="2 2"/>
+        <text x="455" y="824" text-anchor="middle" font-size="11" fill="var(--ink-muted)">8</text>
+        <text x="474" y="818" font-size="12.5" fill="var(--ink-muted)">Book patterns</text>
+        <text x="474" y="834" font-size="9.5" fill="var(--ink-muted)" font-family="ui-monospace, monospace">optional, separate</text>
+        <text x="474" y="848" font-size="9.5" fill="var(--ink-muted)" font-family="ui-monospace, monospace">from the loop</text>
+
+        <!-- loop back -->
+        <path d="M 60 726 C -20 726, -20 66, 60 66" stroke="var(--ink-muted)" stroke-width="1.3" fill="none" marker-end="url(#arrow-muted)"/>
+        <text x="-16" y="400" font-size="10" fill="var(--ink-muted)" text-anchor="middle" transform="rotate(-90 -16 400)">next session</text>
+      </svg>
+    </div>
+    <figcaption>Every stage reads from and writes to one shared local file, <code>chess.db</code> &mdash; nothing passes data stage to stage directly. Stages 1&ndash;4 repeat every time you play; the loop on the left shows that.</figcaption>
+  </figure>
+
+  <hr>
+
+  <div class="stages">
+
+    <div class="stage">
+      <div class="stage-num">1</div>
+      <div>
+        <h2>Pull your games</h2>
+        <p>A script asks chess.com for every game you've played and saves it to a small file on your own computer. It's chess.com's public data &mdash; no password, no membership. Runs again each session; it only adds what's new.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="stage-num">2</div>
+      <div>
+        <h2>Check the clock</h2>
+        <p>Before anything else, it looks at how you spent your time: where you moved fast, where you moved slow, and whether that lines up with where things went wrong &mdash; across one game and across all of them.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="stage-num">3</div>
+      <div>
+        <h2>Grade every move</h2>
+        <p>Stockfish, a free chess engine running on your own machine, looks at every single position in every game and says what the best move was. That's compared to what you actually played.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="stage-num">4</div>
+      <div>
+        <h2>Find real mistakes <span class="tag bad">where it hurts</span></h2>
+        <p>Two checks run over those grades. One catches a single move that threw away a big advantage. The other catches something no one else checks for: a lead that quietly drains away over many moves, with no one blunder to point at.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="stage-num">5</div>
+      <div>
+        <h2>Guess, then compare</h2>
+        <p>Before you see any of what stage 4 found, you say what you think went wrong, in your own words. Then it's lined up against the engine's answer. That gap &mdash; not your rating &mdash; is the real thing this system is trying to shrink.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="stage-num">6</div>
+      <div>
+        <h2>Drill your blunders <span class="tag good">training</span></h2>
+        <p>Your worst moments turn into a practice board: the exact position, shown cold, on a timer, no hints. Some positions mixed in are totally fine as they are &mdash; so you can never assume a drill means something's wrong.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="stage-num">7</div>
+      <div>
+        <h2>Replay the win <span class="tag good">training</span></h2>
+        <p>Not one move this time &mdash; a whole position you once had won, replayed from scratch against a weakened engine. The skill this trains is finishing a win under real resistance, not just spotting the right move once.</p>
+      </div>
+    </div>
+
+    <div class="stage optional">
+      <div class="stage-num">8</div>
+      <div>
+        <h2>Book patterns <span class="tag">optional</span></h2>
+        <p>If you're also reading a chess book, each idea you log gets back-searched across your whole archive: every time that idea actually applied, and what you did about it. Separate from the main loop &mdash; skip it entirely if you're not reading anything.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <hr>
+
+  <div class="closing">
+    <p><strong>What repeats each session:</strong> 1 through 4 happen automatically the moment you're done playing. 5 and 6 happen right after, in chat. 7 happens whenever there's a blown win worth replaying.</p>
+    <p><strong>What's not built yet:</strong> this is the logic as it exists today, running on your own games. The manual (so someone else can set this up on their own machine) and the landing page are the next pieces, still to come.</p>
+  </div>
+
+</main>

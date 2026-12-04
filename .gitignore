@@ -5,6 +5,9 @@ node_modules/
 __pycache__/
 *.pyc
 scripts/chess/chess.db
+scripts/chess/config.json
+scripts/chess/engine/*
+!scripts/chess/engine/README.md
 scripts/chess/analysis_log.txt
 scripts/chess/lichess_db_puzzle.csv.zst
 scripts/chess/puzzles_filtered.csv

@@ -16,8 +16,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import store  # noqa: E402
+import config  # noqa: E402
 
-USERNAME = "shamgi"
+USERNAME = config.require_username()
 API_BASE = f"https://api.chess.com/pub/player/{USERNAME}"
 HEADERS = {"User-Agent": "Mozilla/5.0 (chess learning system; personal use)"}
 
@@ -92,7 +93,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--since", default=None, help="Only fetch archive months >= YYYY-MM")
     parser.add_argument("--rapid-only", action="store_true", default=True,
-                         help="Only store rapid 10+0 games (default: on)")
+                         help=f"Only store {config.TIME_CLASS} {config.TIME_CONTROL} games "
+                              f"(default: on; time class/control come from config.json)")
     args = parser.parse_args()
 
     conn = store.init_db()
@@ -111,7 +113,8 @@ def main():
             total_seen += 1
             tc = raw.get("time_class")
             by_class[tc] = by_class.get(tc, 0) + 1
-            if args.rapid_only and not (tc == "rapid" and raw.get("time_control") == "600"):
+            if args.rapid_only and not (tc == config.TIME_CLASS
+                                         and raw.get("time_control") == config.TIME_CONTROL):
                 continue
             game = extract_game(raw)
             if game is None or not game["url"]:
@@ -124,11 +127,12 @@ def main():
                 total_new += 1
 
     print(f"Scanned {len(archives)} archive months, {total_seen} total games ({dict(by_class)}).")
-    print(f"Stored {total_new} new rapid 10+0 games.")
+    print(f"Stored {total_new} new {config.TIME_CLASS} {config.TIME_CONTROL} games.")
     n = conn.execute(
-        "SELECT COUNT(*) AS n FROM games WHERE time_class='rapid' AND time_control='600'"
+        "SELECT COUNT(*) AS n FROM games WHERE time_class = ? AND time_control = ?",
+        (config.TIME_CLASS, config.TIME_CONTROL),
     ).fetchone()["n"]
-    print(f"DB now holds {n} rapid 10+0 games total.")
+    print(f"DB now holds {n} {config.TIME_CLASS} {config.TIME_CONTROL} games total.")
 
 
 if __name__ == "__main__":

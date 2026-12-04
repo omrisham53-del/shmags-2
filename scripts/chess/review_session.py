@@ -23,6 +23,7 @@ import store  # noqa: E402
 import engine as engine_mod  # noqa: E402
 from clock import parse_game_clock  # noqa: E402
 from detect import find_cliffs, find_decay_episodes, _game_trajectory  # noqa: E402
+from clock_patterns import tilt_for_game, phase_time_clustering  # noqa: E402
 
 
 def ensure_clock_and_eval(conn, game_row):
@@ -53,6 +54,8 @@ def review_pending(conn) -> list:
         traj = _game_trajectory(conn, fresh)
         cliffs = find_cliffs(traj)
         decays = find_decay_episodes(traj)
+        tilt = tilt_for_game(traj, cliffs)
+        clustering = phase_time_clustering(traj)
         results.append({
             "game_id": fresh["id"],
             "url": fresh["url"],
@@ -79,6 +82,8 @@ def review_pending(conn) -> list:
                  ]}
                 for d in decays
             ],
+            "tilt": tilt,
+            "phase_clustering": clustering,
         })
     return results
 

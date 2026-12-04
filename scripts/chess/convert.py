@@ -54,8 +54,9 @@ import chess.pgn
 sys.path.insert(0, str(Path(__file__).parent))
 
 import store
+import config
 from detect import _game_trajectory, find_cliffs, find_decay_episodes
-from engine import MATE_SCORE, STOCKFISH_PATH, fen_before_ply, pov
+from engine import MATE_SCORE, fen_before_ply, pov
 
 # Cliff-sourced positions must start at or above this my-perspective eval to
 # count as a real conversion task. Matches the "conversion rate from +300 or
@@ -106,7 +107,7 @@ def _first_own_move_at_or_after(traj, ply):
     return None
 
 
-def collect_positions(conn, time_class="rapid", time_control="600"):
+def collect_positions(conn, time_class=config.TIME_CLASS, time_control=config.TIME_CONTROL):
     """Build the candidate pool: decay peaks, cliffs from winning positions,
     and level control positions, all from his own analyzed games."""
     conversion, control = [], []
@@ -246,7 +247,7 @@ class Analyser:
     """Full-strength engine, used only for scoring. Never shown mid-attempt."""
 
     def __init__(self, depth=ANALYSIS_DEPTH):
-        self.engine = chess.engine.SimpleEngine.popen_uci(STOCKFISH_PATH)
+        self.engine = chess.engine.SimpleEngine.popen_uci(config.find_stockfish())
         self.depth = depth
 
     def score(self, board, my_color):
@@ -275,7 +276,7 @@ class Opponent:
     """Deliberately weakened engine, so conversion stays a real task."""
 
     def __init__(self, elo=DEFAULT_OPP_ELO):
-        self.engine = chess.engine.SimpleEngine.popen_uci(STOCKFISH_PATH)
+        self.engine = chess.engine.SimpleEngine.popen_uci(config.find_stockfish())
         self.elo = elo
         try:
             self.engine.configure({"UCI_LimitStrength": True, "UCI_Elo": elo})

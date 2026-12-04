@@ -22,8 +22,9 @@ import engine as engine_mod  # noqa: E402
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--since", default="2026-01-01",
-                         help="Only analyze games with end_date >= this (default: 2026-01-01, the relevant era)")
+    parser.add_argument("--since", default=None,
+                         help="Only analyze games with end_date >= this (default: your whole archive -- "
+                              "for a first run on a big archive, consider --limit instead to see results sooner)")
     parser.add_argument("--max-minutes", type=float, default=None)
     parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
@@ -31,10 +32,11 @@ def main():
     conn = store.init_db()
     pending = store.games_needing_evaluation(conn, since_date=args.since)
     total_pending = len(pending)
-    print(f"[{time.strftime('%H:%M:%S')}] {total_pending} games pending analysis (since {args.since}).",
+    since_label = args.since or "the start of your archive"
+    print(f"[{time.strftime('%H:%M:%S')}] {total_pending} games pending analysis (since {since_label}).",
           flush=True)
 
-    if args.limit:
+    if args.limit is not None:
         pending = pending[:args.limit]
 
     start = time.time()

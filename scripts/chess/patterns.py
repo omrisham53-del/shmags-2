@@ -43,6 +43,7 @@ import chess.pgn
 sys.path.insert(0, str(Path(__file__).parent))
 
 import store
+import config
 from detect import CLIFF_THRESHOLD, _game_trajectory
 
 CONCEPT_LOG = Path(__file__).resolve().parents[2] / "projects" / "chess" / "concept-log.md"
@@ -313,7 +314,7 @@ PATTERNS = {
 # Search
 # --------------------------------------------------------------------------
 
-def search(conn, pattern_name, time_class="rapid", time_control="600"):
+def search(conn, pattern_name, time_class=config.TIME_CLASS, time_control=config.TIME_CONTROL):
     spec = PATTERNS[pattern_name]
     games = [
         g for g in store.get_games(conn, time_class=time_class, time_control=time_control)

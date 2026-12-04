@@ -5,7 +5,11 @@ this -- see projects/chess/learning-system-plan.md M0.
 """
 
 import sqlite3
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import config  # noqa: E402
 
 DB_PATH = Path(__file__).parent / "chess.db"
 
@@ -122,7 +126,7 @@ def init_db():
     return conn
 
 
-def games_needing_review(conn, time_class="rapid", time_control="600"):
+def games_needing_review(conn, time_class=config.TIME_CLASS, time_control=config.TIME_CONTROL):
     """Games never through /chess-review, oldest first (review them in the order played)."""
     return conn.execute(
         """
@@ -177,7 +181,7 @@ def insert_game(conn, game: dict) -> int:
     return cur.lastrowid
 
 
-def games_needing_clock_parse(conn, time_class="rapid", time_control="600"):
+def games_needing_clock_parse(conn, time_class=config.TIME_CLASS, time_control=config.TIME_CONTROL):
     return conn.execute(
         "SELECT * FROM games WHERE clock_parsed = 0 AND time_class = ? AND time_control = ?",
         (time_class, time_control),
@@ -201,7 +205,8 @@ def replace_moves(conn, game_id: int, moves: list):
     conn.commit()
 
 
-def games_needing_evaluation(conn, time_class="rapid", time_control="600", since_date=None):
+def games_needing_evaluation(conn, time_class=config.TIME_CLASS, time_control=config.TIME_CONTROL,
+                              since_date=None):
     """Games with no evaluations rows yet, newest first. since_date is an
     inclusive 'YYYY-MM-DD' floor on games.end_date."""
     q = """

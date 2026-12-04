@@ -57,6 +57,8 @@ For each finding, write the natural-language explanation yourself -- don't just 
 
 cp_loss values are capped at 2000 -- a move showing exactly 2000 crossed into a decisively lost/mate position; don't read it as a precise number, just "very bad."
 
+Each game's output also has `tilt` (for every cliff in the game: did the next few of his own moves get faster AND worse -- `"tilt"` -- slower and held -- `"recovery"` -- or neither -- `"flat"`) and `phase_clustering` (whether his fastest moves this game piled up in one phase more than that phase's share of the game would predict, as an observed/expected ratio per phase). These are from `clock_patterns.py` -- M0's upgrade from flagging one outlier move to finding a pattern across the whole game. Narrate them the same way as cliffs: say what actually happened, not just the label. A `"tilt"` finding right after a cliff is worth calling out explicitly (e.g. "after the blunder at move 24, your next three moves averaged half your usual time and lost another 80cp combined -- that reads as rushing to fix it rather than recalculating"). A clustering ratio near 1 for every phase, or a `"recovery"` verdict, is also a real finding -- say so plainly rather than only reporting when something looks bad.
+
 ## 5. Compare his guess to the engine's answer
 
 State the gap plainly: did his guess land on the same moment the engine flagged, a different one, or nothing at all? This comparison is the actual metric this system tracks over time (`learning-system-plan.md` measurement table: "gap between his self-review guess and the engine" -- down is the goal). Don't soften it and don't oversell it either way.
@@ -67,7 +69,7 @@ Three of the five questions map onto something the engine measured, so score tho
 |---|---|---|
 | Q2, the move he would take back | the largest cliff in the game | same move, or within a move or two of it |
 | Q3, whether he thought he was winning | peak my-perspective eval | he believed he was winning and the engine agrees it was +300 or better, or he correctly sensed he never was |
-| Q4, where he moved fastest | `time_spent` on the flagged cliffs | the cliff actually did come on one of his fast moves |
+| Q4, where he moved fastest | `time_spent` on the flagged cliffs, plus `tilt`/`phase_clustering` this game | the cliff actually did come on one of his fast moves, or his named phase matches a clustering ratio meaningfully above 1 |
 
 Q1 and Q5 are not scored. They are there to anchor him and to catch his own read of what to change, which is worth logging even though no engine number corresponds to it.
 

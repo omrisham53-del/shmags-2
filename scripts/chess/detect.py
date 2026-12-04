@@ -25,6 +25,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import store  # noqa: E402
+import config  # noqa: E402
 from engine import pov  # noqa: E402
 
 CLIFF_THRESHOLD = 200       # cp_loss on a single move to count as a cliff
@@ -141,15 +142,17 @@ def find_decay_episodes(traj: list) -> list:
     return episodes
 
 
-def build_report(conn, since_date="2026-01-01") -> str:
-    all_rapid = [g for g in store.get_games(conn, "rapid", "600") if g["end_date"] >= since_date]
+def build_report(conn, since_date=None) -> str:
+    all_rapid = [g for g in store.get_games(conn, config.TIME_CLASS, config.TIME_CONTROL)
+                 if since_date is None or g["end_date"] >= since_date]
     analyzed = [g for g in all_rapid if conn.execute(
         "SELECT 1 FROM evaluations WHERE game_id = ? LIMIT 1", (g["id"],)
     ).fetchone()]
 
     lines = []
-    lines.append(f"Coverage: {len(analyzed)}/{len(all_rapid)} rapid 10+0 games analyzed "
-                 f"(since {since_date}). Re-run as more finish analyzing.\n")
+    since_label = since_date or "the start of your archive"
+    lines.append(f"Coverage: {len(analyzed)}/{len(all_rapid)} {config.TIME_CLASS} {config.TIME_CONTROL} "
+                 f"games analyzed (since {since_label}). Re-run as more finish analyzing.\n")
 
     all_cliffs = []
     all_decays = []
@@ -229,7 +232,8 @@ def build_report(conn, since_date="2026-01-01") -> str:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--since", default="2026-01-01")
+    parser.add_argument("--since", default=None,
+                         help="Only report on games with end_date >= this (default: your whole archive)")
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
 

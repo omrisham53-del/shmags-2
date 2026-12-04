@@ -45,6 +45,7 @@ import chess.engine
 
 sys.path.insert(0, str(Path(__file__).parent))
 import store  # noqa: E402
+import config  # noqa: E402
 from engine import fen_before_ply, Engine  # noqa: E402
 from detect import _game_trajectory, find_cliffs, CLIFF_THRESHOLD  # noqa: E402
 
@@ -120,7 +121,7 @@ def _split_priority(candidates, priority_game_ids, rng):
 
 def own_blunder_drills(conn, limit: int, rng: random.Random, priority_game_ids=None) -> list:
     """His own blunder positions, one move before the mistake."""
-    games = [g for g in store.get_games(conn, "rapid", "600")
+    games = [g for g in store.get_games(conn, config.TIME_CLASS, config.TIME_CONTROL)
              if conn.execute("SELECT 1 FROM evaluations WHERE game_id=? LIMIT 1", (g["id"],)).fetchone()]
     candidates = []
     for g in games:
@@ -149,7 +150,7 @@ def own_blunder_drills(conn, limit: int, rng: random.Random, priority_game_ids=N
 
 def own_null_drills(conn, limit: int, rng: random.Random, priority_game_ids=None) -> list:
     """Quiet positions from his own games -- the right answer is just not losing."""
-    games = [g for g in store.get_games(conn, "rapid", "600")
+    games = [g for g in store.get_games(conn, config.TIME_CLASS, config.TIME_CONTROL)
              if conn.execute("SELECT 1 FROM evaluations WHERE game_id=? LIMIT 1", (g["id"],)).fetchone()]
     candidates = []
     for g in games:

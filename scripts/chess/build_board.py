@@ -35,30 +35,35 @@ HTML_TEMPLATE = """<!doctype html>
 <title>Chess Drills</title>
 <style>
 :root {
-  --bg: #f5f3ee; --panel: #ffffff; --text: #1a1a1a; --muted: #6b6b6b;
-  --board-light: #eeeed2; --board-dark: #769656; --accent: #3b6ea5;
-  --correct: #2e7d32; --wrong: #c0392b; --border: #d8d4cb;
+  --bg-top: #f8f2e4; --bg-bottom: #e9ddc3; --panel: #fffcf6; --text: #2a2018; --muted: #7c6c54;
+  --board-light: #eeeed2; --board-dark: #6f9154; --accent: #8a5a2b; --accent-contrast: #ffffff;
+  --correct: #55793c; --wrong: #a3432e; --border: #ddd0b2;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --font-sans: -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #1b1b1b; --panel: #262626; --text: #ececec; --muted: #9a9a9a;
-    --board-light: #b9b9a0; --board-dark: #4d6b3a; --accent: #6ea0d8;
-    --correct: #4caf50; --wrong: #e57373; --border: #3a3a3a;
+    --bg-top: #2c2520; --bg-bottom: #18130e; --panel: #2a2319; --text: #ece1cd; --muted: #b3a284;
+    --board-light: #c3bb9c; --board-dark: #44592f; --accent: #caa05a; --accent-contrast: #241a0a;
+    --correct: #8bb86a; --wrong: #e08868; --border: #3c3326;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #1b1b1b; --panel: #262626; --text: #ececec; --muted: #9a9a9a;
-  --board-light: #b9b9a0; --board-dark: #4d6b3a; --accent: #6ea0d8;
-  --correct: #4caf50; --wrong: #e57373; --border: #3a3a3a;
+  --bg-top: #2c2520; --bg-bottom: #18130e; --panel: #2a2319; --text: #ece1cd; --muted: #b3a284;
+  --board-light: #c3bb9c; --board-dark: #44592f; --accent: #caa05a; --accent-contrast: #241a0a;
+  --correct: #8bb86a; --wrong: #e08868; --border: #3c3326;
 }
 * { box-sizing: border-box; }
-body { background: var(--bg); color: var(--text); font-family: -apple-system, Segoe UI, Roboto, sans-serif;
+body { background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+       min-height: 100vh; color: var(--text); font-family: var(--font-sans);
        display: flex; flex-direction: column; align-items: center; padding: 24px 12px; margin: 0; }
-h1 { font-size: 1.1rem; font-weight: 600; margin: 0 0 4px; }
-.sub { color: var(--muted); font-size: 0.85rem; margin-bottom: 18px; text-align: center; max-width: 520px; }
-.panel { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
-         max-width: 640px; width: 100%; }
-.status-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px;
+h1 { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 600; letter-spacing: 0.2px; margin: 0 0 4px; }
+.sub { font-family: var(--font-serif); font-style: italic; color: var(--muted); font-size: 0.92rem;
+       margin-bottom: 18px; text-align: center; max-width: 520px; }
+.panel { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+         max-width: 640px; width: 100%; box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 8px 24px rgba(0,0,0,0.05); }
+.status-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px;
+              padding-bottom: 10px; border-bottom: 1px solid var(--border);
               font-size: 0.85rem; color: var(--muted); }
 #turnIndicator { font-weight: 700; font-size: 0.95rem; color: var(--text); display: flex; align-items: center; gap: 6px; }
 #turnIndicator .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block;
@@ -73,26 +78,37 @@ h1 { font-size: 1.1rem; font-weight: 600; margin: 0 0 4px; }
 .play-area { display: flex; gap: 16px; align-items: flex-start; }
 .board-col { flex: 1; min-width: 0; }
 #board { display: grid; grid-template-columns: repeat(8, 1fr); width: 100%; aspect-ratio: 1;
-         border: 2px solid var(--border); border-radius: 6px; overflow: hidden; }
-.sq { display: flex; align-items: center; justify-content: center; font-size: clamp(20px, 6vw, 40px);
-      cursor: pointer; user-select: none; position: relative; aspect-ratio: 1; line-height: 1; }
+         border: 2px solid var(--border); border-radius: 8px; overflow: hidden;
+         box-shadow: 0 2px 10px rgba(0,0,0,0.18); }
+.sq { display: flex; align-items: center; justify-content: center;
+      cursor: pointer; user-select: none; position: relative; aspect-ratio: 1; }
 .sq.light { background: var(--board-light); }
 .sq.dark { background: var(--board-dark); }
 .sq.selected { outline: 3px solid var(--accent); outline-offset: -3px; z-index: 1; }
+.piece { font-size: clamp(20px, 6vw, 40px); line-height: 1; pointer-events: none; }
 .piece-white { color: #f7f5ef; -webkit-text-stroke: 1.3px #26251f; text-stroke: 1.3px #26251f;
                paint-order: stroke fill; }
 .piece-black { color: #1b1a17; -webkit-text-stroke: 0.6px #1b1a17; text-stroke: 0.6px #1b1a17; }
+.coord { position: absolute; font-size: 0.62rem; font-weight: 700; pointer-events: none; opacity: 0.8;
+         font-family: var(--font-sans); }
+.coord.rank-coord { top: 2px; left: 3px; }
+.coord.file-coord { bottom: 1px; right: 3px; }
+.coord.on-light { color: var(--board-dark); }
+.coord.on-dark { color: var(--board-light); }
 .button-col { display: flex; flex-direction: column; gap: 8px; width: 150px; flex-shrink: 0; }
-button { background: var(--accent); color: white; border: none; border-radius: 8px; padding: 12px 10px;
-         font-size: 0.85rem; cursor: pointer; width: 100%; }
+button { background: var(--accent); color: var(--accent-contrast); border: none; border-radius: 8px; padding: 12px 10px;
+         font-size: 0.85rem; font-weight: 600; cursor: pointer; width: 100%; transition: filter 0.1s, background 0.1s; }
+button:hover:not(:disabled) { filter: brightness(1.1); }
 button.secondary { background: transparent; color: var(--muted); border: 1px solid var(--border); }
+button.secondary:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 10%, transparent);
+                                         color: var(--text); }
 button:disabled { opacity: 0.4; cursor: default; }
 #feedback { margin-top: 12px; padding: 10px; border-radius: 8px; font-size: 0.9rem; display: none; }
 #feedback.correct { background: color-mix(in srgb, var(--correct) 15%, transparent); color: var(--correct); display: block; }
 #feedback.wrong { background: color-mix(in srgb, var(--wrong) 15%, transparent); color: var(--wrong); display: block; }
 #feedbackMove { font-weight: 600; }
 #explanation { margin-top: 8px; padding-top: 8px; border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent);
-               color: var(--text); font-size: 0.88rem; line-height: 1.45; }
+               color: var(--text); font-family: var(--font-serif); font-size: 0.95rem; line-height: 1.5; }
 #summary { display: none; text-align: center; }
 #summary table { width: 100%; margin: 12px 0; font-size: 0.9rem; }
 #summary td { padding: 4px 0; }
@@ -126,7 +142,7 @@ button:disabled { opacity: 0.4; cursor: default; }
     </div>
   </div>
   <div id="summary">
-    <h2 style="margin:0 0 8px;font-size:1rem;">Session done</h2>
+    <h2 style="margin:0 0 8px;font-size:1.2rem;font-family:var(--font-serif);">Session done</h2>
     <table id="summaryTable"></table>
     <button id="restartBtn">Run again</button>
   </div>
@@ -177,6 +193,8 @@ function renderGrid(grid) {
   boardEl.innerHTML = "";
   const ranks = boardOrientation === "w" ? [8,7,6,5,4,3,2,1] : [1,2,3,4,5,6,7,8];
   const fileOrder = boardOrientation === "w" ? files.split("") : files.split("").reverse();
+  const bottomRank = ranks[ranks.length - 1];
+  const leftFile = fileOrder[0];
   for (const rank of ranks) {
     for (const file of fileOrder) {
       const sq = file + rank;
@@ -186,8 +204,22 @@ function renderGrid(grid) {
       div.dataset.sq = sq;
       const piece = grid[sq];
       if (piece) {
-        div.textContent = PIECE_UNICODE[piece] || "";
-        div.classList.add(piece === piece.toUpperCase() ? "piece-white" : "piece-black");
+        const pieceSpan = document.createElement("span");
+        pieceSpan.className = "piece " + (piece === piece.toUpperCase() ? "piece-white" : "piece-black");
+        pieceSpan.textContent = PIECE_UNICODE[piece] || "";
+        div.appendChild(pieceSpan);
+      }
+      if (rank === bottomRank) {
+        const fLabel = document.createElement("span");
+        fLabel.className = "coord file-coord " + (isLight ? "on-light" : "on-dark");
+        fLabel.textContent = file;
+        div.appendChild(fLabel);
+      }
+      if (file === leftFile) {
+        const rLabel = document.createElement("span");
+        rLabel.className = "coord rank-coord " + (isLight ? "on-light" : "on-dark");
+        rLabel.textContent = rank;
+        div.appendChild(rLabel);
       }
       div.addEventListener("click", onSquareClick);
       boardEl.appendChild(div);
@@ -240,13 +272,104 @@ function applyMove(grid, uci) {
 
 const PIECE_UNICODE = __PIECE_UNICODE_JSON__;
 
+function pieceColor(p) { return p === p.toUpperCase() ? "w" : "b"; }
+function sqName(file, rank) { return "abcdefgh"[file] + rank; }
+
+// Pseudo-legal destinations only -- used to decide whether a second click is a
+// real move attempt or just a mis-click that should cancel the selection, not
+// to grade the answer (grading still just compares the committed uci against
+// the drill's correct/acceptable list, same as before). Deliberately loose:
+// no check-legality, no verification of castling rights/rook presence --
+// erring toward "let it through as a commit" rather than wrongly canceling a
+// move that was actually intended.
+function pseudoLegalTargets(grid, fromSq) {
+  const piece = grid[fromSq];
+  if (!piece) return [];
+  const color = pieceColor(piece);
+  const type = piece.toLowerCase();
+  const files = "abcdefgh";
+  const file = files.indexOf(fromSq[0]);
+  const rank = parseInt(fromSq[1], 10);
+  const targets = [];
+  const inBounds = (f, r) => f >= 0 && f <= 7 && r >= 1 && r <= 8;
+  const addStep = (f, r) => {
+    if (!inBounds(f, r)) return;
+    const occ = grid[sqName(f, r)];
+    if (!occ || pieceColor(occ) !== color) targets.push(sqName(f, r));
+  };
+  const addSlide = (dirs) => {
+    for (const [df, dr] of dirs) {
+      let f = file, r = rank;
+      while (true) {
+        f += df; r += dr;
+        if (!inBounds(f, r)) break;
+        const sq = sqName(f, r);
+        const occ = grid[sq];
+        if (!occ) { targets.push(sq); continue; }
+        if (pieceColor(occ) !== color) targets.push(sq);
+        break;
+      }
+    }
+  };
+  if (type === "n") {
+    [[1,2],[2,1],[2,-1],[1,-2],[-1,-2],[-2,-1],[-2,1],[-1,2]].forEach(([df, dr]) => addStep(file + df, rank + dr));
+  } else if (type === "k") {
+    for (let df = -1; df <= 1; df++) for (let dr = -1; dr <= 1; dr++) { if (df || dr) addStep(file + df, rank + dr); }
+    if ((color === "w" && fromSq === "e1") || (color === "b" && fromSq === "e8")) {
+      if (inBounds(file + 2, rank)) targets.push(sqName(file + 2, rank));
+      if (inBounds(file - 2, rank)) targets.push(sqName(file - 2, rank));
+    }
+  } else if (type === "b") {
+    addSlide([[1,1],[1,-1],[-1,1],[-1,-1]]);
+  } else if (type === "r") {
+    addSlide([[1,0],[-1,0],[0,1],[0,-1]]);
+  } else if (type === "q") {
+    addSlide([[1,1],[1,-1],[-1,1],[-1,-1],[1,0],[-1,0],[0,1],[0,-1]]);
+  } else if (type === "p") {
+    const dir = color === "w" ? 1 : -1;
+    const startRank = color === "w" ? 2 : 7;
+    if (inBounds(file, rank + dir) && !grid[sqName(file, rank + dir)]) {
+      targets.push(sqName(file, rank + dir));
+      if (rank === startRank && !grid[sqName(file, rank + 2 * dir)]) targets.push(sqName(file, rank + 2 * dir));
+    }
+    [file - 1, file + 1].forEach(f => {
+      if (!inBounds(f, rank + dir)) return;
+      const sq = sqName(f, rank + dir);
+      const occ = grid[sq];
+      if (occ && pieceColor(occ) !== color) targets.push(sq);
+      else if (!occ && rank === (color === "w" ? 5 : 4)) targets.push(sq); // en passant, approximated
+    });
+  }
+  return targets;
+}
+
 function onSquareClick(e) {
   if (committed) return;
   const sq = e.currentTarget.dataset.sq;
+  const occupant = currentGrid[sq];
   if (!selected) {
-    if (!e.currentTarget.textContent) return; // clicked an empty square first
+    if (!occupant || pieceColor(occupant) !== boardOrientation) return; // empty square, or not your piece to move
     selected = sq;
     e.currentTarget.classList.add("selected");
+    return;
+  }
+  if (sq === selected) {
+    // clicking the same piece again cancels the selection
+    e.currentTarget.classList.remove("selected");
+    selected = null;
+    return;
+  }
+  if (occupant && pieceColor(occupant) === boardOrientation) {
+    // clicked a different piece of your own -- switch the selection, don't attempt a move
+    document.querySelectorAll(".sq.selected").forEach(el => el.classList.remove("selected"));
+    selected = sq;
+    e.currentTarget.classList.add("selected");
+    return;
+  }
+  if (!pseudoLegalTargets(currentGrid, selected).includes(sq)) {
+    // not a square this piece could plausibly reach -- a cancel, not a wrong answer
+    document.querySelectorAll(".sq.selected").forEach(el => el.classList.remove("selected"));
+    selected = null;
     return;
   }
   const from = selected;
@@ -299,7 +422,9 @@ function showFeedback(isRight, drill, skipped, isPrimary) {
     ? `<div id="explanation">${drill.explanation}</div>`
     : "";
   fb.innerHTML = `<span id="feedbackMove">${headline}</span>${timeTag}${explanationHtml}`;
-  document.getElementById("nextBtn").disabled = false;
+  const nextBtn = document.getElementById("nextBtn");
+  nextBtn.disabled = false;
+  nextBtn.textContent = (idx + 1 >= order.length) ? "Finish drills" : "Next drill";
   document.getElementById("skipBtn").disabled = true;
 }
 
@@ -325,6 +450,7 @@ function loadDrill() {
   document.getElementById("feedback").className = "";
   document.getElementById("feedback").textContent = "";
   document.getElementById("nextBtn").disabled = true;
+  document.getElementById("nextBtn").textContent = "Next drill";
   document.getElementById("skipBtn").disabled = false;
   document.getElementById("targetLabel").textContent = `target ${DRILL_SECONDS}s`;
   document.getElementById("counter").textContent = `Drill ${idx + 1} / ${order.length}`;

@@ -411,6 +411,30 @@ Row colors are HTML, so they only render as color in **VS Code Markdown Preview*
 <td>Decide whether the memory step should be removed from the cloud path of both commands or mirrored into a repo folder.</td>
 </tr>
 
+<tr style="background-color:#eaeaea;"> <!-- Not Started -->
+<td>2026-12-04</td>
+<td>Subagents launched on Fable (<code>model: "fable"</code> on the Agent tool) fail immediately with an API error, "You're out of usage credits", even when the plan's own usage bars show plenty of headroom. Fable appears to bill against the separate "Usage credits" pay-as-you-go balance in Settings &rarr; Usage, not the flat-rate plan allowance. Retrying does not help.</td>
+<td>Harness quirk</td>
+<td><strong>Not Started</strong></td>
+<td>Hit while trying to delegate the Blunderbook landing-page design pass; the agent died before doing any work and the pass was done on Opus in-session instead. Open decision for Omri: whether to load usage credits if he wants Fable available. Saved as the <code>fable_separate_credits</code> memory so it is not rediscovered the hard way.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-04</td>
+<td>For parallelising work, background subagents are the low-risk middle ground, not multiple simultaneous chat sessions. Separate sessions on <em>different</em> projects are safe; two live sessions editing the <em>same</em> files risk overwriting each other and creating git conflicts (this repo already has a documented history of cross-session sync failures). A background Agent call keeps one conversation authoritative while work proceeds in parallel, and takes an optional <code>model</code> parameter so a single task can run on a different model than the main session.</td>
+<td>Habit-workflow</td>
+<td><strong>Done</strong></td>
+<td>Omri asked directly about running parallel sessions to stop waiting. Used successfully this session to draft the setup manual in the background while the questionnaire design was discussed in the foreground.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-04</td>
+<td>Validate the <em>approach</em> with the user before delegating a large deliverable to a background agent. A delegated agent will faithfully execute a brief that is itself built on an unvalidated assumption, and the whole output then gets discarded on the first review.</td>
+<td>Habit-workflow</td>
+<td><strong>Done</strong></td>
+<td>A background agent wrote an accurate, well-researched 230-line setup manual that was deleted wholesale minutes later: on review Omri rejected the underlying install flow (git clone, hand-edited JSON) as too complicated, which changed every step. The fix was a product change (an <code>engine/</code> folder plus an interactive <code>setup_wizard.py</code>), not a writing change. Cheap to have asked first.</td>
+</tr>
+
 </tbody>
 </table>
 

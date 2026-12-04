@@ -24,10 +24,13 @@ import chess
 import chess.pgn
 
 sys.path.insert(0, str(Path(__file__).parent))
+import config  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).parent))
 import store  # noqa: E402
 
 CLK_RE = re.compile(r"\[%clk (\d+):(\d+):(\d+(?:\.\d+)?)\]")
-STARTING_CLOCK = 600.0  # seconds, 10+0
+STARTING_CLOCK = config.BASE_SECONDS or 600.0  # from config's time control; 600 only as a last-resort fallback
 
 
 def parse_clock(comment: str):
@@ -109,7 +112,7 @@ def parse_pending(conn):
 
 
 def build_report(conn) -> str:
-    games = store.get_games(conn, time_class="rapid", time_control="600")
+    games = store.get_games(conn, time_class=config.TIME_CLASS, time_control=config.TIME_CONTROL)
     games = [g for g in games if g["clock_parsed"]]
 
     lines = []
