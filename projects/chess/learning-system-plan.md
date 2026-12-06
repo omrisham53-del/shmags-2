@@ -290,3 +290,71 @@ from that evidence alone, applied, board rebuilt, three distinct strings grep-co
 HTML. Edge paths checked too: explanations survive a `drills.py --write` rebuild (11 carried over,
 0 missing), the all-explained case no-ops cleanly, and a stale key reports itself as unmatched
 rather than failing silently.
+
+### M1 extended: three new detectors, and one dropped (2026-12-06)
+
+`detect.py` had only ever looked at the player's own moves. The opponent's `cp_loss` has been
+stored since M1 and was never read once, which is half the information in the table.
+
+**Unpunished gifts.** Opponent mistakes of 200cp or more that genuinely handed something over,
+and whether the advantage survived the next two of the player's own moves. Skips gifts arriving
+in an already-decided position, since being handed more when you are six pawns up is not a
+conversion test. First run: 171 gifts across 74 games, 70% held, **30% given straight back**. A
+detail worth keeping: mean time spent on the reply is 13.2s when the advantage is lost against
+10.2s when it is kept, so this is not simple haste.
+
+**Cliff origin split.** Of all cliffs, how many squandered a position that was already winning
+(94, 33%), came from roughly level (117, 41%), or made an already-lost position worse (73, 26%).
+
+**Blunder rate by opponent accuracy.** Every one of the player's moves, bucketed by how accurate
+the opponent's immediately preceding move was. This is the direct test of the root cause stated
+on 2026-10-19, "thinking about my opponent's possible move under the time pressure", which
+predicts mistakes clustering when the opponent plays *well*.
+
+| Their previous move | His moves | His blunders | His blunder rate | Mean cp_loss |
+|---|---:|---:|---:|---:|
+| accurate (<= 20cp) | 1,379 | 110 | 8.0% | 83.9 |
+| loose (21-199cp) | 790 | 85 | 10.8% | 90.1 |
+| a real mistake (>= 200cp) | 283 | 89 | **31.4%** | 318.2 |
+
+Monotonic, large samples, a 3.9x spread, and **the opposite of the hypothesis**. The most
+dangerous moment is the move right after the opponent slips, not when they are pressing. This
+corroborates the gifts finding from the other direction and yields one concrete habit: when the
+opponent errs, slow down rather than speed up. The 2026-10-19 root-cause framing should be
+treated as superseded by this, not merely unconfirmed.
+
+**Blunder rate by move type**, from a board replay (tags overlap deliberately; "quiet" is the
+complement): check 13.6% (n=213), quiet 12.2% (n=1,704), capture 8.8% (n=593), recapture 3.4%
+(n=232), promotion 0% (n=10). So forcing-line miscalculation is not the problem. Quiet-position
+drift is, and checks are the single worst category, which reads as over-eager forcing play.
+
+#### Dropped: a "missed wins" detector, and why it cannot exist
+
+Proposed as "the engine's best move was winning but the move played kept the game level",
+pitched as structurally invisible to the cliff detector. It returned zero results across 74
+games, and the reason is a real property of engine evaluations worth recording permanently:
+
+**The evaluation before a move already assumes the mover then plays the best move available.**
+Measured across 2,419 real moves, `(eval reached + cp_loss) - (eval before)` has a median of
+exactly 0.0cp. So a win being available while the position reads as level is impossible by
+construction, and the filter contradicted itself.
+
+The salvageable reading, "a winning position that stopped being winning", was tested too: 50
+instances, of which **100% were already reported as cliffs**. Shipping it would have duplicated
+an existing section. Replaced with the cliff origin split above, which asks the useful question
+underneath off the same data.
+
+The first version of the reaction detector failed identically. It defined a strong opponent move
+as engine-best AND shifting the eval by 75cp, but an engine-best opponent move shifts the eval a
+median of 0cp for the same reason, so the filter selected depth noise: 26 qualifying moves in 74
+games and an unusable 24-move sample. Rewritten around opponent accuracy bands rather than tuned.
+
+A third bug surfaced the same way: mate scores arrive as raw centipawns near 100000 (mate in 3
+reads as 99997) and `_game_trajectory` only substitutes its sentinel when `is_mate` is set, so
+one mate score turned a 200cp gift into a 99,913cp one. Fixed with an explicit `_clamp_eval()`
+at +/-2000, matching the clamp `cp_loss` already carried.
+
+All three bugs were caught by running the detectors against the real archive and distrusting
+implausible output, not by reading the code. `_game_trajectory` gained `opp_cp_loss` and
+`is_best_move` additively, since six modules consume it with the existing my-moves-only meaning
+for `cp_loss`.
