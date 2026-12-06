@@ -1,6 +1,6 @@
 # Claude Code Lessons Tracker
 
-**Last Updated:** November 24, 2026
+**Last Updated:** December 6, 2026
 
 Backlog of lessons/ideas from the 6-hour Claude Code manual, plus meta-lessons that surface organically during regular work sessions (auto-fed by `/save-context`). Add new rows as lessons come up; work them in any order across sessions.
 
@@ -21,6 +21,38 @@ Row colors are HTML, so they only render as color in **VS Code Markdown Preview*
 </tr>
 </thead>
 <tbody>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-06</td>
+<td>Dry-run the documented first-time-user path literally. Reading the code cannot find this class of bug</td>
+<td>Standing practice before shipping anything other people install</td>
+<td><strong>Done</strong></td>
+<td>Running the chess pipeline as a stranger would (clean <code>git archive</code> copy outside the repo, a different chess.com account, driven through the wizard) found five real bugs that nine sessions of reading and refactoring had all missed. The worst: <code>run_session.py</code> never called <code>clock.py</code>, so a new user got zero rows in the <code>moves</code> table and the entire clock-analysis stage silently produced nothing, for a feature the landing page sells as core. Second time this project has proved the point, after the 2026-12-04 <code>--limit 0</code> bug surfaced the same way. The pattern is to simulate the documented path literally, not an expert's shortcut through it.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-06</td>
+<td>A docstring referencing a file that does not exist is a real signal, not a typo</td>
+<td>Grep for referenced-but-absent filenames when auditing for shipping readiness</td>
+<td><strong>Done</strong></td>
+<td><code>drills.py</code> said "see <code>explain_drills.py</code>" and that file had never been created. The code documented an automation nobody had built, and the gap stayed invisible for weeks because a manual workaround (me writing the explanations in-session) hid it. Omri assumed the automation existed, reasonably, because the output did.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-06</td>
+<td>Quoted bash heredocs are not literal in this Git Bash setup</td>
+<td>Use the Write tool for patch scripts, not <code>python - &lt;&lt;'PY'</code></td>
+<td><strong>Done</strong></td>
+<td>A <code>\n</code> written inside <code>&lt;&lt;'PY'</code> reaches Python as a real newline, so patch scripts both corrupt what they write (unterminated string literals) and fail to match what they read, with no useful error in either direction. Apostrophes in prose content break them outright. Cost real time this session before the cause was identified. Saved as the <code>windows_bash_heredoc_escapes</code> memory, which also records that <code>scripts/chess/</code> is CRLF while newer files are LF.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-06</td>
+<td>When the user asks you to explain a question you posed, the question was probably framed from your model rather than theirs</td>
+<td>Answer the mechanism first, then build</td>
+<td><strong>Done</strong></td>
+<td>Omri was given a three-option choice about drill explanations and replied asking me to explain the question, stating his own assumption: that I generate them from Stockfish analysis. That assumption was half right in the half that mattered (they are engine-grounded, but no code produced them). Explaining the real mechanism collapsed an ambiguous multiple-choice into one clear build, which he had effectively already specified. A question that needs explaining is a signal the options came from my framing, not his.</td>
+</tr>
 
 <tr style="background-color:#d4f4dd;"> <!-- Done -->
 <td>2026-11-24</td>
