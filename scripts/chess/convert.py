@@ -1,12 +1,13 @@
 """
-M4 conversion drills: replay his own blown winning positions against a live
-local Stockfish, from his own side, repeatedly. See
+M4 conversion drills: replay your own blown winning positions against a live
+local Stockfish, from your own side, repeatedly. See
 projects/chess/learning-system-plan.md M4.
 
-Gated on M0's verdict and cleared by it: the clock analysis found plenty of
-clock left on reaching the endgame (~381s in wins, ~327s in losses), so the
-slow-dissolve failure mode is a technique problem, not a pacing one. That is
-what makes replaying the positions the right intervention.
+Gated on M0's verdict: if the clock analysis shows plenty of time left on
+reaching the endgame, the slow-dissolve failure mode is a technique problem
+rather than a pacing one, and replaying the positions is the right
+intervention. (On the archive this was first built against, it was: ~381s
+remaining in wins, ~327s in losses.)
 
 Terminal rather than browser because it needs a live engine on every move.
 
@@ -16,9 +17,9 @@ Rule 2 ("never state that a win exists") is in direct tension with the very
 idea of a conversion drill, since "convert this" announces the win by
 construction. Resolved the same way M3 resolved it, by mixing rather than by
 weakening the rule: control positions that are NOT winning are dealt into the
-same session (roughly level positions from his own games), and the evaluation
-is never shown while he is playing. He therefore cannot assume a position is
-winning just because it came up in a conversion drill, which is the whole
+same session (roughly level positions from your own games), and the evaluation
+is never shown while you are playing. You therefore cannot assume a position
+is winning just because it came up in a conversion drill, which is the whole
 point. A session of nothing but genuine +300 positions would train exactly
 the "a win is here, go find it" reflex these rules exist to prevent.
 
@@ -26,13 +27,13 @@ Rule 1 (commit before explain) is why no eval, no best move and no cp_loss
 appear until the attempt is over.
 
 Rule 4 (harder than the game, not easier) is why the opponent defaults to
-1400 Elo rather than his opponents' real ~1200: enough to punish sloppiness,
+1400 Elo, typically above the level actually faced: enough to punish sloppiness,
 while nowhere near full strength. A full-strength Stockfish would make many
 genuinely won positions unwinnable in practice and teach nothing.
 
 The clock is a stopwatch with a soft target, never a cutoff, following the
 2026-10-21 decision that replaced the drill board's forced clock. Time is
-measured and reported; it never ends an attempt out from under him.
+measured and reported; it never ends an attempt out from under you.
 
 Usage:
     python scripts/chess/convert.py                 # a 5-position session
@@ -100,7 +101,7 @@ VERDICT_CONVERTED_EVAL = 1000  # at or above this, won by any reasonable standar
 # --------------------------------------------------------------------------
 
 def _first_own_move_at_or_after(traj, ply):
-    """The first of his own moves at or after `ply`, so he is the one to move."""
+    """The first of your own moves at or after `ply`, so you are the one to move."""
     for row in traj:
         if row["ply"] >= ply and row["is_mine"]:
             return row["ply"]
@@ -109,7 +110,7 @@ def _first_own_move_at_or_after(traj, ply):
 
 def collect_positions(conn, time_class=config.TIME_CLASS, time_control=config.TIME_CONTROL):
     """Build the candidate pool: decay peaks, cliffs from winning positions,
-    and level control positions, all from his own analyzed games."""
+    and level control positions, all from your own analyzed games."""
     conversion, control = [], []
 
     games = [
@@ -124,7 +125,7 @@ def collect_positions(conn, time_class=config.TIME_CLASS, time_control=config.TI
 
         per_game = 0
 
-        # 1. Decay-episode peaks: he was winning and let it slide over many moves.
+        # 1. Decay-episode peaks: you were winning and let it slide over many moves.
         #    Rare in practice (see DECAY_MIN_EVAL), but they are the purest form
         #    of the failure mode, so they get first claim on the per-game budget.
         for ep in find_decay_episodes(traj):
@@ -146,7 +147,7 @@ def collect_positions(conn, time_class=config.TIME_CLASS, time_control=config.TI
                 per_game += 1
 
         # 2. Cliffs that happened while winning: the position just before the
-        #    collapse is a conversion task he demonstrably failed once already.
+        #    collapse is a conversion task you demonstrably failed once already.
         for c in find_cliffs(traj):
             if per_game >= MAX_POSITIONS_PER_GAME:
                 break
@@ -323,7 +324,7 @@ def verdict_for(start_eval, final_eval, board, my_color):
 
 
 def run_attempt(pos, attempt_index, analyser, opponent, my_color, max_moves):
-    """Play one attempt. Returns a result dict, or None if he quit the session."""
+    """Play one attempt. Returns a result dict, or None if the session was quit."""
     board = chess.Board(pos["fen"])
     mine_is_white = (my_color == "white")
     start_eval = analyser.score(board, my_color)
@@ -391,7 +392,7 @@ def run_attempt(pos, attempt_index, analyser, opponent, my_color, max_moves):
     if resigned and my_moves == 0:
         # Declining to play a position is not the same as losing it. Scoring
         # this as "lost" would quietly poison the conversion-rate metric with
-        # positions he never actually attempted.
+        # positions never actually attempted.
         verdict = "skipped"
         final_eval = start_eval
     elif resigned:

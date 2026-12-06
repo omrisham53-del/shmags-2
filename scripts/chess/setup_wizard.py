@@ -19,6 +19,7 @@ CONFIG_PATH = HERE / "config.json"
 
 def ask(prompt, default=None, required=False):
     suffix = f" [{default}]" if default is not None else ""
+    sys.stdout.flush()
     while True:
         answer = input(f"{prompt}{suffix}: ").strip()
         if answer:
@@ -66,7 +67,8 @@ def main():
     print("\nInstalling two small helper packages this needs (this is normal, just a moment)...")
     try:
         subprocess.run(
-            [sys.executable, "-m", "pip", "install", "-q", "-r", str(HERE / "requirements.txt")],
+            [sys.executable, "-m", "pip", "install", "-q", "--disable-pip-version-check",
+             "-r", str(HERE / "requirements.txt")],
             check=True,
         )
         print("Done.")
@@ -87,12 +89,23 @@ def main():
         print("\nYou can still finish setup -- just drop the Stockfish program into the")
         print("engine/ folder (next to this script) before running anything else.")
 
+    print("\nOne optional extra. Alongside drills built from your own games, this can")
+    print("mix in tactics puzzles matched to your rating, so you can never assume a")
+    print("drill has a win in it. That needs a one-time download from Lichess's free")
+    print("puzzle database -- about 300 MB, filtered down and then deleted.")
+    print("You can skip it now and run sync_puzzles.py any time later.")
+    want_puzzles = ask("Download the puzzle database now?", default="y")
+    if want_puzzles.lower() in ("y", "yes"):
+        sys.stdout.flush()
+        subprocess.run([sys.executable, str(HERE / "sync_puzzles.py")])
+
     print("\n" + "=" * 62)
     print("  You're set up.")
     print("=" * 62)
 
     run_now = ask("\nWant me to pull your games and run a quick first analysis now?", default="y")
     if run_now.lower() in ("y", "yes"):
+        sys.stdout.flush()
         subprocess.run([sys.executable, str(HERE / "run_session.py")])
     else:
         print("\nNo problem -- whenever you're ready, double-click update.bat / update.command,")

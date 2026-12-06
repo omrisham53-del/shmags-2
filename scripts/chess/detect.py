@@ -242,7 +242,7 @@ def main():
     print(report)
 
     if args.write:
-        out = Path(__file__).parent.parent.parent / "projects" / "chess" / "engine-analysis-report.md"
+        out = config.output_path("engine-analysis-report.md")
         out.write_text(
             "# M1 Engine Analysis: Cliffs, Decay, and the Clock Join\n\n"
             f"**Last refreshed:** see coverage line below.\n\n{report}\n",

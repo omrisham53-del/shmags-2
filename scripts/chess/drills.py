@@ -4,8 +4,8 @@ together. See projects/chess/learning-system-plan.md M3.
 
 The mixing is the mechanism, not a convenience (rule 2 and 3 of the four
 hard training rules): every Lichess puzzle is by construction solvable,
-which would itself be a hint. Interleaving them with his own null positions
--- where the right answer is just not losing -- means he can never assume a
+which would itself be a hint. Interleaving them with your own null positions
+-- where the right answer is just not losing -- means you can never assume a
 win exists just because a drill showed up.
 
 Known v1 limitation: null-position and puzzle drills accept only the
@@ -120,7 +120,7 @@ def _split_priority(candidates, priority_game_ids, rng):
 
 
 def own_blunder_drills(conn, limit: int, rng: random.Random, priority_game_ids=None) -> list:
-    """His own blunder positions, one move before the mistake."""
+    """Your own blunder positions, one move before the mistake."""
     games = [g for g in store.get_games(conn, config.TIME_CLASS, config.TIME_CONTROL)
              if conn.execute("SELECT 1 FROM evaluations WHERE game_id=? LIMIT 1", (g["id"],)).fetchone()]
     candidates = []
@@ -149,7 +149,7 @@ def own_blunder_drills(conn, limit: int, rng: random.Random, priority_game_ids=N
 
 
 def own_null_drills(conn, limit: int, rng: random.Random, priority_game_ids=None) -> list:
-    """Quiet positions from his own games -- the right answer is just not losing."""
+    """Quiet positions from your own games -- the right answer is just not losing."""
     games = [g for g in store.get_games(conn, config.TIME_CLASS, config.TIME_CONTROL)
              if conn.execute("SELECT 1 FROM evaluations WHERE game_id=? LIMIT 1", (g["id"],)).fetchone()]
     candidates = []
@@ -185,7 +185,9 @@ def own_null_drills(conn, limit: int, rng: random.Random, priority_game_ids=None
 
 def lichess_puzzle_drills(limit: int, rng: random.Random) -> list:
     if not PUZZLES_PATH.exists():
-        print(f"WARNING: {PUZZLES_PATH} not found -- run sync_puzzles.py first. Skipping this source.")
+        print("No puzzle pool found, so this set is built purely from your own games. "
+              "That works fine -- run sync_puzzles.py if you also want rating-matched "
+              "tactics puzzles mixed in.")
         return []
     with open(PUZZLES_PATH, encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
@@ -271,7 +273,7 @@ def main():
     print(f"Built {len(drills)} drills: {by_source}")
 
     if args.write:
-        out = Path(__file__).parent.parent.parent / "projects" / "chess" / "drill-set.json"
+        out = config.output_path("drill-set.json")
         # Carry over hand-written explanations from the existing file, keyed by
         # (fen, correct_move_uci) -- not by id, since id is just array position and
         # shifts on every rebuild. Explanations are a manual, out-of-band patch step

@@ -3,8 +3,8 @@ Parse chess.com's [%clk ] PGN annotations into per-move time spent, bucket by
 game phase, and report on real clock-usage patterns. See
 projects/chess/learning-system-plan.md M0.
 
-The hypothesis this exists to test: if Omri burns most of his clock in the
-opening/early middlegame and reaches endgames with little time left, failure
+The hypothesis this exists to test: if you burn most of your clock in the
+opening/early middlegame and reach endgames with little time left, failure
 mode 2 (slow failure to capitalize on a lead) is a time-allocation problem,
 not an endgame-knowledge problem -- which would reshape or remove M4.
 

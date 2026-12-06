@@ -7,7 +7,8 @@ nothing downstream should hardcode a username, "rapid"/"600", or a path.
 Reads scripts/chess/config.json (gitignored, personal -- copy
 config.example.json and fill it in) with env-var overrides on top, for
 quick one-off testing without touching the file:
-    CHESS_USERNAME, CHESS_TIME_CLASS, CHESS_TIME_CONTROL, STOCKFISH_PATH
+    CHESS_USERNAME, CHESS_TIME_CLASS, CHESS_TIME_CONTROL, STOCKFISH_PATH,
+    CHESS_OUTPUT_DIR
 """
 
 import json
@@ -23,6 +24,7 @@ _DEFAULTS = {
     "time_class": "rapid",
     "time_control": "600",
     "stockfish_path": None,
+    "output_dir": None,
 }
 
 
@@ -35,6 +37,7 @@ def _load():
     cfg["time_class"] = os.environ.get("CHESS_TIME_CLASS", cfg["time_class"])
     cfg["time_control"] = os.environ.get("CHESS_TIME_CONTROL", cfg["time_control"])
     cfg["stockfish_path"] = os.environ.get("STOCKFISH_PATH", cfg["stockfish_path"])
+    cfg["output_dir"] = os.environ.get("CHESS_OUTPUT_DIR", cfg["output_dir"])
     return cfg
 
 
@@ -64,6 +67,33 @@ def _parse_time_control():
 
 
 BASE_SECONDS, INCREMENT_SECONDS = _parse_time_control()
+
+# Where generated reports and the drill board get written. Resolved rather
+# than hardcoded because this pipeline lives in two different shapes: inside
+# a larger repo that already has a projects/chess/ folder, and as a
+# standalone downloaded copy where no such folder exists. In the standalone
+# case everything lands in an output/ folder next to these scripts, created
+# on demand -- so a freshly-downloaded copy writes somewhere sensible with
+# zero configuration. "output_dir" in config.json overrides both.
+def _resolve_output_dir():
+    configured = _cfg.get("output_dir")
+    if configured:
+        return Path(configured).expanduser()
+    in_repo = Path(__file__).resolve().parents[2] / "projects" / "chess"
+    if in_repo.is_dir():
+        return in_repo
+    return Path(__file__).parent / "output"
+
+
+OUTPUT_DIR = _resolve_output_dir()
+
+
+def output_path(filename: str) -> Path:
+    """A writable path for one generated file, creating the output folder the
+    first time anything needs it."""
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    return OUTPUT_DIR / filename
+
 
 _SETUP_HINT = (
     'No chess.com username configured. Copy scripts/chess/config.example.json to '

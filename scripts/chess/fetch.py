@@ -23,10 +23,36 @@ API_BASE = f"https://api.chess.com/pub/player/{USERNAME}"
 HEADERS = {"User-Agent": "Mozilla/5.0 (chess learning system; personal use)"}
 
 
-def fetch_json(url: str) -> dict:
+def fetch_json(url: str, attempts: int = 4) -> dict:
+    """chess.com rate-limits its public API, so a burst of requests can come
+    back 429 or 403 even when nothing is wrong -- retry with backoff rather
+    than dumping a traceback on someone who has done nothing except play too
+    many games. A genuinely wrong username (404) fails immediately with a
+    plain message instead of being retried pointlessly."""
     req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            if exc.code == 404:
+                sys.exit(
+                    f'chess.com has no such player: "{USERNAME}". Check the spelling '
+                    f"against your profile page, then fix \"username\" in config.json "
+                    f"(or re-run the setup wizard)."
+                )
+            if exc.code not in (403, 429, 500, 502, 503) or attempt == attempts:
+                raise
+            wait = 2 ** attempt
+            print(f"  chess.com returned {exc.code}; waiting {wait}s and retrying "
+                  f"({attempt}/{attempts - 1})...")
+            time.sleep(wait)
+        except urllib.error.URLError as exc:
+            if attempt == attempts:
+                sys.exit(f"Could not reach chess.com ({exc.reason}). Check your "
+                          f"internet connection and try again.")
+            time.sleep(2 ** attempt)
+    raise RuntimeError("unreachable")
 
 
 def list_archives() -> list:

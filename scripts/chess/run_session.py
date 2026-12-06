@@ -9,9 +9,13 @@ Usage:
 """
 
 import argparse
+import json
 import subprocess
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import config  # noqa: E402
 
 HERE = Path(__file__).parent
 
@@ -36,6 +40,11 @@ def main():
 
     steps = [
         (["fetch.py"], "Pulling your games from chess.com"),
+        # Must come before the engine pass: this is what populates the moves
+        # table with per-move clock readings, time spent and game phase. Skip
+        # it and the engine still produces evaluations, but every clock-based
+        # analysis downstream silently has nothing to work with.
+        (["clock.py"], "Reading the clock out of each game"),
         (analyze_args, "Running the engine over your games"),
         (["detect.py", "--write"], "Finding your real mistakes"),
         (["clock_patterns.py", "--write"], "Checking your clock-usage patterns"),
@@ -47,8 +56,24 @@ def main():
             print("Stopped early -- fix the issue above, then run this again.")
             return
 
-    print("\nAll done! Open projects/chess/drill-board.html in your browser to see your "
-          "updated drills.")
+    board = config.OUTPUT_DIR / "drill-board.html"
+    print("\nAll done. Open this file in your browser to drill:")
+    print(f"  {board}")
+
+    # The drill set carries a written explanation per position, composed by a
+    # language model from engine evidence rather than generated here (see the
+    # chess-explain command). Nothing breaks without them -- the board still
+    # scores answers and shows the engine move -- so this is a pointer, not an error.
+    drill_set = config.OUTPUT_DIR / "drill-set.json"
+    if drill_set.exists():
+        try:
+            bare = sum(1 for d in json.loads(drill_set.read_text(encoding="utf-8"))
+                       if not d.get("explanation"))
+        except (ValueError, OSError):
+            bare = 0
+        if bare:
+            print(f"\n{bare} of your drills have no written explanation yet. To add",
+                  "them, run the /chess-explain command in Claude Code.")
 
 
 if __name__ == "__main__":

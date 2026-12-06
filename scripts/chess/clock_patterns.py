@@ -554,7 +554,7 @@ def main():
     print(report)
 
     if args.write:
-        out = Path(__file__).parent.parent.parent / "projects" / "chess" / "clock-patterns-report.md"
+        out = config.output_path("clock-patterns-report.md")
         out.write_text(
             "# Clock-usage patterns\n\n"
             "Archive-wide timing patterns -- goes beyond a single game's longest/fastest move. "

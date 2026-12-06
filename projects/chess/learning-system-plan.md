@@ -210,3 +210,83 @@ Rating follows those. If they improve and rating does not, something is wrong wi
 - **Openings.** Caro-Kann as Black, London and d4 setups as White. Left out deliberately: most points between 1200 and 1600 are lost in the middlegame. An acknowledged gap, not a resolved question.
 - **Human coach in the loop.** The occasional NM Dane Mattson online lessons stay as they are; the system does not prepare material for them.
 - **Blitz.** Not the goal format. Blitz games get stored but not analyzed or drilled.
+
+### Shareable pipeline, Phase 5: the stranger test (2026-12-06)
+
+Ran the pipeline the way a stranger would, rather than reading it: a clean `git archive` copy
+outside the repo, a downloaded Stockfish dropped into `engine/`, and the setup wizard pointed at
+a genuinely different chess.com account (`ure95`). Confirmed the shipped copy carries no personal
+data at all, and that the full chain works for someone who is not Omri: 136 games fetched, 8,129
+moves clock-parsed, 3 games analyzed at depth 18, reports written, 11 drills built and explained,
+playable board produced.
+
+It found five real bugs, every one of them invisible from reading the code:
+
+**1. The clock-analysis stage was silently dead for every new user.** `run_session.py` never
+called `clock.py`, the only thing that populates the `moves` table with per-move clock readings,
+time spent and phase. Symptom on the clean copy: 136 games, 132 engine evaluations, and zero rows
+in `moves`. That starves all seven clock patterns, `detect.py`'s fast-moves join, and the drill
+clock calibration. Omri's own setup never showed it because he had run `clock.py` by hand during
+M0, and `review_session.py` parses clock inline for reviewed games only. Fixed by inserting the
+step before the engine pass; verified it then populates 8,129 moves, and that re-running it after
+analysis is non-destructive (evaluations survive, since `clock_parsed` gates re-parsing).
+
+A worthwhile side finding: the counter-intuitive speed-vs-mistake result reproduced on an
+unrelated player's archive (slowest time quartile 18.8% blunder rate vs 5.9% for the fastest),
+which is real evidence the pattern is not an artifact of Omri's own games.
+
+**2. Output paths were hardcoded to this repo's layout.** Five modules wrote to
+`parent.parent.parent / "projects" / "chess"`, which does not exist in a standalone download.
+Replaced with `config.OUTPUT_DIR`, resolved in order: `output_dir` in config.json, then this
+repo's `projects/chess/` when it actually exists, then an `output/` folder next to the scripts,
+created on demand by `config.output_path()`. Nothing changed for Omri's own runs.
+
+**3. The puzzle pool was pinned to Omri's rating band** (993-1393, his rapid rating plus or minus
+200). An 1800-rated player would have been drilling puzzles 400+ points too easy. `sync_puzzles.py`
+now centers the band on the player's own rating, taken from the most recent fetched game in their
+local database, falling back to chess.com's public stats API and then to a neutral default that
+names itself as a guess.
+
+**4. Nothing ever ran the puzzle sync**, so a first run printed a WARNING about a missing file
+that reads like a crash. The wizard now offers the one-time download once, with the 300MB size
+stated plainly and fully skippable, and `drills.py`'s message explains that an own-games-only set
+is a legitimate outcome.
+
+**5. Network failures and typos produced raw tracebacks.** Hit a real transient 403 from
+chess.com's rate limiter mid-test. `fetch.py` now retries 403/429/5xx with exponential backoff,
+exits on 404 with a plain-language pointer at the username setting, and reports an unreachable
+network separately.
+
+### Drill explanations, automated for anyone (2026-12-06)
+
+Omri questioned whether explanations were generated from Stockfish analysis. They were grounded in
+it, but no code ever produced them: all 20 of his were written by hand, in-session, each time the
+drill set changed, and `drills.py` only ever carried them over across rebuilds. Its own docstring
+pointed at an `explain_drills.py` that had never existed.
+
+Now built, as two deliberately separate halves so the project's stated division of labour survives
+contact with a stranger's machine:
+
+- **`explain_drills.py`** gathers evidence and writes no prose. `--out` runs a depth-18, MultiPV-4
+  scan on every drill lacking an explanation and emits, per drill: the position and side to move,
+  the stored answer plus the within-30cp moves the board also accepts, the engine's top four lines
+  with evals from the mover's point of view and SAN continuations, and the real-game context (the
+  move actually played, seconds spent on it, measured cp_loss, eval before and after, game URL and
+  result). `--apply` patches written text back in, keyed on (fen, correct move) rather than drill
+  id, since id is only array position and shifts on every reshuffle.
+- **`.claude/commands/chess-explain.md`** is the prose half, run by the player's own Claude Code.
+  It encodes the five rules that each exist because breaking one caused a real problem: never
+  phrase the real-game move as live feedback (the board is baked offline and cannot know what was
+  just clicked); never claim a refutation that is absent from the engine's own lines; do not
+  manufacture drama on `own_null` positions, where the right answer is just not losing; use the
+  measured number rather than an estimate; and follow the repo's writing rules.
+
+`run_session.py` now prints the real board path and, when any drill is bare, points at
+`/chess-explain`, framed as a pointer rather than an error since the board still scores answers
+and shows the engine's move without explanations.
+
+Verified end to end on the stranger's archive: evidence gathered for 11 drills, all 11 written
+from that evidence alone, applied, board rebuilt, three distinct strings grep-confirmed in the
+HTML. Edge paths checked too: explanations survive a `drills.py --write` rebuild (11 carried over,
+0 missing), the all-explained case no-ops cleanly, and a stale key reports itself as unmatched
+rather than failing silently.

@@ -1,24 +1,24 @@
 """
-M5 position-pattern matcher: back-searches the whole archive for positions
-where a studied concept was actually live, then shows what he did about it.
-See projects/chess/learning-system-plan.md M5.
+M5 position-pattern matcher: back-searches your whole archive for positions
+where a concept you have studied was actually live, then shows what you did
+about it. See projects/chess/learning-system-plan.md M5.
 
 The point is the sequence, chapter first and then the games. The concept
-supplies the lens; this script finds every position in his own play where
-that lens applies and reports his real response. Without it the Rozman book
-is the one input in the system not generated from his own games, and so the
+supplies the lens; this script finds every position in your own play where
+that lens applies and reports your real response. Without it, a chess book
+is the one input in the system not generated from your own games, and so the
 most likely to become dead weight.
 
 Each pattern answers two questions, and the second is the one that matters:
 
   1. Did the structural condition hold here?
-  2. What did he actually do about it over the following moves?
+  2. What did you actually do about it over the following moves?
 
 A matcher that only answered the first would produce "this came up 40 times"
 and teach nothing.
 
-Every report also carries a blunder overlay, because of the 2026-11-02 M4
-finding: about 96% of his lead-losing sequences contain a discrete blunder
+Every report also carries a blunder overlay, because of a finding from M4:
+the large majority of lead-losing sequences contain a discrete blunder
 rather than gradual drift. So for each match the report says whether a real
 cliff landed inside the window where the concept was live. "The concept
 applied and you blundered right there" is a sharper signal than either fact
@@ -46,9 +46,9 @@ import store
 import config
 from detect import CLIFF_THRESHOLD, _game_trajectory
 
-CONCEPT_LOG = Path(__file__).resolve().parents[2] / "projects" / "chess" / "concept-log.md"
+CONCEPT_LOG = config.output_path("concept-log.md")
 
-RESPONSE_WINDOW = 12  # plies to watch after a match, to judge what he did
+RESPONSE_WINDOW = 12  # plies to watch after a match, to judge the response
 MIN_PLY = 12          # below this it is still opening theory, not a decision
 
 
@@ -149,7 +149,7 @@ def _passed_pawns(board, color):
 
 
 def _pawn_advances_toward(moves_after, board_at_match, color, target_wing):
-    """Did he push pawns on the given wing in the window after the match?"""
+    """Were pawns pushed on the given wing in the window after the match?"""
     count = 0
     for _, b, mv in moves_after:
         piece = b.piece_at(mv.from_square)
@@ -167,7 +167,7 @@ def _pawn_advances_toward(moves_after, board_at_match, color, target_wing):
 # --------------------------------------------------------------------------
 # Each pattern is a dict:
 #   match(board, me)        -> bool, does the structural condition hold
-#   respond(window, board, me) -> (verdict, detail) describing what he did
+#   respond(window, board, me) -> (verdict, detail) describing the response
 
 def _m_opposite_castling(board, me, ctx):
     """Both sides have genuinely CASTLED, on opposite wings.
@@ -392,7 +392,7 @@ def report(pattern_name, hits, limit):
     print("  A real blunder (>= {}cp) landed while the concept was live: {}".format(
         CLIFF_THRESHOLD, len(blundered)))
 
-    # Lead with the ones he got wrong: that is where the reading pays off.
+    # Lead with the ones you got wrong: that is where the reading pays off.
     ordered = bad + good
     print("\n{}".format("-" * 68))
     for h in ordered[:limit]:
@@ -420,11 +420,11 @@ def log_concept(text, pattern):
     if not CONCEPT_LOG.exists():
         header = (
             "# Concept Log\n\n"
-            "One entry per studied chapter of Rozman's *How to Win at Chess: Intermediate*, "
-            "in Omri's own words. Read the book in order: it is a sequenced curriculum and "
-            "skipping around breaks concepts that depend on earlier ones.\n\n"
+            "One entry per chapter of whichever chess book you are working through, in "
+            "your own words. Read it in order: a good instructional book is a sequenced "
+            "curriculum, and skipping around breaks concepts that depend on earlier ones.\n\n"
             "Each entry names the `patterns.py` pattern that back-searches the archive for it, "
-            "so the concept gets tested against his own games rather than just read. "
+            "so the concept gets tested against your own games rather than just read. "
             "Entries without a pattern are concepts the matcher cannot express yet.\n\n"
             "---\n\n"
         )

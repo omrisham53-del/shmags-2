@@ -4,16 +4,17 @@ no external libraries, no network calls at runtime. Works offline, on bad
 wifi, from any device. See projects/chess/learning-system-plan.md M3.
 
 Drill clock: a stopwatch, not a countdown, and never a forced cutoff. It
-counts up from the moment a drill loads and never ends the drill itself --
-Omri's call, replacing an earlier two-phase "study, then click Ready"
-design he didn't like. The target (8s, from M0's measured per-move time --
-rule 4: harder than the game, not easier) is shown as a reference point;
-going over it is reported in the feedback after he commits, not enforced
-by cutting him off mid-thought. This also quietly absorbs the
-recognition-time problem the two-phase design was solving (reading a
-position he's never seen before costs real time a game never demands cold)
-without needing an explicit phase split -- the full elapsed time, reading
-included, is just what gets measured and reported.
+counts up from the moment a drill loads and never ends the drill itself.
+It replaced an earlier two-phase "study, then click Ready" design, which
+put a deliberate extra click in front of every position. The target (8s,
+calibrated to your own measured per-move time from M0 -- rule 4: harder
+than the game, not easier) is shown as a reference point; going over it is
+reported in the feedback after you commit, not enforced by cutting you off
+mid-thought. This also quietly absorbs the recognition-time problem the
+two-phase design was solving (reading a position you have never seen
+before costs real time a game never demands cold) without needing an
+explicit phase split -- the full elapsed time, reading included, is just
+what gets measured and reported.
 
 Usage:
     python scripts/chess/build_board.py
@@ -22,9 +23,11 @@ Usage:
 import json
 from pathlib import Path
 
+import config
+
 DRILL_SECONDS = 8
-DRILL_SET_PATH = Path(__file__).parent.parent.parent / "projects" / "chess" / "drill-set.json"
-OUT_PATH = Path(__file__).parent.parent.parent / "projects" / "chess" / "drill-board.html"
+DRILL_SET_PATH = config.OUTPUT_DIR / "drill-set.json"
+OUT_PATH = config.OUTPUT_DIR / "drill-board.html"
 
 PIECE_UNICODE = {
     "P": "♙", "N": "♘", "B": "♗", "R": "♖", "Q": "♕", "K": "♔",
@@ -515,7 +518,7 @@ def main():
         .replace("__DRILL_SECONDS__", str(DRILL_SECONDS))
         .replace("__PIECE_UNICODE_JSON__", json.dumps(PIECE_UNICODE))
     )
-    OUT_PATH.write_text(html, encoding="utf-8")
+    config.output_path(OUT_PATH.name).write_text(html, encoding="utf-8")
     print(f"Built {OUT_PATH} ({len(drills)} drills baked in, {OUT_PATH.stat().st_size / 1024:.0f} KB).")
 
 
