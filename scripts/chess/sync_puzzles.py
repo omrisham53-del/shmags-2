@@ -33,7 +33,10 @@ sys.path.insert(0, str(Path(__file__).parent))
 import config  # noqa: E402
 import store  # noqa: E402
 
-BAND_HALF_WIDTH = 200
+BAND_HALF_WIDTH = 400  # stored pool: deliberately wide, see the note in drills.py.
+# The pool is synced once from a 300MB download, but a player's rating moves. Rather
+# than re-download when it drifts, store a wide band here and let drills.py narrow to
+# the player's CURRENT rating at selection time, every single run.
 # Only used when a rating genuinely cannot be determined -- roughly the middle
 # of the range this system is aimed at, stated out loud rather than silently
 # assumed, so anyone it is wrong for knows to pass --min/--max.

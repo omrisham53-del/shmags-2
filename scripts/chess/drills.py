@@ -60,6 +60,7 @@ ACCEPT_CP_TOLERANCE = 30  # own_blunder/own_null: moves within this many cp of t
                            # point, which is that several moves are genuinely fine here. Lichess
                            # puzzles stay single-answer on purpose -- a puzzle's solution being
                            # unique is what makes it a puzzle, not a quiet position.
+PUZZLE_BAND_HALF_WIDTH = 200  # drills land near the player's rating today, not at sync time
 MIN_PLY = 10              # below this, a position is probably still book -- not a real decision
                            # point. A "null" drill is supposed to be a quiet moment mid-game, not
                            # move 1 of some game, which trivially satisfies cp_loss/eval filters
@@ -183,7 +184,19 @@ def own_null_drills(conn, limit: int, rng: random.Random, priority_game_ids=None
     return candidates[:limit]
 
 
-def lichess_puzzle_drills(limit: int, rng: random.Random) -> list:
+def _current_rating(conn):
+    """The player's rating right now, from their most recent stored game. Used to
+    narrow the puzzle pool per run rather than per download."""
+    row = conn.execute(
+        "SELECT my_rating FROM games WHERE my_rating IS NOT NULL "
+        "AND time_class = ? AND time_control = ? "
+        "ORDER BY end_date DESC, end_time DESC LIMIT 1",
+        (config.TIME_CLASS, config.TIME_CONTROL),
+    ).fetchone()
+    return int(row["my_rating"]) if row and row["my_rating"] else None
+
+
+def lichess_puzzle_drills(limit: int, rng: random.Random, conn=None) -> list:
     if not PUZZLES_PATH.exists():
         print("No puzzle pool found, so this set is built purely from your own games. "
               "That works fine -- run sync_puzzles.py if you also want rating-matched "
@@ -191,6 +204,25 @@ def lichess_puzzle_drills(limit: int, rng: random.Random) -> list:
         return []
     with open(PUZZLES_PATH, encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
+
+    # The stored pool spans a wide rating band because it comes from a one-time 300MB
+    # download, but the right difficulty moves with the player. Narrow to their current
+    # rating on every run, so the drills keep pace without ever re-downloading. Falls
+    # back to the whole pool if the band would leave too little to choose from.
+    rating = _current_rating(conn) if conn is not None else None
+    if rating is not None:
+        in_band = [r for r in rows
+                   if r.get("Rating", "").isdigit()
+                   and abs(int(r["Rating"]) - rating) <= PUZZLE_BAND_HALF_WIDTH]
+        if len(in_band) >= limit * 4:
+            print(f"Puzzles narrowed to {rating - PUZZLE_BAND_HALF_WIDTH}-"
+                  f"{rating + PUZZLE_BAND_HALF_WIDTH} around your current rating "
+                  f"({rating}): {len(in_band)} of {len(rows)} in the pool.")
+            rows = in_band
+        else:
+            print(f"Only {len(in_band)} pooled puzzles sit near your rating ({rating}); "
+                  f"using the whole pool instead. Re-run sync_puzzles.py to rebuild it "
+                  f"around your current level.")
     rng.shuffle(rows)
 
     candidates = []
@@ -226,7 +258,7 @@ def build_drill_set(conn, n_blunder=8, n_null=7, n_puzzle=5, seed=7, priority_ga
     drills = (
         own_blunder_drills(conn, n_blunder, random.Random(seed), priority_game_ids)
         + own_null_drills(conn, n_null, random.Random(seed + 1000), priority_game_ids)
-        + lichess_puzzle_drills(n_puzzle, random.Random(seed + 2000))
+        + lichess_puzzle_drills(n_puzzle, random.Random(seed + 2000), conn)
     )
     random.Random(seed + 3000).shuffle(drills)
     for i, d in enumerate(drills):

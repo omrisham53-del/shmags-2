@@ -1,0 +1,629 @@
+<title>Blunderbook Code Map</title>
+<style>
+  /* ---- Light palette: complete, on bare :root ---------------------------- */
+  :root {
+    --ground:      #F2ECDF;  /* parchment, continuous with the drill board */
+    --surface:     #FBF7EE;
+    --surface-sunk:#E9E1D0;
+    --ink:         #2A1E13;  /* walnut near-black */
+    --ink-soft:    #4A3A29;
+    --muted:       #7A6A56;  /* warm grey, biased toward the ground */
+    --rule:        #D6CAB2;
+    --rule-soft:   #E3DAC6;
+
+    /* The two semantic hues. This distinction IS the document. */
+    --code:        #9A6B1E;  /* deterministic Python */
+    --code-bg:     #F6E9CF;
+    --model:       #2A5C66;  /* written by a language model */
+    --model-bg:    #DDEBED;
+
+    --font-display: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+    --font-body:    system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-mono:    ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:      #171209;
+      --surface:     #211A10;
+      --surface-sunk:#0F0B06;
+      --ink:         #F0E7D6;
+      --ink-soft:    #D6C9B2;
+      --muted:       #A2917A;
+      --rule:        #3B2F20;
+      --rule-soft:   #2C2318;
+      --code:        #E0AC55;
+      --code-bg:     #3A2B10;
+      --model:       #7FC2CD;
+      --model-bg:    #11323A;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground:      #171209;
+    --surface:     #211A10;
+    --surface-sunk:#0F0B06;
+    --ink:         #F0E7D6;
+    --ink-soft:    #D6C9B2;
+    --muted:       #A2917A;
+    --rule:        #3B2F20;
+    --rule-soft:   #2C2318;
+    --code:        #E0AC55;
+    --code-bg:     #3A2B10;
+    --model:       #7FC2CD;
+    --model-bg:    #11323A;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 60rem; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+
+  /* ---- Header ----------------------------------------------------------- */
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 1.5rem; }
+  .eyebrow {
+    font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--muted); margin: 0 0 0.75rem;
+  }
+  h1 {
+    font-family: var(--font-display); font-weight: 400; font-size: clamp(2rem, 5vw, 2.9rem);
+    line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 0.75rem; text-wrap: balance;
+  }
+  .standfirst {
+    font-size: 1.05rem; color: var(--ink-soft); max-width: 42rem; margin: 0;
+  }
+
+  /* ---- Legend ----------------------------------------------------------- */
+  .legend {
+    display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem;
+    margin: 1.5rem 0 0; padding: 0.9rem 1.1rem;
+    background: var(--surface); border: 1px solid var(--rule); border-radius: 3px;
+  }
+  .legend-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; }
+  .swatch { width: 0.9rem; height: 0.9rem; border-radius: 2px; flex-shrink: 0; }
+  .swatch.code  { background: var(--code); }
+  .swatch.model { background: var(--model); }
+
+  /* ---- Sections --------------------------------------------------------- */
+  section { margin-top: 3.5rem; }
+  h2 {
+    font-family: var(--font-display); font-weight: 400; font-size: 1.6rem;
+    letter-spacing: -0.01em; margin: 0 0 0.4rem; text-wrap: balance;
+  }
+  .section-note { color: var(--muted); font-size: 0.925rem; margin: 0 0 1.75rem; max-width: 44rem; }
+  h3 {
+    font-family: var(--font-body); font-weight: 650; font-size: 1rem;
+    margin: 2rem 0 0.75rem; letter-spacing: -0.005em;
+  }
+
+  code, .mono { font-family: var(--font-mono); font-size: 0.86em; }
+  code {
+    background: var(--surface-sunk); padding: 0.1em 0.35em;
+    border-radius: 2px; color: var(--ink);
+  }
+
+  /* ---- The shape diagram ------------------------------------------------ */
+  .shape {
+    display: grid; gap: 0.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+    align-items: stretch;
+  }
+  .shape-node {
+    background: var(--surface); border: 1px solid var(--rule);
+    border-radius: 3px; padding: 0.8rem 0.9rem;
+  }
+  .shape-node.hub {
+    grid-column: 1 / -1; border-color: var(--ink); border-width: 2px;
+    background: var(--surface-sunk);
+  }
+  .shape-label {
+    font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--muted); display: block; margin-bottom: 0.25rem;
+  }
+  .shape-node strong { font-weight: 650; font-size: 0.925rem; }
+  .shape-node p { margin: 0.3rem 0 0; font-size: 0.85rem; color: var(--ink-soft); }
+  .flow-arrow {
+    grid-column: 1 / -1; text-align: center; color: var(--muted);
+    font-size: 1.1rem; line-height: 1; margin: 0.15rem 0;
+  }
+
+  /* ---- Numbered pipeline spine ------------------------------------------ */
+  /* Numbering encodes a real constraint: these run in this order, and the
+     clock-before-engine ordering is load-bearing. */
+  ol.spine { list-style: none; margin: 0; padding: 0; counter-reset: step; }
+  ol.spine > li {
+    counter-increment: step; position: relative;
+    padding: 0 0 1.75rem 3.25rem;
+  }
+  ol.spine > li::before {
+    content: counter(step, decimal-leading-zero);
+    position: absolute; left: 0; top: 0;
+    font-family: var(--font-mono); font-size: 0.8rem; font-weight: 600;
+    color: var(--code); background: var(--code-bg);
+    width: 2.1rem; height: 2.1rem; border-radius: 50%;
+    display: grid; place-items: center;
+  }
+  ol.spine > li::after {
+    content: ""; position: absolute; left: 1.05rem; top: 2.35rem; bottom: 0;
+    border-left: 1px solid var(--rule);
+  }
+  ol.spine > li:last-child { padding-bottom: 0; }
+  ol.spine > li:last-child::after { display: none; }
+
+  .step-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 0.75rem; }
+  .step-file {
+    font-family: var(--font-mono); font-size: 0.95rem; font-weight: 600; color: var(--ink);
+  }
+  .step-title { font-size: 0.95rem; color: var(--ink-soft); }
+  .step-body { margin: 0.4rem 0 0; font-size: 0.925rem; color: var(--ink-soft); }
+  .io { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
+  .chip {
+    font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.02em;
+    padding: 0.2rem 0.5rem; border-radius: 2px;
+    border: 1px solid var(--rule); color: var(--muted); background: var(--surface);
+  }
+  .chip b { font-weight: 600; color: var(--ink-soft); }
+  .chip.writes { border-color: var(--code); color: var(--code); }
+
+  .flag {
+    margin-top: 0.7rem; padding: 0.7rem 0.9rem;
+    background: var(--surface); border-left: 3px solid var(--code);
+    font-size: 0.875rem; color: var(--ink-soft);
+  }
+  .flag strong { color: var(--ink); }
+
+  /* ---- Cards grid ------------------------------------------------------- */
+  .cards { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+  .card {
+    background: var(--surface); border: 1px solid var(--rule);
+    border-radius: 3px; padding: 1rem 1.1rem;
+  }
+  .card .step-file { font-size: 0.9rem; }
+  .card p { margin: 0.4rem 0 0; font-size: 0.875rem; color: var(--ink-soft); }
+  .card .when {
+    display: block; margin-top: 0.6rem; font-size: 0.78rem; color: var(--muted);
+    font-family: var(--font-mono);
+  }
+
+  /* ---- Claude blocks ---------------------------------------------------- */
+  .claude-block {
+    background: var(--surface); border: 1px solid var(--model);
+    border-radius: 3px; padding: 1.1rem 1.25rem; margin-bottom: 1rem;
+  }
+  .claude-block h3 { margin-top: 0; color: var(--model); font-family: var(--font-mono);
+    font-size: 0.95rem; letter-spacing: 0.01em; }
+  .claude-block ol { margin: 0.5rem 0 0; padding-left: 1.3rem; font-size: 0.9rem; color: var(--ink-soft); }
+  .claude-block ol li { margin-bottom: 0.4rem; }
+  .model-tag {
+    display: inline-block; font-family: var(--font-mono); font-size: 0.68rem;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    background: var(--model-bg); color: var(--model);
+    padding: 0.12rem 0.4rem; border-radius: 2px; margin-left: 0.3rem;
+    vertical-align: 0.08em;
+  }
+
+  /* ---- Tables ----------------------------------------------------------- */
+  .scroller { overflow-x: auto; border: 1px solid var(--rule); border-radius: 3px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.875rem; min-width: 34rem; }
+  thead th {
+    text-align: left; font-family: var(--font-mono); font-size: 0.7rem;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted);
+    background: var(--surface-sunk); padding: 0.6rem 0.8rem; white-space: nowrap;
+    border-bottom: 1px solid var(--rule);
+  }
+  tbody td { padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr { background: var(--surface); }
+  td.file { font-family: var(--font-mono); font-size: 0.82rem; white-space: nowrap; font-weight: 600; }
+  td.num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+  .tag {
+    font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.06em;
+    text-transform: uppercase; padding: 0.1rem 0.4rem; border-radius: 2px; white-space: nowrap;
+  }
+  .tag.code  { background: var(--code-bg);  color: var(--code); }
+  .tag.model { background: var(--model-bg); color: var(--model); }
+  .tag.lib   { background: var(--surface-sunk); color: var(--muted); }
+
+  footer {
+    margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid var(--rule);
+    font-size: 0.85rem; color: var(--muted);
+  }
+  a { color: var(--model); }
+  a:focus-visible, li:focus-visible { outline: 2px solid var(--model); outline-offset: 2px; }
+</style>
+
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Blunderbook / internal reference</p>
+  <h1>How the chess pipeline actually works</h1>
+  <p class="standfirst">Every file, what it reads, what it writes, the order it runs in, and
+  the exact three places where a language model does the work instead of code.</p>
+</header>
+
+<div class="legend">
+  <div class="legend-item"><span class="swatch code"></span>
+    <span><strong>Deterministic Python.</strong> Same input, same output, every time.</span></div>
+  <div class="legend-item"><span class="swatch model"></span>
+    <span><strong>Written by Claude.</strong> Prose and judgement, never numbers.</span></div>
+</div>
+
+<section>
+  <h2>The shape of it</h2>
+  <p class="section-note">One SQLite file is the centre of everything. Scripts never pass data to
+  each other directly: each one reads from the database, does its job, and writes back. That is
+  why any step can be interrupted and re-run, and why the order they run in matters.</p>
+
+  <div class="shape">
+    <div class="shape-node">
+      <span class="shape-label">Source</span>
+      <strong>chess.com public API</strong>
+      <p>No account, no key, no membership. Public PGNs with clock annotations.</p>
+    </div>
+    <div class="shape-node">
+      <span class="shape-label">Source</span>
+      <strong>Local Stockfish</strong>
+      <p>Your own CPU. Dropped into <code>engine/</code>, found automatically.</p>
+    </div>
+    <div class="shape-node">
+      <span class="shape-label">Source</span>
+      <strong>Lichess puzzle DB</strong>
+      <p>Optional, one-time. A CC0 data file, filtered to your rating.</p>
+    </div>
+
+    <div class="flow-arrow">&darr;</div>
+
+    <div class="shape-node hub">
+      <span class="shape-label">Single source of truth</span>
+      <strong>chess.db</strong>, local SQLite, gitignored, never leaves your machine
+      <p>Four tables that matter: <code>games</code>, <code>moves</code>,
+      <code>evaluations</code>, <code>conversion_attempts</code>. Rebuildable from scratch by
+      re-running the fetch and analysis.</p>
+    </div>
+
+    <div class="flow-arrow">&darr;</div>
+
+    <div class="shape-node">
+      <span class="shape-label">Output</span>
+      <strong>drill-board.html</strong>
+      <p>Self-contained page. No engine, no network, works offline.</p>
+    </div>
+    <div class="shape-node">
+      <span class="shape-label">Output</span>
+      <strong>Three markdown reports</strong>
+      <p>Mistakes, clock patterns, concept log.</p>
+    </div>
+    <div class="shape-node">
+      <span class="shape-label">Output</span>
+      <strong>Terminal sessions</strong>
+      <p>Conversion drills and pattern back-searches, played live.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>The automated run, in order</h2>
+  <p class="section-note">This is <code>run_session.py</code>: seven scripts, in this exact
+  sequence. It is what the double-click launchers run, what the setup wizard offers at the end of
+  setup, and the whole routine for someone who never opens a terminal. Each one is also runnable
+  on its own.</p>
+
+  <ol class="spine">
+    <li>
+      <div class="step-head">
+        <span class="step-file">fetch.py</span>
+        <span class="step-title">Pull your games</span>
+      </div>
+      <p class="step-body">Walks your chess.com archive month by month, keeps only games matching
+      your configured time class and time control, and stores each one once, keyed on its URL so
+      re-running never duplicates. Retries rate limiting with backoff.</p>
+      <div class="io">
+        <span class="chip"><b>reads</b> chess.com API</span>
+        <span class="chip writes"><b>writes</b> games</span>
+      </div>
+    </li>
+
+    <li>
+      <div class="step-head">
+        <span class="step-file">clock.py</span>
+        <span class="step-title">Read the clock out of each game</span>
+      </div>
+      <p class="step-body">Parses the <code>[%clk]</code> annotation on every move into time
+      remaining and time spent, splits the game into opening, middlegame and endgame, and writes
+      one row per move. Only touches games not yet parsed, so re-running is cheap.</p>
+      <div class="io">
+        <span class="chip"><b>reads</b> games.pgn</span>
+        <span class="chip writes"><b>writes</b> moves</span>
+        <span class="chip writes"><b>writes</b> games.clock_parsed</span>
+      </div>
+      <div class="flag"><strong>Why it has to be here.</strong> This is the only thing that fills
+      the <code>moves</code> table. It was missing from this list until 2026-12-06, which meant a
+      new user got evaluations but zero move rows, and every clock analysis downstream silently
+      had nothing to read.</div>
+    </li>
+
+    <li>
+      <div class="step-head">
+        <span class="step-file">analyze_batch.py</span>
+        <span class="step-title">Grade every move with the engine</span>
+      </div>
+      <p class="step-body">The slow one. Drives <code>engine.py</code> over games that have no
+      evaluations yet, newest first, at depth 18. Commits after every single game, so killing it
+      halfway loses nothing. Defaults to 20 games; <code>--full</code> does the whole backlog.
+      Budget roughly one to three minutes per game.</p>
+      <div class="io">
+        <span class="chip"><b>reads</b> games</span>
+        <span class="chip"><b>uses</b> Stockfish</span>
+        <span class="chip writes"><b>writes</b> evaluations</span>
+      </div>
+    </li>
+
+    <li>
+      <div class="step-head">
+        <span class="step-file">detect.py</span>
+        <span class="step-title">Find the real mistakes</span>
+      </div>
+      <p class="step-body">Two detectors over the evaluations. <em>Cliffs</em> are single moves
+      that drop 200cp or more. <em>Decay episodes</em> are a lead above 150cp eroding to nothing
+      across ten or more moves with no single cliff inside, which is the slow-bleed pattern a
+      per-move blunder check cannot see. Joins both against the clock data to answer whether
+      your mistakes come from fast moves.</p>
+      <div class="io">
+        <span class="chip"><b>reads</b> evaluations + moves</span>
+        <span class="chip writes"><b>writes</b> engine-analysis-report.md</span>
+      </div>
+    </li>
+
+    <li>
+      <div class="step-head">
+        <span class="step-file">clock_patterns.py</span>
+        <span class="step-title">Find shapes in your clock use</span>
+      </div>
+      <p class="step-body">Seven patterns, all bucketed against your own pace rather than fixed
+      seconds, so they mean the same thing on any time control: speed versus mistakes, time
+      pressure by clock remaining, clock parity against your opponent, increment usage, tilt
+      versus recovery after a blunder, phase clustering of fast moves, and drift across the
+      archive over time.</p>
+      <div class="io">
+        <span class="chip"><b>reads</b> moves + evaluations</span>
+        <span class="chip writes"><b>writes</b> clock-patterns-report.md</span>
+      </div>
+    </li>
+
+    <li>
+      <div class="step-head">
+        <span class="step-file">drills.py</span>
+        <span class="step-title">Choose which positions to drill</span>
+      </div>
+      <p class="step-body">Builds a drill set from three sources deliberately shuffled together:
+      your own blunder positions one move before the mistake, your own quiet positions where the
+      right answer is just not losing, and rating-matched Lichess puzzles. The mixing is the
+      point, because every puzzle is solvable by construction and that is itself a hint. Also
+      asks the engine which other moves are within 30cp, so a genuinely fine alternative is
+      accepted rather than marked wrong.</p>
+      <div class="io">
+        <span class="chip"><b>reads</b> evaluations + moves</span>
+        <span class="chip"><b>reads</b> puzzles_filtered.csv</span>
+        <span class="chip writes"><b>writes</b> drill-set.json</span>
+      </div>
+      <div class="flag"><strong>Carries explanations forward.</strong> A rebuild re-selects
+      positions from scratch, so written explanations are copied across by matching position and
+      answer, not drill number. Without that, every rebuild would wipe them.</div>
+    </li>
+
+    <li>
+      <div class="step-head">
+        <span class="step-file">build_board.py</span>
+        <span class="step-title">Bake the playable board</span>
+      </div>
+      <p class="step-body">Turns the drill set into one self-contained HTML file. No engine, no
+      libraries, no network calls at runtime, which is what makes it work offline and on a phone.
+      Everything it will ever show, including the explanations, is baked in at this moment.</p>
+      <div class="io">
+        <span class="chip"><b>reads</b> drill-set.json</span>
+        <span class="chip writes"><b>writes</b> drill-board.html</span>
+      </div>
+      <div class="flag"><strong>The consequence worth remembering.</strong> The board cannot know
+      what you clicked. Any explanation text is written long before you open it, which is why it
+      must say &ldquo;in the real game, X was played&rdquo; and never phrase itself as a reply to
+      your attempt.</div>
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>Where Claude does the work</h2>
+  <p class="section-note">Three places, and the rule never changes: Stockfish supplies the number,
+  the model supplies the reason. No script in this project generates prose, and no prompt
+  calculates an evaluation.</p>
+
+  <div class="claude-block">
+    <h3>/chess-review <span class="model-tag">the daily driver</span></h3>
+    <p class="step-body"><code>review_session.py</code> does the deterministic half: finds games
+    played since your last review, makes sure they have clock and engine data (running the engine
+    inline if the batch has not reached them yet), runs the cliff and decay detectors on just
+    those games, and prints JSON. It writes no prose at all. Claude then:</p>
+    <ol>
+      <li>Asks your five fixed self-review questions <strong>before</strong> revealing anything,
+      while already holding the answers. This is the commit-before-explain rule, enforced by the
+      command's step order.</li>
+      <li>Starts the drill rebuild immediately once you answer, so you are not waiting later.</li>
+      <li>Explains each engine finding in words: what the position was, why the move loses, and
+      whether it came on a fast move.</li>
+      <li>Scores your guess against the engine's answer on three of the five questions. That gap
+      is the metric the whole system tracks.</li>
+      <li>Writes a dated entry into <code>study-log.md</code> <span class="model-tag">generated</span></li>
+      <li>Marks the games reviewed, last, so a failure earlier leaves them for next time.</li>
+    </ol>
+  </div>
+
+  <div class="claude-block">
+    <h3>/chess-explain <span class="model-tag">the drill explanations</span></h3>
+    <p class="step-body"><code>explain_drills.py --out</code> does the deterministic half: a
+    depth-18, four-line engine scan on every drill lacking an explanation, packaged with the move
+    you actually played in that real game, the seconds you spent, the measured centipawn loss,
+    and the evaluation before and after. It writes no prose. Claude then writes one to three
+    sentences per drill <span class="model-tag">generated</span> and
+    <code>explain_drills.py --apply</code> patches them back in, keyed on position and answer.
+    Four content rules constrain it, each from a real past mistake: never phrase the real-game
+    move as live feedback, never claim a refutation absent from the engine's own lines, never
+    manufacture drama on a quiet position, and never estimate a number that was measured. A
+    fifth points at the repo's own writing rules.</p>
+  </div>
+
+  <div class="claude-block">
+    <h3>Writing new code <span class="model-tag">the open-ended half</span></h3>
+    <p class="step-body">The thing a shipped pipeline cannot do. New patterns, new detectors and
+    bug fixes come from pointing Claude Code at the repo, which is exactly how all seven clock
+    patterns and both detectors were built. It is also the deliberate answer to custom analysis:
+    the shipped questionnaire offers a fixed menu rather than interpreting free-text hunches, so
+    anyone wanting something genuinely bespoke runs their own Claude Code against their own
+    copy.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Run these yourself, when you want them</h2>
+  <p class="section-note">Deliberately outside the automated sequence, because each is either
+  slow, interactive, or a one-time job.</p>
+
+  <div class="cards">
+    <div class="card">
+      <span class="step-file">sync_puzzles.py</span>
+      <p>Streams the Lichess puzzle database, keeps only puzzles near your own rating, samples
+      3,000 of them and deletes the 300MB download.</p>
+      <span class="when">once, if you want puzzles mixed in</span>
+    </div>
+    <div class="card">
+      <span class="step-file">convert.py</span>
+      <p>Terminal, not browser, because it needs a live engine on every move. Replays your blown
+      winning positions from your own side against Stockfish capped at 1400, with level control
+      positions dealt in so a drill appearing never proves a win exists.</p>
+      <span class="when">when you want to practise finishing</span>
+    </div>
+    <div class="card">
+      <span class="step-file">patterns.py</span>
+      <p>Back-searches your whole archive for positions where a concept you just read about was
+      live, then reports what you actually did over the next twelve moves. The second half is the
+      useful half.</p>
+      <span class="when">after a book chapter</span>
+    </div>
+    <div class="card">
+      <span class="step-file">explain_drills.py</span>
+      <p>Gathers engine evidence, and applies the explanations Claude writes from it. Driven by
+      <code>/chess-explain</code> rather than run bare.</p>
+      <span class="when">when drills come out bare</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Every file, and what it is for</h2>
+  <p class="section-note">Seventeen Python modules. Three are libraries that nothing runs
+  directly: they exist so the other fourteen share one definition of configuration, storage and
+  the engine.</p>
+
+  <div class="scroller">
+    <table>
+      <thead>
+        <tr><th>File</th><th>Kind</th><th>What it is for</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="file">config.py</td><td><span class="tag lib">library</span></td>
+          <td>The only file that knows your username, time control, Stockfish location and output
+          folder. Finds Stockfish by checking your config, then the <code>engine/</code> folder,
+          then your PATH, then common install locations.</td></tr>
+        <tr><td class="file">store.py</td><td><span class="tag lib">library</span></td>
+          <td>Defines the database and every read and write against it. Nothing else writes SQL
+          for games or moves.</td></tr>
+        <tr><td class="file">engine.py</td><td><span class="tag lib">library</span></td>
+          <td>Wraps Stockfish. Evaluates one position per move at depth 18, stores White-point-of-view
+          centipawns, and computes how much each played move lost against the engine's choice.</td></tr>
+        <tr><td class="file">fetch.py</td><td><span class="tag code">step 1</span></td>
+          <td>Downloads and stores your games.</td></tr>
+        <tr><td class="file">clock.py</td><td><span class="tag code">step 2</span></td>
+          <td>Parses clock annotations into per-move timing and phase.</td></tr>
+        <tr><td class="file">analyze_batch.py</td><td><span class="tag code">step 3</span></td>
+          <td>Resumable driver for the engine pass.</td></tr>
+        <tr><td class="file">detect.py</td><td><span class="tag code">step 4</span></td>
+          <td>Cliff and decay detectors, plus the clock join.</td></tr>
+        <tr><td class="file">clock_patterns.py</td><td><span class="tag code">step 5</span></td>
+          <td>The seven cross-game timing patterns.</td></tr>
+        <tr><td class="file">drills.py</td><td><span class="tag code">step 6</span></td>
+          <td>Selects and mixes drill positions.</td></tr>
+        <tr><td class="file">build_board.py</td><td><span class="tag code">step 7</span></td>
+          <td>Bakes the offline drill board.</td></tr>
+        <tr><td class="file">run_session.py</td><td><span class="tag code">runner</span></td>
+          <td>Runs steps 1 to 7 in order and stops at the first failure.</td></tr>
+        <tr><td class="file">setup_wizard.py</td><td><span class="tag code">first run</span></td>
+          <td>Three questions, writes your config, installs the two dependencies, confirms
+          Stockfish is findable, offers the puzzle download, offers the first analysis.</td></tr>
+        <tr><td class="file">review_session.py</td><td><span class="tag model">feeds Claude</span></td>
+          <td>Prepares the JSON that <code>/chess-review</code> narrates. Prints no prose.</td></tr>
+        <tr><td class="file">explain_drills.py</td><td><span class="tag model">feeds Claude</span></td>
+          <td>Gathers engine evidence for explanations, and applies them once written.</td></tr>
+        <tr><td class="file">convert.py</td><td><span class="tag code">on demand</span></td>
+          <td>Interactive conversion drills against a live engine.</td></tr>
+        <tr><td class="file">patterns.py</td><td><span class="tag code">on demand</span></td>
+          <td>Concept back-search across the archive.</td></tr>
+        <tr><td class="file">sync_puzzles.py</td><td><span class="tag code">one time</span></td>
+          <td>Builds the rating-matched puzzle pool.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>The database</h2>
+  <p class="section-note">Row counts are from the live archive at the time of writing, which is a
+  useful sense of scale: roughly sixty-six move rows per game, and evaluations lagging well behind
+  because the engine pass is the slow step.</p>
+
+  <div class="scroller">
+    <table>
+      <thead>
+        <tr><th>Table</th><th class="num">Rows</th><th>Written by</th><th>Holds</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="file">games</td><td class="num">1,515</td>
+          <td class="mono">fetch.py, clock.py, review_session.py</td>
+          <td>One row per game: the PGN, both ratings, your colour, result, termination, and two
+          flags tracking whether its clock has been parsed and when you last reviewed it.</td></tr>
+        <tr><td class="file">moves</td><td class="num">100,797</td>
+          <td class="mono">clock.py</td>
+          <td>One row per move: the move itself, clock remaining, seconds spent, and which phase
+          of the game it fell in.</td></tr>
+        <tr><td class="file">evaluations</td><td class="num">5,646</td>
+          <td class="mono">analyze_batch.py</td>
+          <td>One row per analysed move: the engine's evaluation, whether it is mate, the engine's
+          preferred move, and the centipawn loss of what was actually played.</td></tr>
+        <tr><td class="file">conversion_attempts</td><td class="num">0</td>
+          <td class="mono">convert.py</td>
+          <td>One row per conversion drill attempt, feeding the conversion-rate metric. Empty
+          until you play some.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>What never goes in the repo</h3>
+  <p class="step-body"><code>chess.db</code>, <code>config.json</code>, the Stockfish binary and
+  the puzzle file are all gitignored. A fresh copy of the project contains code and documentation
+  only, which is what makes it safe to publish: everyone points it at their own account and sees
+  nothing but their own games.</p>
+</section>
+
+<footer>
+  Internal reference for the Blunderbook pipeline. Concept-level walkthrough lives in
+  <span class="mono">pipeline-walkthrough.html</span>; build history and reasoning in
+  <span class="mono">learning-system-plan.md</span> and <span class="mono">decisions/log.md</span>.
+</footer>
+
+</div>

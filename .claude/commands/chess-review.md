@@ -12,9 +12,41 @@ python scripts/chess/review_session.py
 ```
 If it returns `{"status": "no_new_games", ...}`, tell him there's nothing new since the last review and stop here -- don't fabricate a session that didn't happen.
 
-## 2. Ask his five self-review questions BEFORE showing anything
+## 2. Start the drill rebuild immediately, before you ask him anything
 
-This is rule 1 of the four hard training rules (`learning-system-plan.md`): commit before explain. At this point you are holding `review_session.py`'s output, which already names his blunders. Say none of it. Do not hint, do not reference the data, do not ask a leading question that gives the finding away.
+The rebuild does not depend on his answers at all -- it only needs the game ids from step 1 -- so
+starting it here means the drills and their explanations are ready by the time he has finished
+answering, instead of him waiting through an engine pass afterwards. This is his explicit ask
+(2026-12-06): by the time he answers, the drills should already be built.
+
+Kick off, in this order, in the same turn you ask the questions in step 3:
+```
+python scripts/chess/drills.py --priority-game-ids <this session's game ids, from step 1> --write
+python scripts/chess/explain_drills.py --out explanations-evidence.json
+```
+`drills.py` puts tonight's positions at the front of the queue so the board re-tests what he just
+got wrong. `explain_drills.py` then runs the depth-18 engine scan for every drill that still needs
+an explanation and hands you the evidence.
+
+**Do not reveal any of this while he is answering.** You are now holding both the review findings
+and the drill positions. Say none of it until step 4.
+
+Write the explanations from that evidence pack and apply them following the `/chess-explain`
+command -- same mechanism, same rules, so explanations written during a review are indistinguishable
+from ones written standalone. Do not improvise your own multipv reads here; the evidence pack
+already contains the engine's top lines, the move he actually played, the seconds he spent and the
+measured cp_loss.
+```
+python scripts/chess/explain_drills.py --apply written-explanations.json
+python scripts/chess/build_board.py
+```
+If something blocks it (engine unavailable, a position that does not resolve cleanly), say so
+plainly rather than silently skipping it. A board rebuilt without explanations is still usable, so
+this failing is not a reason to abandon the review.
+
+## 3. Ask his five self-review questions BEFORE showing anything
+
+This is rule 1 of the four hard training rules (`learning-system-plan.md`): commit before explain. At this point you are holding `review_session.py`'s output AND the rebuilt drill set, both of which already name his blunders. Say none of it. Do not hint, do not reference the data, do not ask a leading question that gives the finding away.
 
 **Ask exactly these five, as one block, and let him answer in a line each.** They are fixed rather than improvised so the gap between his read and the engine's is comparable across sessions, which is the whole metric. "What's your gut read?" on its own is too open-ended to answer cold right after playing, which is why this list exists (added 2026-11-02 at his request).
 
@@ -34,20 +66,6 @@ Rules for asking them:
 - Never reorder or add questions mid-session to fish for something you already know from the engine output.
 
 If he skips this or says he doesn't have a guess, note that explicitly in the log rather than inventing one for him.
-
-## 3. Start the drill regen the moment his answers land -- don't wait for him to ask
-
-He doesn't want to sit through a separate wait later for the drill block, so the regeneration happens now, using the dead time while he's about to read your findings in step 4, not after.
-
-As soon as his five answers are in (same turn, before or alongside writing step 4), run:
-```
-python scripts/chess/drills.py --priority-game-ids <this session's game ids, from step 1> --write
-```
-Then fill in every `explanation: null` entry it reports. For positions from tonight's games, you likely already have the multipv lines from writing step 4's findings -- reuse that work rather than re-deriving it. For older archive positions or own_null entries that need fresh context, pull a quick multipv read the same way (depth 18, 2-3 lines) and write a short, concrete explanation in the same style as the existing ones (see any `lichess_puzzle` entry for tone: 1-3 sentences, names the move, states the concrete reason, no padding). Then:
-```
-python scripts/chess/build_board.py
-```
-Do this inline in the same response that contains the review -- don't ask whether he wants to move to drills first, and don't make him wait once he does. If something blocks it (engine unavailable, a position that doesn't resolve cleanly), say so plainly rather than silently skipping it.
 
 ## 4. Reveal the engine's findings, per game
 
@@ -77,7 +95,7 @@ Call out the interesting failure explicitly when it happens: naming a move he wo
 
 ## 6. Write the study log entry
 
-Append one dated entry to `projects/chess/study-log.md`: his guess (verbatim or close to it), the engine's findings (condensed, not the raw JSON), the gap assessment from step 4, and anything worth remembering as a pattern (e.g. "second time this week a cliff came in under 10s on the clock").
+Append one dated entry to `projects/chess/study-log.md`: his guess (verbatim or close to it), the engine's findings (condensed, not the raw JSON), the gap assessment from step 5, and anything worth remembering as a pattern (e.g. "second time this week a cliff came in under 10s on the clock").
 
 ## 7. Mark reviewed
 
