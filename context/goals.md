@@ -1,24 +1,28 @@
 # Goals & Milestones
 
-**Q4 2026 (set 2026-11-13)**
+**Q4 2026 (set 2026-11-13, revised 2026-12-12)**
 
-Whether Omri returns to Israel during Q4 is undecided, and no decision date will be set. The job search can start without knowing the return date, but only after Q4 Goal 1 (career direction clarity) is completed. The goals below hold either way.
+**Revision 2026-12-12:** the return date is now fixed -- Omri flies home on 2026-12-22, so Q4 ends with him in Israel. Two changes follow. The job search no longer waits for Goal 1 to complete; both run in parallel for the ten days left abroad, because the two feed each other and Israeli hiring goes quiet over the last week of December. And Goal 2's 36-game target is formally conceded rather than carried as if it were still live.
 
 ## Q4 Goal 1: Career direction clarity
 - Decide which job roles to apply to
 - Build a deeper understanding of the field and career path he wants
-- Job search starts after this goal is done (not tied to the return date), on a light schedule with no pressure while abroad
+- **Method, chosen 2026-12-12:** the Probably Good career-planning sequence (SELF framework, testable career hypotheses, then falsify them). Write-up and five candidate hypotheses in `projects/job-search/career-direction.md`
+- **No longer gates the job search.** Revised 2026-12-12: applications restart immediately and run alongside this, not after it
+- Concrete deliverable by 2026-12-22: his own hypothesis set, narrowed by real job descriptions and at least a few conversations, plus Probably Good's free 1:1 advising call requested
 
 ## Q4 Goal 2: Chess conclusions
-- Run enough chess routines to draw real conclusions that highlight key features of his games. "Enough" = 36 rapid games analyzed (about 3 weeks at 4 sessions/week), locked 2026-11-13
-- Parked until laptop time
+- Original target: 36 rapid games analyzed (about 3 weeks at 4 sessions/week), locked 2026-11-13
+- **Not met, and conceded 2026-12-12.** The games were never played -- rapid play needed laptop time that the trip did not provide, and ten days is not enough to catch up. Carrying it further would only generate guilt flags
+- **What did land instead, and it is arguably the better outcome:** real conclusions from the existing 74-game analysed archive (2026-12-06), including one that overturned Omri's own standing theory about why he collapses. Blunder rate is 8.0% right after the opponent plays accurately and 31.4% right after they make a real mistake -- a 3.9x spread on large samples. The dangerous moment is the move after they slip, not when they are pressing
+- So the goal as written (36 games played) failed; the goal as intended (real conclusions about key features of his games) was met from the archive. Worth setting the Q1 2027 version against games actually played, now that he will have a desk
 
 ## Q4 Goal 3: HoTake finished and shown
 - Working demo of HoTake, as specified in `brainstorms/2026-10-19_plms-hackathon-project.md`: the provoke -> user take -> match unfolds -> evidence -> verdict loop, played through the seeded demo match arc (pre-kickoff call, ~35' call from the box-numbers analyst, ~50' hit, ~70' visible miss, full-time ledger), specialists + Clive + adjudicator routed by event type, depth toggle (analyst vs mate on the sofa), timeout + fallback visible in the UI, public live URL. Cut items stay optional: TTS, third specialist (duels), richer adjudicator
 - LinkedIn post about HoTake and a LinkedIn post about the chess routine
 - Parked until laptop time
 
-**Open:** nothing blocking. No decision date for returning to Israel, by choice.
+**Open:** nothing blocking. Return to Israel booked for 2026-12-22, which closes the one open question this section carried since 2026-11-13.
 
 ---
 

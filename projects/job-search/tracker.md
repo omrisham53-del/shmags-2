@@ -2,14 +2,17 @@
 
 Running log of active applications. Found/unactioned jobs are in [tracker-archive.md](tracker-archive.md).
 
-**Search paused (2026-07-10):** Active outreach is on hold during the Sept-Dec Northern Europe trip. Trip is being used for exploration (alumni conversations) rather than active applications. The rows below are frozen from before the pause -- no new responses expected until Omri is back (~Dec 2026). See `context/current-priorities.md` and `context/goals.md`.
+**Search RESTARTED (2026-12-12).** The July pause is over. MoonActive rejected Omri at the home-test stage, the return flight to Israel is booked for 2026-12-22, and he wants real direction plus ideally some interviews lined up before he lands. Two workstreams run in parallel for the next 10 days:
 
-**One-off exception (2026-11-24):** Applying to two MoonActive roles (Product Economy Manager, Business Data Analyst) opportunistically despite the pause -- Omri's call, not a resumption of the broader search. CVs tailored in `C:\Users\User\Downloads\` (Product Economy Manager version primary, Business Data Analyst version secondary).
+1. **Career direction** (Q4 Goal 1, the gate the search was waiting on) -- worked through the **Probably Good** method. See [career-direction.md](career-direction.md).
+2. **Active applications** -- resumed now rather than after the direction work finishes, since the two feed each other and Israeli hiring thins out over the last week of December.
+
+**Historical note (2026-11-24):** the two MoonActive applications were a one-off exception to the pause, not a resumption of the search. CVs tailored in `C:\Users\User\Downloads\` (Product Economy Manager version primary, Business Data Analyst version secondary).
 
 ## Summary
 - Applied: 0
-- In review: 2 (MoonActive, screening call scheduled 2026-11-29)
-- Rejected: 7
+- In review: 0
+- Rejected: 9 (both MoonActive rows closed 2026-12-12)
 - Paused: 1
 - Offer: 0
 - Referral leads: 1
@@ -20,8 +23,8 @@ Running log of active applications. Found/unactioned jobs are in [tracker-archiv
 
 | Date Found | Job Title | Company | Location | Link | Fit | Status | Notes |
 |------------|-----------|---------|----------|------|-----|--------|-------|
-| 2026-11-24 | Product Economy Manager | MoonActive | Tel Aviv | | High | In Review | Primary target, confirmed applied 2026-11-24. Same family as the Game Economy Manager role rejected here in May ("looking for more experienced candidate") -- worth another shot under a different title. CV: Omri's own Canva template, edited in place (not a Claude-generated file -- see 2026-11-24 correction in decisions/log.md). Portfolio link: portfolio-2.0 (see projects/claude-code-lessons or `portfolio_location` memory). **Screening call happened 2026-11-29 -- went well.** Advanced to sorting/interview stage for Economy Manager, Coin Master studio. **Home test taken 2026-12-03/04 -- Omri's self-assessment: relatively well overall.** Struggled on time on the last part (video response); wishes the first part (feature case) had gotten longer, more thought-through answers, but thinks it was enough to pass. **MoonActive called 2026-12-03, missed due to Pai/Thailand-Israel time difference** -- read as a plausible good sign (companies don't usually call to deliver a rejection) but not confirmed either way. Awaiting a reply/voicemail or a second call attempt. |
-| 2026-11-24 | Business Data Analyst | MoonActive | Tel Aviv | | Medium | In Review | Confirmed applied 2026-11-24 alongside the Economy Manager role. Posting asks for 2+ years analytical experience with strong SQL on large datasets -- Omri's EcoTraders stint is part-time/student and SQL is a basic skill, so this is the harder sell of the two. Same CV as above. Covered by the same MoonActive contact/call as the Economy Manager row above -- unclear if the 2026-11-29 call is about this role specifically or just the primary one. |
+| 2026-11-24 | Product Economy Manager | MoonActive | Tel Aviv | | High | Rejected | Primary target, confirmed applied 2026-11-24. Same family as the Game Economy Manager role rejected here in May ("looking for more experienced candidate") -- worth another shot under a different title. CV: Omri's own Canva template, edited in place (not a Claude-generated file -- see 2026-11-24 correction in decisions/log.md). Portfolio link: portfolio-2.0 (see projects/claude-code-lessons or `portfolio_location` memory). **Screening call happened 2026-11-29 -- went well.** Advanced to sorting/interview stage for Economy Manager, Coin Master studio. **Home test taken 2026-12-03/04 -- Omri's self-assessment: relatively well overall.** Struggled on time on the last part (video response); wishes the first part (feature case) had gotten longer, more thought-through answers, but thinks it was enough to pass. **MoonActive called 2026-12-03, missed due to the Pai/Israel time difference** -- was read at the time as a plausible good sign. It was not. **Rejected: message received 2026-12-12, did not pass the home test.** Omri's own self-assessment called it: time pressure on the video response and under-developed answers on the feature case. Second MoonActive rejection of the year (the May Game Economy Manager role was the first), so this company family is now closed unless something changes. |
+| 2026-11-24 | Business Data Analyst | MoonActive | Tel Aviv | | Medium | Rejected | Confirmed applied 2026-11-24 alongside the Economy Manager role. Posting asks for 2+ years analytical experience with strong SQL on large datasets -- Omri's EcoTraders stint is part-time/student and SQL is a basic skill, so this is the harder sell of the two. Same CV as above. Always the harder sell of the two, and it never got its own process -- the 2026-11-29 call and everything after was about the Economy Manager role. **Closed 2026-12-12 alongside the primary rejection.** |
 | 2026-06-08 | Economic Analyst (referral) | Avishai's consulting firm | TBD | | High | Lead | Friend Avishai (from university) offered to bring Omri into his workplace, a small economics-consulting firm doing economic projects with kibbutzim. CV repositioned for the role 2026-06-08 (economics-forward, "אנליסט כלכלי" subtitle). Next: send CV / set up conversation with Avishai. |
 | 2026-05-31 | Global Share Plans Analyst | Mobileye | Jerusalem | | High | Rejected | Applied 2026-05-31. No response after 40+ days -- treated as declined by default. |
 | 2026-05-28 | Business Strategy Analyst | Realplay | Tel Aviv | | High | Rejected | Applied 2026-05-28. No response after 40+ days -- treated as declined by default. |
@@ -35,12 +38,12 @@ Running log of active applications. Found/unactioned jobs are in [tracker-archiv
 ---
 
 ## Status Legend
-- **Applied** — Application submitted, waiting to hear back
-- **In Review** — Company is reviewing your application
-- **Lead** — Warm/referral opportunity, not yet formally applied
-- **Rejected** — Company declined to move forward
-- **Paused** — Still technically open but on hold, not being actively pursued
-- **Offer** — Company extended an offer
+- **Applied** - Application submitted, waiting to hear back
+- **In Review** - Company is reviewing your application
+- **Lead** - Warm/referral opportunity, not yet formally applied
+- **Rejected** - Company declined to move forward
+- **Paused** - Still technically open but on hold, not being actively pursued
+- **Offer** - Company extended an offer
 
 ---
 

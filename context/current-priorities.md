@@ -1,27 +1,58 @@
 # Current Priorities
 
-*Last updated: 2026-11-13 (full re-derivation after the weekly review: EcoTraders exit closed, Q4 goals set, HoTake and chess parked until laptop time, D&D and world-cup-party archived)*
-*Previous full re-derivation: 2026-10-19. Q4 goals live in `context/goals.md`.*
+*Last updated: 2026-12-12 (full re-derivation: return flight booked, MoonActive closed, job search restarted, career direction now has a real method behind it)*
+*Previous full re-derivations: 2026-11-13, 2026-10-19. Q4 goals live in `context/goals.md`.*
 
-## Priority 1: Europe/Asia trip, final leg (Thailand)
-The Sept 8 trip is now closing out. Norway, Alta, Scotland (West Highland Way + Ben Nevis with Dad), London and Portugal are all done -- the Lagos-area farm stint ended early on 2026-11-21 (bad weather) after ~2.5 weeks, followed by 4 nights in Madrid and a flight to Thailand. Omri arrived in **Pai, Thailand on 2026-11-28**, the trip's last destination, and plans to head back to **Israel in late December 2026**. Full detail in `projects/travel/tracker.md`.
+The trip has a hard end date for the first time since September: **Omri flies Pai to Israel on 2026-12-22.** Ten days left abroad, and he has named what they are for. Everything below is ordered against that.
+
+## Priority 1: Career direction clarity (Q4 Goal 1)
+
+The actual purpose of the trip, and the thing that has gated the job search since July. It now has a method rather than an intention: the **Probably Good** career-planning sequence (probablygood.org), which Omri signed up for in July 2026 and never worked through. Full write-up and five candidate hypotheses in `projects/job-search/career-direction.md`.
+
+The method in one line: score options on **SELF** (Significance, Efficacy, Leverage, Fit), pick a route (direct work / career capital / effective giving), write testable career hypotheses rather than a plan, then go falsify them by reading job descriptions and talking to people.
 
 **Open:**
-- Exact return date to Israel in late December.
-- What, if anything, fills the remaining Thailand time before heading back.
+- Rewrite the hypothesis table in his own words. The drafted five are a starting point to react to.
+- Apply for Probably Good's **free 1:1 advising call** -- the highest-value single item, and it answers exactly the question this goal is stuck on.
+- Re-subscribe to their list. He was dropped after not clicking the 2026-10-08 re-engagement email.
 
-**Status:** Active, winding down.
+**Status:** Active, the top item for the next ten days.
 
-## Priority 2: Career direction clarity (Q4 Goal 1)
-The actual purpose of the trip. Decide which job roles to apply to and build a deeper understanding of the field and career path. The job search starts only after this goal is done, on a light schedule with no pressure while abroad. Prior applications are all closed (2026-07-10). The `job-tracker` skill still targets junior data analyst roles and needs a rewrite before the search restarts.
+## Priority 2: Job search, restarted (2026-12-12)
 
-**Status:** Active. No fixed action items, the trip and conversations are the mechanism.
+The July pause is over. Running **in parallel** with Priority 1, not after it -- the two feed each other, and Israeli hiring thins out over the last week of December, so waiting costs real opportunities. Goal: good directions and ideally some interviews lined up before landing on 2026-12-22.
 
-## Parked until laptop time
+**MoonActive is closed.** Rejected at the home-test stage, message received 2026-12-12. Both roles. Second MoonActive rejection of the year after the May Game Economy Manager role, so gaming is a weak lane to keep pushing.
 
-**HoTake** (Q4 Goal 3). Portfolio project, no deadline. Goal: working demo per the Oct 19 spec (`brainstorms/2026-10-19_plms-hackathon-project.md`), plus LinkedIn posts for HoTake and for the chess routine. Existing code is working locally at `c:\עמרי\HoTake`. Hackathon closed unsubmitted. `projects/plms-hackathon/tracker.md` still reads as a live entry and needs a close-out edit when Omri has laptop time.
+**The honest diagnostic**, using Probably Good's own rule of thumb: nine closed applications, four of them silent, exactly one that reached a work test. That is the **no-interviews** failure mode, which points at targeting and legibility rather than interview execution. The fix is upstream of interview prep.
 
-**Chess** (Q4 Goal 2). Learning system fully built (M0-M6 all done as of 2026-11-02). Goal: 36 rapid games analyzed, then draw conclusions about key features of his games. Long-term target stays 1600 rapid (currently 1193), a 2027 number. Parked because rapid play needs laptop time. **First real conclusions landed 2026-12-06** from three new detectors over the 74 already-analysed games, and one supersedes a standing assumption: his stated root cause since 2026-10-19 (collapses come from thinking about the opponent's options under time pressure) is backwards. Blunder rate is 8.0% right after the opponent plays accurately and 31.4% right after they make a real mistake, a 3.9x spread on large samples. The dangerous moment is the move after they slip, not when they are pressing. Corroborated from the other side by 30% of opponent gifts being handed straight back. Full detail in `projects/chess/learning-system-plan.md` M1. Note the Q4 target of 36 rapid games *played* in the routine is still unmet; these conclusions come from the archive, not new play.
+**Open:**
+- The `job-tracker` skill still targets junior data analyst roles and predates the whole career-direction reframe. Needs a rewrite before it is useful again.
+- Decide how much of the CV repositioning follows from whichever hypotheses survive.
+
+**Status:** Active.
+
+## Priority 3: Blunderbook shipped
+
+The chess learning system made public: repo, manual, landing page. Everything through the end-to-end stranger test is done and it survived being run by a genuinely different chess.com account. What remains has no code blockers: the public repo extraction itself (layout decision, plus a plain `README.md` for the GitHub repo page), genericizing `.claude/commands/chess-review.md`, whether the setup wizard should mention `/chess-explain`, the setup questionnaire flow, and the conversion-drills explanation held over from the 2026-12-06 session.
+
+Then the LinkedIn post, which is the point of the whole exercise -- explicit personal-brand marketing as someone who ships AI-built capability rather than talking about it.
+
+**Status:** Active, one phase from done.
+
+## Priority 4: Trip close-out
+
+Ten days in Pai, then home. Nothing left to plan.
+
+**Status:** Winding down.
+
+## Parked until Israel
+
+**HoTake** (Q4 Goal 3). Portfolio project, no deadline, and deliberately not competing for the next ten days. Working code at `c:\עמרי\HoTake`. The `hotake` Anthropic API key expired 2026-11-20 and needs replacing in the Console before any live-LLM test. `projects/plms-hackathon/tracker.md` still reads as a live hackathon entry and needs a close-out edit.
+
+**Google Workspace API notice** (added 2026-11-25). Affects the `omri-gws-cli` setup. Nothing breaks before 2027-02-01 (MCP enforcement) or 2027-04-01 (Scaled tier billing, and the free Standard tier is the default so inaction costs nothing). Low priority but it is a laptop-time item.
+
+**Chess play itself** (Q4 Goal 2). The 36-rapid-games target is not reachable in ten days and should stop being carried as if it were. The system is built; the first real conclusions landed 2026-12-06 from the archive rather than from new play, and one of them overturned Omri's own standing theory: blunder rate is 8.0% right after the opponent plays accurately and 31.4% right after they make a real mistake. The dangerous moment is the move after they slip, not when they are pressing. Detail in `projects/chess/learning-system-plan.md` M1.
 
 ## Dead / Shelved
 
@@ -43,7 +74,7 @@ The actual purpose of the trip. Decide which job roles to apply to and build a d
 
 ## Hobbies
 
-**Chess:** shamgi on chess.com, member of the Improvers Club. See Parked above for the goal. Ratings and the routine log live in `projects/chess/tracker.md`, updated by the scheduled routine.
+**Chess:** shamgi on chess.com, member of the Improvers Club. Long-term target 1600 rapid (currently 1202), a 2027 number. Ratings and the routine log live in `projects/chess/tracker.md`.
 
 ---
 

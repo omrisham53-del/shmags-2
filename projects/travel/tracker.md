@@ -2,7 +2,7 @@
 
 Solo backpacking trip through Northern/Western Europe, Sept 8 - ~Dec 8 2026 (~13 weeks). Doubles as the mechanism for [Career Direction Exploration](../job-search/tracker.md) -- alumni/professor conversations along the way, not a fixed job search.
 
-**Status:** Active -- **in Pai, Thailand as of 2026-11-28**. Farm volunteering near Lagos ended early (2026-11-21, bad weather) after ~2.5 weeks; 4 nights in Madrid followed, then a flight to Thailand. Pai is the trip's last destination -- Omri plans to head back to Israel in **late December 2026**. Norway, Scotland, London and Portugal legs all complete.
+**Status:** Active -- **in Pai, Thailand as of 2026-11-28**. Farm volunteering near Lagos ended early (2026-11-21, bad weather) after ~2.5 weeks; 4 nights in Madrid followed, then a flight to Thailand. Pai is the trip's last destination -- **flight back to Israel booked, departing 2026-12-22** (confirmed 2026-12-12). Norway, Scotland, London and Portugal legs all complete.
 **Travel style:** Solo, backpacking budget
 **Equipment:** full packing checklist in `equipment-list.md`
 
@@ -64,7 +64,7 @@ Surfing season (Nov-Dec) is peak Atlantic swell. Rota Vicentina Fishermen's Trai
 | Portugal (rest -- Porto/Lisbon, Rota Vicentina) | TBD | -- | Needs to fit around the Ericeira Oct 25 anchor. Now has more room than before, since Nov 3 is no longer a commitment. |
 | **Portugal (Algarve farm, ended)** | ~2026-11-03 -- **2026-11-21** | ~2.5 weeks | **Ended early due to bad weather**, Omri's call. First reported here 2026-11-28, a week after it happened -- never logged in real time. |
 | Madrid | ~2026-11-21/22 -- ~2026-11-25/26 | 4 nights | Unplanned stop between the farm and Thailand. Not previously part of any route. |
-| **Thailand (Pai)** | arrived **2026-11-28** | last destination of the trip | Flew from Madrid. Good connection, working from cafes. Pai is where the trip ends -- Omri is heading back to **Israel in late December 2026** from here, no exact date yet. |
+| **Thailand (Pai)** | arrived **2026-11-28** | last destination of the trip | Flew from Madrid. Good connection, working from cafes. Pai is where the trip ends. **Return flight booked 2026-12-12: departs 2026-12-22.** That fixes the trip's end date after months of it being open. |
 
 **Route order changed 2026-09-18**, from Norway → London → Scotland → Ireland → Portugal to Norway → Scotland (with Dad) → London → Ireland → Portugal. See `decisions/log.md` (2026-09-18 entries) for why.
 
