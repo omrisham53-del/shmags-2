@@ -12,11 +12,16 @@ Date: 2026-12-12 · Goal: Omri decides a career direction, using the Probably Go
 
 ## Summary / key decisions
 
-**A coherent direction is now forming, from three answers:** career capital as the lead route with impact as a tiebreaker, the economic/financial modelling ladder with data skills as a deliberate build, and energy/climate as the preferred but not exclusive domain.
+**The direction, settled across five questions.** Omri wants to become an **economic/financial modelling analyst who owns and presents his own analysis**, in **energy and climate by preference but not exclusively**, in **Israel for now** with relocation as a 2027-2028 option, optimising the next role for **career capital** with impact as a tiebreaker, while deliberately building **data skills** on the job.
+
+The sharpest screening criterion to come out of it: **does this seat own its output and present it to decision-makers, or feed a model to someone else who does?** Two jobs with the same title differ entirely on this, and it is the heaviest-weighted factor by his own answers.
 
 - **Q1. Impact is a strong tiebreaker, not a constraint.** He will not trade skill-building or progression for mission. So within SELF, **Fit and Leverage dominate; Significance and Efficacy break ties.** Lead route is **career capital**, with effective giving as the natural secondary. This immediately weakens the highest-Significance option (development economics / M&E) and strengthens the private-sector renewables path he named himself.
-- **Q2. Economic / financial modelling is the ladder, with data skills as a deliberate build.** Lead every application and the CV with modelling, where his evidence actually is, and treat SQL and product analytics as an on-the-job build that keeps a later tech-analyst pivot open. Two consequences: a real screening question for every role (does this seat touch a data stack or is it pure Excel?), and a reason to reopen the 2026-11-24 call to keep Blunderbook off the CV, since it is his only hard evidence of the data skills he just named.
-- **Q3. Energy and climate preferred, but not exclusive.** Energy-first because the domain edge is real, with a second tier of strong modelling roles in any industry rather than passing on them. Implies a single CV positioned around modelling with real energy depth, not two variants.
+- **Q2. Economic / financial modelling is the ladder, with data skills as a deliberate build.** Lead every application and the CV with modelling, where his evidence actually is, and treat SQL and product analytics as an on-the-job build that keeps a later tech-analyst pivot open. Also a reason to reopen the 2026-11-24 call to keep Blunderbook off the CV, since it is his only hard evidence of the data skills he just named.
+- **Q3. Energy and climate preferred, but not exclusive.** Energy-first because the domain edge is real, with a second tier of strong modelling roles in any industry. Implies a single CV positioned around modelling with real energy depth, not two variants.
+- **Q4. All four employer types in scope, searched and applied to on a rolling basis.** Renewables developers/IPPs, energy project finance and infra investment, economic consultancies and think tanks, climatech companies. **And the 2026-12-22 flight is a change of conditions, not a deadline** -- the criterion before he flies is *some leads*, and the work continues in Israel.
+- **Q5a. Israel first; relocation on the table for 2027-2028.** Gives the AI-policy finding a home (US/UK/Brussels, no Israeli market) rather than discarding it.
+- **Q5b. What energises him is explaining analysis so someone acts on it** -- not the modelling craft, not the surprising result, not system-building. Heavily corroborated by his own record. **Reorders Q4's employer types**: consultancies and think tanks up, commercial/BD seats up over pure financial-analyst seats, and **energy project finance down**, since it is the most modelling-pure and least presenting of the four.
 
 ## Q&A log
 
@@ -56,10 +61,42 @@ Date: 2026-12-12 · Goal: Omri decides a career direction, using the Probably Go
   - It also means the CV probably wants to be positioned once, around modelling with real energy depth, rather than maintained as two variants. Energy depth reads as a specific strength to a non-energy employer too, whereas a de-energised CV reads as generic to everyone.
 - **Flags:** make the two-tier ordering explicit when building the Phase 2 target list, so tier 2 does not swallow the search -> me.
 
+### Q4 - Which employer types should the search target?
+
+- **Asked:** energy and climate in Israel is four employer types, not one. (a) **Renewables developers and IPPs** -- the path he named; commercial, financial, project-finance, BD or regulation analyst at companies that build and operate solar, wind and storage; private, growing, so junior seats exist. (b) **Energy project finance and infrastructure investment** -- a type I had not previously listed and possibly his best fit: banks, infra funds and institutional investors financing energy assets, modelling-heavy by definition, strong pay and progression, and distinct from the FinTech he excluded since it is infrastructure finance rather than consumer financial products; likely the most competitive to enter. (c) **Economic consultancies and think tanks** -- EcoTraders-shaped, plus the Israel Democracy Institute's Climate Change Project; the B2G question made concrete. (d) **Climatech companies and startups** -- roughly 147 Israeli roles listed on climatechjobsboard.com as of October 2026, faster-moving and more likely to touch a real data stack.
+- **My framing going in:** pick no more than two, because seven Israeli working days spreads thin.
+- **Captured, and it corrects my framing:** *"I would like the search to include all options. I don't mind working on this even when I'm in Israel, but I do want to get some leads. I can do both in parallel -- start submitting applications for some employers while searching for the rest of them."*
+- **Consequences:**
+  - **All four employer types are in scope.** No narrowing at this stage.
+  - **The ten-day deadline was partly my own invention and should stop driving the plan.** His actual success criterion for 2026-12-22 is *some leads*, not a finished search. The work continues in Israel, where he will have a desk, a normal timezone, and the ability to take a call without a five-hour offset. I had been treating the flight as a deadline rather than a change of conditions.
+  - **He is asking for rolling search-and-apply, not a phase gate.** Worth being precise that this is *not* the parallel-tracks plan I proposed and he rejected earlier today. That one ran applications before any direction existed. This one runs applications after Q1-Q4 settled the direction, searching employer type by employer type and applying as each is mapped. The ordering he objected to was direction-versus-search, not search-versus-apply.
+  - Practical shape that follows: map one employer type, apply into it, map the next, rather than building a complete target list across all four before sending anything.
+- **Flags:** none. Supersedes the earlier flag about tier 2 swallowing the search, since all tiers are now deliberately in scope.
+
+### Q5a - Geography: Israel only, or remote-abroad in scope?
+
+- **Asked:** Israel is clearly the base, but would he take a remote role for a European or US company? Renewables and climate have genuinely remote-friendly analyst roles, and the Polish passport makes EU employment legal with no visa.
+- **Captured: "Israel first, but relocation is on the table later."** Local search now; the Polish passport treated as a real asset for a 2027-2028 move rather than something to act on in December.
+- **Consequences:** Phase 2 targets Israeli employers. It also gives the AI-policy finding a proper home instead of discarding it -- that path is US/UK/Brussels, has no Israeli market to speak of, and now sits in the 2027-2028 relocation lane rather than being dead. Same for the far larger European renewables market.
+- **Flags:** none.
+
+### Q5b - Fit: what actually energises him in the work? (the heaviest-weighted SELF factor, by his own Q1 answer)
+
+- **Asked:** four candidates drawn from what he has actually done -- getting the numbers right (the modelling craft), finding the answer nobody expected, building the system that produces answers repeatedly, or explaining it so someone acts on it.
+- **Captured: "explaining it so someone acts on it," and only that one.** Not the modelling craft, not the surprising result, not the system-building.
+- **This is the most consequential answer after Q1, and it sits in real tension with Q2.** Q2 chose the economic/financial modelling ladder. Q5b says the part he actually enjoys is the persuasion and the communication. Those are not the same job, and plenty of modelling seats involve almost none of the second.
+  - **Corroborated hard by his own record**, which is why it reads as a real preference rather than an aspiration: he wrote the entire 14-page sustainability paper solo for a team of five, built the Economist-style poster, gave the distinction-track presentation, built three separate explainer pages for Blunderbook including one just to make the pipeline legible to himself, rewrote the portfolio project write-ups after judging the first version unreadable to anyone but him, and has iterated LinkedIn post drafts four times for tone. That is a persuasion-oriented person, consistently, across years and unrelated domains.
+  - **The resolution is not to abandon the modelling ladder.** It is a screening criterion, and a sharp one: **does this seat own its output and present it to decision-makers, or does it feed a model to someone else who does?** Two jobs with the same title differ entirely on this, and under his own weighting it is the difference between good Fit and bad.
+  - **It reorders the four employer types from Q4.** Economic consultancies and think tanks move *up*, because client-facing writing and presenting is the job -- which is awkward, since that is the EcoTraders-shaped path he was ambivalent about, and it suggests his ambivalence was about EcoTraders specifically rather than the work. Commercial and business-development analyst seats at developers move up over pure financial-analyst seats. **Energy project finance moves down**: it is the most modelling-pure of the four and typically the least presenting, so the option I called his possible best fit scores worst on his heaviest factor.
+  - **It also retrospectively explains the product/data-analyst applications going silent as a double mismatch**, not just a skills one. Those roles are dashboards and experiment readouts, not persuasion, so they were a poor Fit even where he was qualified.
+  - **It closes out system-building as a career direction.** Blunderbook and HoTake are real, but by his own answer they are not the thing to organise a career around. They stay portfolio evidence and a credibility multiplier, which is what [[H5]] always said they were.
+- **Flags:** the Q2-versus-Q5b tension should be resolved by role shape rather than by dropping either answer -> settled above, but worth re-testing against real job descriptions in Phase 2.
+
 ## Open flags (pending input)
 
-- Was excluding B2G / government-client work about the sector or about EcoTraders specifically? -> Omri, plus the Probably Good advising call. Matters less now that private-sector renewables leads, but it decides whether consultancies, think tanks and regulators are in scope at all
-- Is development economics / M&E entered via a job or a master's? -> needs a real conversation with someone in the field. Lower priority after Q1 demoted Significance
+- Was excluding B2G / government-client work about the sector or about EcoTraders specifically? -> Omri, plus the Probably Good advising call. **Now urgent rather than academic:** Q5b pushed consultancies and think tanks UP the list, and those are the government-client employers. The question has become "was the ambivalence about EcoTraders, or about the sector?" and his answer changes the top of the target list
 - Reopen the 2026-11-24 decision to keep the chess-analytics project off the CV -> Omri. It is his only concrete evidence of the data skills named in Q2
-- Which specific Israeli renewables developers and IPPs hire at junior level, and what do those job descriptions ask for? -> Phase 2 research, deliberately not done yet
-- Make the Q3 two-tier ordering explicit in the Phase 2 target list so tier 2 does not swallow the search -> me
+- Which specific Israeli renewables developers, IPPs, funds, consultancies and climatech companies hire at junior level, and what do those job descriptions ask for? -> Phase 2 research, one employer type at a time
+- Financial runway and any salary floor -> Omri. Not yet asked, and it determines whether he can hold out for a well-shaped role or needs to take the first decent offer
+- Re-test the Q2-versus-Q5b resolution (own-and-present versus feed-the-model) against real job descriptions -> Phase 2
+- Is development economics / M&E entered via a job or a master's? -> deprioritised after Q1 demoted Significance and Q3/Q4/Q5b settled on energy employers with a presenting component
