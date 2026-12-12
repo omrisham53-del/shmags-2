@@ -11,7 +11,7 @@ The trip has a hard end date for the first time since September: **Omri flies Pa
 
 > Become an **economic/financial modelling analyst who owns and presents his own analysis**, in **energy and climate by preference but not exclusively**, based in **Israel** with relocation as a 2027-2028 option, optimising the next role for **career capital** with impact as a tiebreaker, while deliberately building **data skills** on the job.
 
-**The hard constraint: the runway is tight and he needs income reasonably soon.** That demotes every preference above to a tiebreaker. Nothing in the direction is a reason not to apply.
+**The real deadline is roughly mid-February 2027**, not the flight home and not money running out. He has a fallback (living with parents) and wants to self-fund independent living until then. So this is a preference under funding pressure rather than jeopardy: he can decline a badly-shaped role, and about two months from landing is a normal junior search timeline. He will not take short-term bridge work.
 
 **The one screening criterion that matters most:** does this seat own its output and present it to decision-makers, or feed a model to someone else who does? Two jobs with identical titles differ completely on this, and it is the heaviest-weighted factor by his own answers. An interview question, not an application filter.
 
@@ -19,9 +19,7 @@ The trip has a hard end date for the first time since September: **Omri flies Pa
 
 **Open:**
 - Apply for Probably Good's **free 1:1 advising call**, and re-subscribe to their list. Early rather than late; they are in San Francisco and the call can happen from Israel.
-- **Revisit the six-item exclusion list** in the `job_search_preferences` memory. Set in May from a position of leisure; expensive to maintain on a thin junior market with a tight runway.
-- **Decide on bridge income** (short freelance or contract modelling, AI-tooling work for small firms). Buys time to be selective rather than forcing the first offer.
-- **Reopen the 2026-11-24 call to keep Blunderbook off the CV.** It is his only hard evidence of the data skills the direction names.
+- Target map built 2026-12-12 at `projects/job-search/target-map.md`. Strongest match found is **BDO Israel's Economics & Regulation practice**; the **IDI Climate Change Project** is the highest-Fit employer and is approached by outreach rather than application.
 - Reposition the CV once, around modelling with real energy depth. Canva, so text edits only.
 - Rewrite the `job-tracker` skill, which still targets junior data analyst roles and predates this reframe.
 
@@ -29,7 +27,9 @@ The trip has a hard end date for the first time since September: **Omri flies Pa
 
 **The honest diagnostic**, using Probably Good's own rule of thumb: nine closed applications, four silent, exactly one that reached a work test. That is the **no-interviews** failure mode, pointing at targeting and legibility rather than interview execution. The direction above is the fix for it.
 
-**Status:** Active, top priority. Note the 2026-12-22 flight is a change of conditions, not a deadline -- the criterion before he flies is *some leads*, and the work continues in Israel.
+**Settled 2026-12-12, so stop re-raising:** the six-item exclusion list stays (FinTech, HealthTech, defence, Playtika, Wix, monday.com -- values, not stale preferences); Blunderbook goes on the portfolio and into the CV Projects section once finished, which makes shipping it a job-search dependency; AI-tooling work is permanently off the table; no short-term bridge work.
+
+**Status:** Active, top priority. The 2026-12-22 flight is a change of conditions, not a deadline -- the criterion before he flies is *some leads*, and the work continues in Israel against a mid-February horizon.
 
 ## Priority 2: Blunderbook shipped
 

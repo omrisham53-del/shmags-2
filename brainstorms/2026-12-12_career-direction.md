@@ -14,7 +14,7 @@ Date: 2026-12-12 · Goal: Omri decides a career direction, using the Probably Go
 
 **The direction, settled across six questions.** Omri wants to become an **economic/financial modelling analyst who owns and presents his own analysis**, in **energy and climate by preference but not exclusively**, in **Israel for now** with relocation as a 2027-2028 option, optimising the next role for **career capital** with impact as a tiebreaker, while deliberately building **data skills** on the job.
 
-**Hard constraint, from Q6b: the runway is tight and he needs income reasonably soon.** That demotes every preference below to a strong tiebreaker rather than a filter. Nothing here may be used as a reason not to apply.
+**Timeline constraint, from Q6b as corrected: there is a fallback (living with parents), and the real deadline is roughly mid-February 2027**, the point at which no offer means giving up self-funded independent living. So the preferences below stay real filters rather than being demoted, and roughly two months from landing is a normal junior search timeline rather than a crisis.
 
 The sharpest screening criterion to come out of it: **does this seat own its output and present it to decision-makers, or feed a model to someone else who does?** Two jobs with the same title differ entirely on this, and it is the heaviest-weighted factor by his own answers.
 
@@ -105,14 +105,23 @@ The sharpest screening criterion to come out of it: **does this seat own its out
 ### Q6b - Financial runway
 
 - **Asked:** does he have cushion to hold out for a well-shaped role, or does he need income reasonably soon?
-- **Captured: "tight, need income reasonably soon."** Role shape still matters but cannot be the only filter.
-- **This is the biggest practical constraint in the session and it changes the plan, not just the tone:**
+- **Captured initially as "tight, need income reasonably soon."** Role shape still matters but cannot be the only filter.
+- **CORRECTED by Omri later the same session, and the correction matters more than the original answer.** His actual position: *"I have the option to live with my parents and save money but want to live alone or with a partner until mid February, and want to fund that myself. I won't take a short term work for that need."*
+- **So this is not a tight runway in the sense I read it.** There is a real fallback (move in with parents), the pressure is bounded (self-funding independent living until roughly mid-February 2027), and the worst case is a living-situation downgrade rather than running out of money. That is a preference under funding pressure, not financial jeopardy, and **it reverses most of what I inferred from the first answer:**
+  - **The own-and-present criterion goes back to being a real filter, not just a tiebreaker.** He can decline a badly-shaped role.
+  - **Tier 4 (strong modelling roles outside energy) returns to secondary** rather than being promoted to a co-equal part of the search.
+  - **The IDI think tank moves UP, not down.** Its main drawback was low pay against a tight runway. With a fallback in place he can absorb a lower-paying role that scores highest on his heaviest factor, which is exactly the trade a bounded runway makes affordable.
+  - **Bridge income is closed, by his own statement**, and not because the question was misunderstood: he will not take short-term work for this need. Stop raising it.
+  - **It reinforces the career-capital route rather than undercutting it.** A fallback is precisely what makes it rational to optimise the first role for what it builds instead of what it pays.
+- **The useful reframe:** the real deadline is not the 2026-12-22 flight and not money running out. It is **mid-February 2027**, the point at which no offer means giving up living independently. That is roughly two months from landing, which is a normal junior job-search timeline rather than a crisis one.
+- **What I wrongly inferred from the first phrasing, kept for the record since the reasoning was followed for a while:**
   - **The own-and-present criterion from Q5b demotes from a filter to a strong preference.** It still decides between two live options and it is still the thing to ask about in interviews, but it cannot be used to decline applying.
   - **Q3's second tier stops being a fallback and becomes a real part of the search.** Strong modelling roles outside energy get applied to on their merits, not only after energy is exhausted.
   - **It reinforces rather than contradicts Q1.** He already chose career capital over impact; a tight runway points the same way. The two answers are consistent, which is a good sign the direction is honest rather than aspirational. It does mean **effective giving moves from "attractive secondary" to "later," since it needs disposable income he does not have yet.**
   - **The exclusion list in `job_search_preferences` needs revisiting, and this is the moment.** FinTech, HealthTech, defence, Playtika, Wix and monday.com were all excluded in May from a position of leisure, with a student job still running and no deadline. Nine rejections and a tight runway later, maintaining a six-item exclusion list on a thin junior market is expensive. Worth deciding which exclusions are real values and which were preferences he can no longer afford.
   - **Bridge income is worth considering rather than ignoring**, given he has a marketable and unusual skill stack: short freelance or contract analytical work, financial or policy modelling, or Claude Code and AI-tooling work for small firms. Not a career plan, and explicitly not a substitute for the search, but it buys time to be selective rather than forcing the first offer. Flagged as an option for Omri to accept or reject, not pushed.
   - One honest note on sequencing: a tight runway sits in tension with the direction-first ordering he chose earlier today. That tension is now resolved in practice, since the direction work finished in a single session rather than consuming the week. The search starts now.
+- **Flags updated:** bridge income is closed, not open. The exclusion-list question was answered separately and the list stands.
 - **Flags:** revisit the six-item exclusion list -> Omri. Decide on bridge income -> Omri.
 
 ## Open flags -- ANSWERED 2026-12-12

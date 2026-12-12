@@ -120,17 +120,17 @@ Produced by a six-question `grill-me` session. Full reasoning and the running Q&
 | Israel or abroad? | **Israel first**, relocation on the table for 2027-2028 | Polish passport is a real asset later. Gives the AI-policy path a home rather than killing it |
 | What actually energises him? | **Explaining analysis so someone acts on it.** Only that | The heaviest-weighted factor. Reorders everything below |
 | Was B2G about the work or EcoTraders? | **Mixed: fine as a client, not as the only client** | Target consultancies with a **diverse private and public client book**. Avoid single-ministry shops |
-| Runway? | **Tight, needs income reasonably soon** | Every preference above demotes to a tiebreaker. Nothing here is a reason not to apply |
+| Runway? | **Bounded, not tight.** Fallback is living with parents; he wants to self-fund independent living to roughly **mid-February 2027**, and will not take short-term work for it | Preferences above stay real filters. The deadline is mid-Feb, which is a normal junior search timeline, not a crisis. Makes the lower-paying high-Fit options affordable |
 
 ### The one screening criterion that matters most
 
 **Does this seat own its output and present it to decision-makers, or does it feed a model to someone else who does?**
 
-Two jobs with identical titles differ completely on this. It is the heaviest-weighted factor by his own answers, and it is a question to ask in every interview. It is a preference rather than a filter, because of the runway.
+Two jobs with identical titles differ completely on this. It is the heaviest-weighted factor by his own answers, and it is a question to ask in every interview. It is a real filter, not just a tiebreaker, because the fallback makes declining a badly-shaped role affordable.
 
 ### Target employer types, reordered by what he actually said
 
-Reordered from the original four by Q5b (presenting beats modelling purity), Q6a (diverse client book), and Q6b (runway, so nothing is excluded on preference).
+Reordered from the original four by Q5b (presenting beats modelling purity), Q6a (diverse client book), and Q6b as corrected (a bounded runway with a fallback, so high-Fit options stay affordable even at lower pay).
 
 1. **Economic consultancies with a diverse client base.** Highest Fit, because client-facing writing and presenting *is* the job, and it is the closest match to work he has done. Gated on a mixed private/public book rather than a single ministry. Moved up, which is awkward given it is EcoTraders-shaped, and that is the point: the ambivalence was about EcoTraders, not the work.
 2. **Renewables developers and IPPs.** The path he named himself. Favour **commercial and business-development** analyst seats over pure financial-analyst seats, since those carry the presenting component. His grid-connection and tariff work maps onto their core commercial constraint.
@@ -140,7 +140,7 @@ Reordered from the original four by Q5b (presenting beats modelling purity), Q6a
 
 ### Dropped, and why
 
-- **Development economics / M&E.** Was the highest-Significance option, and Significance is now the lowest-weighted factor. Likely needs a master's, which is incompatible with a tight runway. Closed rather than parked.
+- **Development economics / M&E.** Was the highest-Significance option, and Significance is now the lowest-weighted factor. Likely needs a master's, which does not fit a mid-February timeline. Closed rather than parked, though the master's route could be revisited for a later application cycle if he ever wants it.
 - **AI policy.** No Israeli market: no dedicated academic programmes, no role-specific demand or salary data. The roles are US, UK and Brussels (Institute for Security and Technology, GovAI, `aisafetycareers.com`). Moved into the 2027-2028 relocation lane rather than dropped.
 - **System-building as a career.** Blunderbook and HoTake are real, but by his own Fit answer they are not the thing to organise a career around. They stay portfolio evidence and a credibility multiplier.
 
@@ -175,7 +175,7 @@ Ship Blunderbook and the LinkedIn post behind it. It is the only thing that make
 
 **Still owed**
 
-- [ ] **Bridge income, re-asked properly.** The original question landed badly because the only example given was AI-tooling work, which he has now ruled out. The actual question has nothing to do with AI: would he take any short paid work during the search, purely so runway pressure does not force him into the first offer over a better-shaped one?
+- [x] **Bridge income: CLOSED, no.** Omri's own statement, and not a misunderstanding: *"I won't take a short term work for that need."* Stop raising it.
 
 - [ ] **Revisit the six-item exclusion list** in `job_search_preferences` (FinTech, HealthTech, defence, Playtika, Wix, monday.com). All set in May from a position of leisure, with a student job running and no deadline. A tight runway on a thin junior market makes a six-item exclusion list expensive. Which are real values, and which were preferences he can no longer afford?
 - [ ] **Bridge income, yes or no.** Short freelance or contract analytical work, financial or policy modelling, or AI-tooling work for small firms. Not a career plan and not a substitute for the search, but it buys time to be selective instead of forcing the first offer
