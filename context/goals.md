@@ -4,12 +4,14 @@
 
 **Revision 2026-12-12:** the return date is now fixed -- Omri flies home on 2026-12-22, so Q4 ends with him in Israel. Two changes follow. The job search no longer waits for Goal 1 to complete; both run in parallel for the ten days left abroad, because the two feed each other and Israeli hiring goes quiet over the last week of December. And Goal 2's 36-game target is formally conceded rather than carried as if it were still live.
 
-## Q4 Goal 1: Career direction clarity
+## Q4 Goal 1: Career direction clarity -- ACHIEVED 2026-12-12
 - Decide which job roles to apply to
 - Build a deeper understanding of the field and career path he wants
 - **Method, chosen 2026-12-12:** the Probably Good career-planning sequence (SELF framework, testable career hypotheses, then falsify them). Write-up and five candidate hypotheses in `projects/job-search/career-direction.md`
 - **No longer gates the job search.** Revised 2026-12-12: applications restart immediately and run alongside this, not after it
-- Concrete deliverable by 2026-12-22: his own hypothesis set, narrowed by real job descriptions and at least a few conversations, plus Probably Good's free 1:1 advising call requested
+- **Settled 2026-12-12** in a six-question `grill-me` session on the Probably Good method (`brainstorms/2026-12-12_career-direction.md`), graduated into `projects/job-search/career-direction.md`: economic/financial modelling analyst who owns and presents his own analysis, energy and climate preferred but not exclusive, Israel-based with relocation a 2027-2028 option, career capital as the lead route with impact as a tiebreaker, data skills as a deliberate on-the-job build
+- Two sub-questions resolved in the same session: the B2G exclusion (the real criterion is a diverse client book, not sector avoidance) and the financial runway (tight, which demotes every preference to a tiebreaker)
+- Still owed, but not gating: Probably Good's free 1:1 advising call requested, and the search itself now running
 
 ## Q4 Goal 2: Chess conclusions
 - Original target: 36 rapid games analyzed (about 3 weeks at 4 sessions/week), locked 2026-11-13

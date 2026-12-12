@@ -12,7 +12,9 @@ Date: 2026-12-12 · Goal: Omri decides a career direction, using the Probably Go
 
 ## Summary / key decisions
 
-**The direction, settled across five questions.** Omri wants to become an **economic/financial modelling analyst who owns and presents his own analysis**, in **energy and climate by preference but not exclusively**, in **Israel for now** with relocation as a 2027-2028 option, optimising the next role for **career capital** with impact as a tiebreaker, while deliberately building **data skills** on the job.
+**The direction, settled across six questions.** Omri wants to become an **economic/financial modelling analyst who owns and presents his own analysis**, in **energy and climate by preference but not exclusively**, in **Israel for now** with relocation as a 2027-2028 option, optimising the next role for **career capital** with impact as a tiebreaker, while deliberately building **data skills** on the job.
+
+**Hard constraint, from Q6b: the runway is tight and he needs income reasonably soon.** That demotes every preference below to a strong tiebreaker rather than a filter. Nothing here may be used as a reason not to apply.
 
 The sharpest screening criterion to come out of it: **does this seat own its output and present it to decision-makers, or feed a model to someone else who does?** Two jobs with the same title differ entirely on this, and it is the heaviest-weighted factor by his own answers.
 
@@ -92,11 +94,35 @@ The sharpest screening criterion to come out of it: **does this seat own its out
   - **It closes out system-building as a career direction.** Blunderbook and HoTake are real, but by his own answer they are not the thing to organise a career around. They stay portfolio evidence and a credibility multiplier, which is what [[H5]] always said they were.
 - **Flags:** the Q2-versus-Q5b tension should be resolved by role shape rather than by dropping either answer -> settled above, but worth re-testing against real job descriptions in Phase 2.
 
+### Q6a - B2G, resolved: was EcoTraders the work or the circumstances?
+
+- **Asked:** Q5b pushed consultancies and think tanks to the top of the list, and those are the government-client employers, so the B2G exclusion stopped being academic. Was the frustration the government-client work itself, or the circumstances?
+- **Captured: "mixed -- fine as a client, not as the only client."** Government work is good to have in the mix and he is credible at it, but an employer whose entire book is one ministry has the structural problem.
+- **This closes the flag that had been open all session.** The operative criterion is now specific and checkable: **target consultancies with a diverse private and public client base; avoid single-ministry shops.** That is a question to ask directly in any consultancy conversation, and it is answerable from a company's own website.
+- It also retires the blanket "B2G excluded" line in the `job_search_preferences` memory, which dated from the gaming-era search and was never re-examined.
+- **Flags:** none, resolved.
+
+### Q6b - Financial runway
+
+- **Asked:** does he have cushion to hold out for a well-shaped role, or does he need income reasonably soon?
+- **Captured: "tight, need income reasonably soon."** Role shape still matters but cannot be the only filter.
+- **This is the biggest practical constraint in the session and it changes the plan, not just the tone:**
+  - **The own-and-present criterion from Q5b demotes from a filter to a strong preference.** It still decides between two live options and it is still the thing to ask about in interviews, but it cannot be used to decline applying.
+  - **Q3's second tier stops being a fallback and becomes a real part of the search.** Strong modelling roles outside energy get applied to on their merits, not only after energy is exhausted.
+  - **It reinforces rather than contradicts Q1.** He already chose career capital over impact; a tight runway points the same way. The two answers are consistent, which is a good sign the direction is honest rather than aspirational. It does mean **effective giving moves from "attractive secondary" to "later," since it needs disposable income he does not have yet.**
+  - **The exclusion list in `job_search_preferences` needs revisiting, and this is the moment.** FinTech, HealthTech, defence, Playtika, Wix and monday.com were all excluded in May from a position of leisure, with a student job still running and no deadline. Nine rejections and a tight runway later, maintaining a six-item exclusion list on a thin junior market is expensive. Worth deciding which exclusions are real values and which were preferences he can no longer afford.
+  - **Bridge income is worth considering rather than ignoring**, given he has a marketable and unusual skill stack: short freelance or contract analytical work, financial or policy modelling, or Claude Code and AI-tooling work for small firms. Not a career plan, and explicitly not a substitute for the search, but it buys time to be selective rather than forcing the first offer. Flagged as an option for Omri to accept or reject, not pushed.
+  - One honest note on sequencing: a tight runway sits in tension with the direction-first ordering he chose earlier today. That tension is now resolved in practice, since the direction work finished in a single session rather than consuming the week. The search starts now.
+- **Flags:** revisit the six-item exclusion list -> Omri. Decide on bridge income -> Omri.
+
 ## Open flags (pending input)
 
-- Was excluding B2G / government-client work about the sector or about EcoTraders specifically? -> Omri, plus the Probably Good advising call. **Now urgent rather than academic:** Q5b pushed consultancies and think tanks UP the list, and those are the government-client employers. The question has become "was the ambivalence about EcoTraders, or about the sector?" and his answer changes the top of the target list
+**Resolved this session:** the B2G question (Q6a -- diverse client base is the real criterion, not sector avoidance).
+
+- Revisit the six-item exclusion list in `job_search_preferences` (FinTech, HealthTech, defence, Playtika, Wix, monday.com), all set in May from a position of leisure -> Omri. A tight runway and a thin junior market make a six-item exclusion list expensive
+- Decide whether to pursue bridge income (short freelance/contract modelling or AI-tooling work) to buy time to be selective -> Omri
 - Reopen the 2026-11-24 decision to keep the chess-analytics project off the CV -> Omri. It is his only concrete evidence of the data skills named in Q2
-- Which specific Israeli renewables developers, IPPs, funds, consultancies and climatech companies hire at junior level, and what do those job descriptions ask for? -> Phase 2 research, one employer type at a time
-- Financial runway and any salary floor -> Omri. Not yet asked, and it determines whether he can hold out for a well-shaped role or needs to take the first decent offer
+- Which specific Israeli renewables developers, IPPs, funds, consultancies and climatech companies hire at junior level, and what do those job descriptions ask for? -> Phase 2 research, one employer type at a time, starting now
 - Re-test the Q2-versus-Q5b resolution (own-and-present versus feed-the-model) against real job descriptions -> Phase 2
-- Is development economics / M&E entered via a job or a master's? -> deprioritised after Q1 demoted Significance and Q3/Q4/Q5b settled on energy employers with a presenting component
+- Apply for Probably Good's free 1:1 advising call, and re-subscribe to their list -> Omri, early rather than late since they are in San Francisco and the call can happen from Israel
+- Is development economics / M&E entered via a job or a master's? -> deprioritised, and effectively closed by Q6b: a master's is not compatible with needing income soon

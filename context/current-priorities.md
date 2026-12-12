@@ -1,41 +1,37 @@
 # Current Priorities
 
-*Last updated: 2026-12-12 (full re-derivation: return flight booked, MoonActive closed, job search restarted, career direction now has a real method behind it)*
+*Last updated: 2026-12-12 (full re-derivation, then revised the same day: career direction SETTLED via the Probably Good brainstorm, B2G resolved, tight runway recorded)*
 *Previous full re-derivations: 2026-11-13, 2026-10-19. Q4 goals live in `context/goals.md`.*
 
 The trip has a hard end date for the first time since September: **Omri flies Pai to Israel on 2026-12-22.** Ten days left abroad, and he has named what they are for. Everything below is ordered against that.
 
-## Priority 1: Career direction clarity (Q4 Goal 1)
+## Priority 1: Job search, with the direction now settled
 
-The actual purpose of the trip, and the thing that has gated the job search since July. It now has a method rather than an intention: the **Probably Good** career-planning sequence (probablygood.org), which Omri signed up for in July 2026 and never worked through. Full write-up in `projects/job-search/career-direction.md`.
+**Q4 Goal 1 is DONE as of 2026-12-12.** Career direction was settled in a six-question `grill-me` session on the Probably Good method (`brainstorms/2026-12-12_career-direction.md`), and the result graduated into `projects/job-search/career-direction.md`.
 
-The method in one line: score options on **SELF** (Significance, Efficacy, Leverage, Fit), pick a route (direct work / career capital / effective giving), write testable career hypotheses rather than a plan, then go falsify them by reading job descriptions and talking to people.
+> Become an **economic/financial modelling analyst who owns and presents his own analysis**, in **energy and climate by preference but not exclusively**, based in **Israel** with relocation as a 2027-2028 option, optimising the next role for **career capital** with impact as a tiebreaker, while deliberately building **data skills** on the job.
 
-**Open, in order:**
-- **Run the brainstorm.** A `grill-me` session on the Probably Good method, capturing his own answers rather than reacting to a drafted table. The five hypotheses currently in the file were written by me from the repo and are input, not a shortlist.
-- Apply for Probably Good's **free 1:1 advising call** -- highest-value single item, and it answers exactly the question this goal is stuck on. Do it early; they are in San Francisco and the call can happen from Israel.
-- Re-subscribe to their list. He was dropped after not clicking the 2026-10-08 re-engagement email.
-- Settle the open B2G question (was excluding government-client work about the sector, or about EcoTraders specifically?) through the brainstorm and the call, not by assumption.
+**The hard constraint: the runway is tight and he needs income reasonably soon.** That demotes every preference above to a tiebreaker. Nothing in the direction is a reason not to apply.
 
-**Status:** Active, and the gate on Priority 2.
+**The one screening criterion that matters most:** does this seat own its output and present it to decision-makers, or feed a model to someone else who does? Two jobs with identical titles differ completely on this, and it is the heaviest-weighted factor by his own answers. An interview question, not an application filter.
 
-## Priority 2: Job search, restarted (2026-12-12)
-
-The July pause is over as a policy, but **Priority 1 comes first and gates this.** A parallel-tracks plan was proposed and reverted the same day at Omri's call: without the direction work actually done, the search just repeats the untargeted pattern that produced four silent applications. Accepted cost, flagged and overruled: Israeli hiring thins out over the last week of December, so applications probably land in January rather than before he lands on 2026-12-22.
-
-**MoonActive is closed.** Rejected at the home-test stage, message received 2026-12-12. Both roles. Second MoonActive rejection of the year after the May Game Economy Manager role, so gaming is a weak lane to keep pushing.
-
-**The honest diagnostic**, using Probably Good's own rule of thumb: nine closed applications, four of them silent, exactly one that reached a work test. That is the **no-interviews** failure mode, which points at targeting and legibility rather than interview execution. The fix is upstream of interview prep.
-
-**A path that was missing until Omri named it (2026-12-12):** analyst roles at **Israeli renewable energy companies** -- developers, IPPs and storage, in commercial, financial, project-finance or regulation seats. Private sector, so it dissolves the B2G question rather than leaving it open, and it is arguably the closest match to work he has already done (the seminar paper's self-generation and grid-connection-freeze modelling, the EcoTraders NPV and tariff work). Needs verifying in Phase 2.
+**Target employer types, in order:** economic consultancies with a **diverse** private/public client book (highest Fit, and the B2G question resolved to "fine as a client, not as the only client"), renewables developers and IPPs favouring commercial and BD seats over pure financial ones, climatech companies, strong modelling roles outside energy, and energy project finance opportunistically. Searched and applied to on a rolling basis: map one type, apply into it, map the next.
 
 **Open:**
-- The `job-tracker` skill still targets junior data analyst roles and predates the whole career-direction reframe. Needs a rewrite before it is useful again.
-- Decide how much of the CV repositioning follows from whichever hypotheses survive.
+- Apply for Probably Good's **free 1:1 advising call**, and re-subscribe to their list. Early rather than late; they are in San Francisco and the call can happen from Israel.
+- **Revisit the six-item exclusion list** in the `job_search_preferences` memory. Set in May from a position of leisure; expensive to maintain on a thin junior market with a tight runway.
+- **Decide on bridge income** (short freelance or contract modelling, AI-tooling work for small firms). Buys time to be selective rather than forcing the first offer.
+- **Reopen the 2026-11-24 call to keep Blunderbook off the CV.** It is his only hard evidence of the data skills the direction names.
+- Reposition the CV once, around modelling with real energy depth. Canva, so text edits only.
+- Rewrite the `job-tracker` skill, which still targets junior data analyst roles and predates this reframe.
 
-**Status:** Active.
+**MoonActive is closed.** Rejected at the home-test stage 2026-12-12, both roles, after a May rejection for Game Economy Manager. Gaming is a weak lane to keep pushing.
 
-## Priority 3: Blunderbook shipped
+**The honest diagnostic**, using Probably Good's own rule of thumb: nine closed applications, four silent, exactly one that reached a work test. That is the **no-interviews** failure mode, pointing at targeting and legibility rather than interview execution. The direction above is the fix for it.
+
+**Status:** Active, top priority. Note the 2026-12-22 flight is a change of conditions, not a deadline -- the criterion before he flies is *some leads*, and the work continues in Israel.
+
+## Priority 2: Blunderbook shipped
 
 The chess learning system made public: repo, manual, landing page. Everything through the end-to-end stranger test is done and it survived being run by a genuinely different chess.com account. What remains has no code blockers: the public repo extraction itself (layout decision, plus a plain `README.md` for the GitHub repo page), genericizing `.claude/commands/chess-review.md`, whether the setup wizard should mention `/chess-explain`, the setup questionnaire flow, and the conversion-drills explanation held over from the 2026-12-06 session.
 
@@ -43,7 +39,7 @@ Then the LinkedIn post, which is the point of the whole exercise -- explicit per
 
 **Status:** Active, one phase from done.
 
-## Priority 4: Trip close-out
+## Priority 3: Trip close-out
 
 Ten days in Pai, then home. Nothing left to plan.
 

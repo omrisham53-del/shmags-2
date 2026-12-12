@@ -103,69 +103,70 @@ Nine closed applications. One formal no after a filmed interview (Bank of Israel
 
 ---
 
-## Candidate hypotheses
+## THE DIRECTION (settled 2026-12-12)
 
-**Drafted as a starting point, not chosen.** These are mine, built from the repo. Omri's job is to cut, rewrite, and add -- especially add, since the ones he generates himself are the ones that will survive contact with a real conversation.
+Produced by a six-question `grill-me` session. Full reasoning and the running Q&A in [brainstorms/2026-12-12_career-direction.md](../../brainstorms/2026-12-12_career-direction.md). This supersedes the five hypotheses I had drafted from the repo, which were input and are no longer the live set.
 
-| # | Hypothesis | SELF read | How to test it in 10 days |
-|---|-----------|-----------|---------------------------|
-| H1 | **Climate/energy economics at an Israeli consultancy or NGO.** "I care about climate and I'm good at techno-economic modelling for government, so maybe I could contribute through energy-policy analysis." | S high, E mixed (policy work is slow and hard to attribute), **L high -- this is his actual comparative advantage**, F high | He has already done exactly this job. Read 5 job descriptions, talk to 2 people, and check whether the Israeli market has junior seats or only senior ones |
-| H2 | **Development economics / M&E at a global-health or development organisation.** Same analytical core, different cause, much bigger measured scale. | **S very high**, **E very high** (best evidence base of any cause area), L medium, F medium -- unknown domain, likely needs a master's | Read Probably Good's own profiles on development economics and M&E. Check whether the entry point is a job or a degree |
-| H3 | **Data/economic analyst at a mission-driven company, impact secondary to career capital.** Take the role that builds the skill stack and credibility, give via donations, revisit in 2-3 years. | S low-medium, E n/a, **L via career capital**, **F highest -- most likely to actually get hired** | This is the lane the existing applications were already in. Test whether a stronger, better-targeted version converts |
-| H4 | **AI policy or AI governance, economics angle.** His AI tooling fluency plus policy-analysis training is a genuinely unusual pair. | **S very high and rising**, E uncertain, L high if he gets in, **F uncertain -- the Israeli market here is thin** | One honest hour: does Israel have AI-policy seats at all, or is this a US/UK/Brussels path? If the latter, the Polish passport matters |
-| H5 | **Keep building and let the work do the applying.** Blunderbook and HoTake as public evidence, with a LinkedIn post behind each. | Not a job, a multiplier on all four above | Already in progress. Blunderbook ships this week |
+> Become an **economic/financial modelling analyst who owns and presents his own analysis**, in **energy and climate by preference but not exclusively**, based in **Israel** with relocation as a 2027-2028 option, optimising the next role for **career capital** with impact as a tiebreaker, while deliberately building **data skills** on the job.
 
-**B2G: OPEN, by Omri's call (2026-12-12).** Asked directly whether the exclusion was about the sector or about EcoTraders, he said he is unsure and wants it treated as open rather than letting either side win silently. So H1 stays live, and this becomes one of the questions to put to the Probably Good advising call and to outreach conversations. The useful version of the question for someone in the field: is slow timelines and thin budgets inherent to government-client work, or was that EcoTraders being a two-person shop where he was the part-time student?
+**What he decided, in his own answers:**
 
-**The original conflict, for the record.** His own stated job-search preferences (the `job_search_preferences` memory, written during the gaming-era search) explicitly exclude **B2G / government clients**. H1 is substantially government-client work -- it is the job he already did at EcoTraders. That list is historical and marked as such, but this item should not be quietly dropped on either side. The question for Omri: was excluding B2G about the sector itself, or about EcoTraders specifically being part-time, slow-moving, and a career dead end? Those point in opposite directions.
+| Question | Answer | What it rules in or out |
+|---|---|---|
+| How much does impact drive this? | A **strong tiebreaker**, not a constraint. Will not trade skill-building or progression for mission | Fit and Leverage dominate SELF; Significance and Efficacy break ties. **Career capital** is the lead route |
+| Which analyst, over 3 years? | **Economic/financial modelling**, with data skills as a deliberate on-the-job build | Rules out product/data-analyst targeting, which is where he was weakest. Keeps a tech-analyst pivot open later |
+| Energy and climate, or domain-agnostic? | **Energy preferred, not exclusive** | Energy-first, with strong modelling roles elsewhere genuinely in scope rather than a fallback |
+| Which employer types? | **All four**, rolling search-and-apply | No narrowing. Map one type, apply into it, map the next |
+| Israel or abroad? | **Israel first**, relocation on the table for 2027-2028 | Polish passport is a real asset later. Gives the AI-policy path a home rather than killing it |
+| What actually energises him? | **Explaining analysis so someone acts on it.** Only that | The heaviest-weighted factor. Reorders everything below |
+| Was B2G about the work or EcoTraders? | **Mixed: fine as a client, not as the only client** | Target consultancies with a **diverse private and public client book**. Avoid single-ministry shops |
+| Runway? | **Tight, needs income reasonably soon** | Every preference above demotes to a tiebreaker. Nothing here is a reason not to apply |
 
-### What the first real market check turned up (2026-12-12)
+### The one screening criterion that matters most
 
-Two searches, and one of them reshaped a hypothesis rather than confirming it.
+**Does this seat own its output and present it to decision-makers, or does it feed a model to someone else who does?**
 
-- **H1 has a concrete front door.** `climatechjobsboard.com` is a dedicated Israeli climatech/cleantech board, listing roughly 147 open roles across the sector as of October 2026. That is a real pipeline rather than a guess. On the policy side specifically, the **Israel Democracy Institute** runs a Climate Change Project doing macroeconomic climate research, which is close to exactly what Omri did at EcoTraders but at a think tank rather than a consultancy.
-- **H4 is probably not an Israeli path.** Israel has no dedicated academic programmes in AI governance and no role-specific salary or demand data, which is the signature of a field that has not formed locally yet. The actual roles sit in the US, UK and Brussels: the Institute for Security and Technology, GovAI (`governance.ai`), and the listings aggregated at `aisafetycareers.com`. Pay is high where the roles exist (AI policy analyst roughly $100-150K in the US, with a specific IST analyst posting at $80-100K starting January 2027). **So H4 does not compete with the others as a next job in Israel.** If it is pursued it is a relocation or remote-abroad path, which is where the Polish passport stops being trivia, and realistically a 2027-2028 move rather than a December application.
+Two jobs with identical titles differ completely on this. It is the heaviest-weighted factor by his own answers, and it is a question to ask in every interview. It is a preference rather than a filter, because of the runway.
 
-### Sequencing: direction FIRST, then the search (Omri's call, 2026-12-12)
+### Target employer types, reordered by what he actually said
 
-Reverting the parallel-tracks decision made earlier the same day. Omri's words: *"you already jumped straight into the job search, without us brainstorming first to understand what direction I want... taking the Probably Good model to first get a direction and then proceed with the job search is the right step forward."*
+Reordered from the original four by Q5b (presenting beats modelling purity), Q6a (diverse client book), and Q6b (runway, so nothing is excluded on preference).
 
-He is right that the order was broken in practice. The hypothesis table below was drafted by me from the repo, then immediately followed by a recommended target list for the week, which is the search running ahead of the direction work it was supposed to depend on. The method's own Step 3 says the hypotheses come from the person, and the standing preference [[feedback_interactive_prep_skills]] says the same thing: draw out his ideas, write the artifact last.
+1. **Economic consultancies with a diverse client base.** Highest Fit, because client-facing writing and presenting *is* the job, and it is the closest match to work he has done. Gated on a mixed private/public book rather than a single ministry. Moved up, which is awkward given it is EcoTraders-shaped, and that is the point: the ambivalence was about EcoTraders, not the work.
+2. **Renewables developers and IPPs.** The path he named himself. Favour **commercial and business-development** analyst seats over pure financial-analyst seats, since those carry the presenting component. His grid-connection and tariff work maps onto their core commercial constraint.
+3. **Climatech companies.** Faster-moving, more likely to touch a real data stack (which Q2 wants), decent Fit. Roughly 147 Israeli roles listed on `climatechjobsboard.com` as of October 2026.
+4. **Strong modelling roles outside energy.** A real part of the search, not a fallback, per Q3 and Q6b.
+5. **Energy project finance and infrastructure investment.** Apply opportunistically. I had called this his likely best fit and was wrong: it is the most modelling-pure and least presenting of the types, so it scores worst on his heaviest factor, and it is also the hardest to enter at junior level.
 
-My concern on the record, raised and overruled: Israeli hiring thins out over the last week of December, so direction-first probably means applications land in January rather than before he lands. He has weighed that and chosen direction first anyway. That is the decision.
+### Dropped, and why
 
-**So everything below is input to a brainstorm, not a shortlist.** The recommended-week plan that briefly sat here is withdrawn.
+- **Development economics / M&E.** Was the highest-Significance option, and Significance is now the lowest-weighted factor. Likely needs a master's, which is incompatible with a tight runway. Closed rather than parked.
+- **AI policy.** No Israeli market: no dedicated academic programmes, no role-specific demand or salary data. The roles are US, UK and Brussels (Institute for Security and Technology, GovAI, `aisafetycareers.com`). Moved into the 2027-2028 relocation lane rather than dropped.
+- **System-building as a career.** Blunderbook and HoTake are real, but by his own Fit answer they are not the thing to organise a career around. They stay portfolio evidence and a credibility multiplier.
 
-### The path I missed, and Omri caught (2026-12-12)
+### Running regardless
 
-**Analyst roles at Israeli renewable energy companies** -- developers, IPPs, and storage players, in commercial, financial, project-finance, business-development, or regulation analyst seats. Not consultancy, not a think tank, not a mission-driven tech company. A real and growing private-sector industry in Israel.
+Ship Blunderbook and the LinkedIn post behind it. It is the only thing that makes one year out of a BA read as "builds real things," and it is also his only hard evidence of the data skills named above.
 
-Why this is likely stronger than anything I drafted:
+## Next actions
 
-- It **dissolves the B2G question** instead of leaving it open. These are private companies with private economics.
-- It is the **closest match to work he has actually done**, more so than H1. The seminar paper modelled self-generation against grid supply, effective tariffs, and the Electricity Authority's grid-connection freeze (27,000 MW of requests against a fraction of that in capacity). That freeze is precisely these companies' central commercial constraint. The EcoTraders models were NPV, payback thresholds, degradation, and TAOZ tariff weighting, which is project economics.
-- It keeps the climate and energy motivation **without** requiring him to accept government timelines or NGO pay.
-- The sector is growing fast, which is where junior seats actually exist.
+**Phase 1: direction -- DONE 2026-12-12.** Settled in one session rather than consuming the week, which resolves the tension between the direction-first ordering and the tight runway.
 
-Open and deliberately unverified for now, since checking it is search work and the direction work comes first: which specific Israeli developers and IPPs are hiring at junior level, and what those job descriptions actually ask for.
-
-**Honest read across the drafted five:** H1 is where his evidence is strongest and his story needs no explaining. H3 is where he is most likely to get an offer in the next two months. H2 and H4 are the ones that would most change his trajectory and are the least tested, which is exactly why they deserve the exploration time rather than more applications. H5 is not a competing option and should run regardless.
-
----
-
-## Next actions, in order
-
-**Phase 1: direction (do this first, it gates the rest)**
-
-- [ ] **Run the brainstorm.** A `grill-me` session structured on the Probably Good method, capturing Omri's own answers rather than reacting to my drafts. Output goes to `brainstorms/2026-12-12_career-direction.md` and the hypothesis set in this file gets rewritten from it
-- [ ] **Apply for Probably Good's free 1:1 advising call.** Do this at the start, not the end, because they are in San Francisco and the scheduling queue takes time. The call itself can happen from Israel
+- [x] Run the brainstorm -> `brainstorms/2026-12-12_career-direction.md`, six questions
+- [x] Settle the B2G question -> diverse client book is the real criterion, not sector avoidance
+- [ ] **Apply for Probably Good's free 1:1 advising call.** Do it early, not late: they are in San Francisco and the call can happen from Israel
 - [ ] Re-subscribe at probablygood.org (dropped off the list after the 2026-10-08 re-engagement email)
-- [ ] Settle the open B2G question through the brainstorm and the advising call rather than by assumption
 
-**Phase 2: search (only once Phase 1 produces a direction)**
+**Phase 2: search -- starts now**
 
-- [ ] For each surviving hypothesis: read 5 real job descriptions and list what they ask for against what he has
-- [ ] Verify the renewables-developer path: which Israeli companies, which seats, what they want
+- [ ] Map employer type 1 (consultancies with a diverse client book), then apply into it, then map type 2. Rolling, not a complete list before anything is sent
+- [ ] For each: read 5 real job descriptions and test the own-and-present criterion against what they actually describe
+- [ ] Reposition the CV once, around modelling with real energy depth. Canva, so text edits only (see [[cv_canva_english]], [[feedback_edit_dont_redesign]])
 - [ ] Pick 3-5 people to reach out to, one specific question each
-- [ ] Reposition the CV against the chosen direction (Canva, so text edits only -- see [[cv_canva_english]])
 - [ ] Rewrite the `job-tracker` skill, which still targets junior data analyst roles and predates this whole reframe
+
+**Decisions still owed by Omri**
+
+- [ ] **Revisit the six-item exclusion list** in `job_search_preferences` (FinTech, HealthTech, defence, Playtika, Wix, monday.com). All set in May from a position of leisure, with a student job running and no deadline. A tight runway on a thin junior market makes a six-item exclusion list expensive. Which are real values, and which were preferences he can no longer afford?
+- [ ] **Bridge income, yes or no.** Short freelance or contract analytical work, financial or policy modelling, or AI-tooling work for small firms. Not a career plan and not a substitute for the search, but it buys time to be selective instead of forcing the first offer
+- [ ] **Blunderbook on the CV.** Reopen the 2026-11-24 call to reserve it for LinkedIn only. It is his single best evidence of the data skills the direction names, and a CV line and a post are not mutually exclusive
