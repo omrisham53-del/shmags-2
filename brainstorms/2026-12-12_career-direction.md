@@ -115,14 +115,18 @@ The sharpest screening criterion to come out of it: **does this seat own its out
   - One honest note on sequencing: a tight runway sits in tension with the direction-first ordering he chose earlier today. That tension is now resolved in practice, since the direction work finished in a single session rather than consuming the week. The search starts now.
 - **Flags:** revisit the six-item exclusion list -> Omri. Decide on bridge income -> Omri.
 
-## Open flags (pending input)
+## Open flags -- ANSWERED 2026-12-12
 
-**Resolved this session:** the B2G question (Q6a -- diverse client base is the real criterion, not sector avoidance).
+All four flags closed by Omri in the same session.
 
-- Revisit the six-item exclusion list in `job_search_preferences` (FinTech, HealthTech, defence, Playtika, Wix, monday.com), all set in May from a position of leisure -> Omri. A tight runway and a thin junior market make a six-item exclusion list expensive
-- Decide whether to pursue bridge income (short freelance/contract modelling or AI-tooling work) to buy time to be selective -> Omri
-- Reopen the 2026-11-24 decision to keep the chess-analytics project off the CV -> Omri. It is his only concrete evidence of the data skills named in Q2
-- Which specific Israeli renewables developers, IPPs, funds, consultancies and climatech companies hire at junior level, and what do those job descriptions ask for? -> Phase 2 research, one employer type at a time, starting now
-- Re-test the Q2-versus-Q5b resolution (own-and-present versus feed-the-model) against real job descriptions -> Phase 2
-- Apply for Probably Good's free 1:1 advising call, and re-subscribe to their list -> Omri, early rather than late since they are in San Francisco and the call can happen from Israel
-- Is development economics / M&E entered via a job or a master's? -> deprioritised, and effectively closed by Q6b: a master's is not compatible with needing income soon
+1. **Exclusion list: STAYS, unchanged.** FinTech, HealthTech, defence, Playtika, Wix, monday.com. His words: *"these 6 items will stay excluded since they present areas and companies I simply do not want to work for, for different reasons."* So these are values and considered judgements, not stale artifacts of the gaming-era search, and the list should stop being raised as cruft. It does narrow tier 4 (strong modelling roles outside energy) meaningfully, which is worth knowing rather than re-arguing.
+2. **Bridge income: he did not follow the question, and ruled out the one example given.** His words: *"I don't really understand the question here, but I won't do AI tooling work, that's not my direction and not something I'm really passionate about."* AI-tooling work is therefore off the table permanently, not just for now. The underlying question was never about AI tooling specifically -- it was whether to take any short paid work during the search purely to relieve the runway pressure, so a well-shaped role does not get passed over for a fast one. Needs re-asking plainly, without the AI framing.
+3. **Blunderbook on the CV: YES, once finished.** His words: *"I think we can put it on the portfolio and maybe on the projects section in the CV when I finish it."* So it goes on the portfolio, and into the CV's existing **Projects** section, gated on shipping. Supersedes the 2026-11-24 decision to reserve the chess project for a LinkedIn post only. This also makes finishing Blunderbook a job-search dependency rather than a parallel hobby, since it is his only hard evidence of the data skills the direction names.
+4. **Probably Good: he asked me to take the steps.** Newsletter re-subscribed, confirmed (`"You're still subscribed. Thanks!"`) by following the "Yes, keep them coming" link from the 2026-10-08 re-engagement email. The advising application form is JavaScript-rendered and could not be submitted by tool, so a full draft was written for him to paste at `projects/job-search/probably-good-application.md`.
+
+## Still genuinely open
+
+- **Bridge income, re-asked properly** (see flag 2 above) -> Omri
+- Whether any given role on the target map is currently open -> has to be checked live; `projects/job-search/target-map.md` is a map of where to look, not a vacancy list
+- Whether the other Big Four Israeli practices (Deloitte, EY, KPMG, PwC) have economics/regulation or infrastructure-advisory groups equivalent to BDO's -> not searched yet
+- Re-test the own-and-present criterion against 5 real job descriptions -> Phase 2

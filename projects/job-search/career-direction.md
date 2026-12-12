@@ -165,7 +165,17 @@ Ship Blunderbook and the LinkedIn post behind it. It is the only thing that make
 - [ ] Pick 3-5 people to reach out to, one specific question each
 - [ ] Rewrite the `job-tracker` skill, which still targets junior data analyst roles and predates this whole reframe
 
-**Decisions still owed by Omri**
+**Answered by Omri 2026-12-12**
+
+- [x] **Exclusion list stays, all six.** FinTech, HealthTech, defence, Playtika, Wix, monday.com are values, not stale preferences. Narrows tier 4; stop re-arguing it
+- [x] **Blunderbook goes on the portfolio and into the CV Projects section, once finished.** Supersedes the 2026-11-24 call to reserve it for LinkedIn. This makes shipping Blunderbook a job-search dependency, not a parallel hobby
+- [x] **Newsletter re-subscribed**, confirmed
+- [x] **AI-tooling work ruled out permanently**, including as paid short-term work. Not his direction
+- [ ] **Advising application drafted** at [probably-good-application.md](probably-good-application.md) -- the form is JavaScript-rendered so it needs Omri to paste and submit
+
+**Still owed**
+
+- [ ] **Bridge income, re-asked properly.** The original question landed badly because the only example given was AI-tooling work, which he has now ruled out. The actual question has nothing to do with AI: would he take any short paid work during the search, purely so runway pressure does not force him into the first offer over a better-shaped one?
 
 - [ ] **Revisit the six-item exclusion list** in `job_search_preferences` (FinTech, HealthTech, defence, Playtika, Wix, monday.com). All set in May from a position of leisure, with a student job running and no deadline. A tight runway on a thin junior market makes a six-item exclusion list expensive. Which are real values, and which were preferences he can no longer afford?
 - [ ] **Bridge income, yes or no.** Short freelance or contract analytical work, financial or policy modelling, or AI-tooling work for small firms. Not a career plan and not a substitute for the search, but it buys time to be selective instead of forcing the first offer
