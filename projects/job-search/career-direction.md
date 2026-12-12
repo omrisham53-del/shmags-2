@@ -1,6 +1,6 @@
 # Career Direction (Q4 Goal 1)
 
-**Opened 2026-12-12.** The goal that has gated the job search since the July pause: decide which roles to apply to, and build a real understanding of the field and path. Method is **Probably Good**'s career-planning sequence, which Omri signed up for in July 2026 and wants to actually use.
+**Opened 2026-12-12.** The goal that gates the job search, and still does: decide which roles to apply to, and build a real understanding of the field and path. Method is **Probably Good**'s career-planning sequence, which Omri signed up for in July 2026 and wants to actually use.
 
 ---
 
@@ -126,15 +126,46 @@ Two searches, and one of them reshaped a hypothesis rather than confirming it.
 - **H1 has a concrete front door.** `climatechjobsboard.com` is a dedicated Israeli climatech/cleantech board, listing roughly 147 open roles across the sector as of October 2026. That is a real pipeline rather than a guess. On the policy side specifically, the **Israel Democracy Institute** runs a Climate Change Project doing macroeconomic climate research, which is close to exactly what Omri did at EcoTraders but at a think tank rather than a consultancy.
 - **H4 is probably not an Israeli path.** Israel has no dedicated academic programmes in AI governance and no role-specific salary or demand data, which is the signature of a field that has not formed locally yet. The actual roles sit in the US, UK and Brussels: the Institute for Security and Technology, GovAI (`governance.ai`), and the listings aggregated at `aisafetycareers.com`. Pay is high where the roles exist (AI policy analyst roughly $100-150K in the US, with a specific IST analyst posting at $80-100K starting January 2027). **So H4 does not compete with the others as a next job in Israel.** If it is pursued it is a relocation or remote-abroad path, which is where the Polish passport stops being trivia, and realistically a 2027-2028 move rather than a December application.
 
-**Honest read across them:** H1 is where his evidence is strongest and his story needs no explaining. H3 is where he is most likely to get an offer in the next two months. H2 and H4 are the ones that would most change his trajectory and are the least tested, which is exactly why they deserve the exploration time rather than more applications. H5 is not a competing option and should run regardless.
+### Sequencing: direction FIRST, then the search (Omri's call, 2026-12-12)
+
+Reverting the parallel-tracks decision made earlier the same day. Omri's words: *"you already jumped straight into the job search, without us brainstorming first to understand what direction I want... taking the Probably Good model to first get a direction and then proceed with the job search is the right step forward."*
+
+He is right that the order was broken in practice. The hypothesis table below was drafted by me from the repo, then immediately followed by a recommended target list for the week, which is the search running ahead of the direction work it was supposed to depend on. The method's own Step 3 says the hypotheses come from the person, and the standing preference [[feedback_interactive_prep_skills]] says the same thing: draw out his ideas, write the artifact last.
+
+My concern on the record, raised and overruled: Israeli hiring thins out over the last week of December, so direction-first probably means applications land in January rather than before he lands. He has weighed that and chosen direction first anyway. That is the decision.
+
+**So everything below is input to a brainstorm, not a shortlist.** The recommended-week plan that briefly sat here is withdrawn.
+
+### The path I missed, and Omri caught (2026-12-12)
+
+**Analyst roles at Israeli renewable energy companies** -- developers, IPPs, and storage players, in commercial, financial, project-finance, business-development, or regulation analyst seats. Not consultancy, not a think tank, not a mission-driven tech company. A real and growing private-sector industry in Israel.
+
+Why this is likely stronger than anything I drafted:
+
+- It **dissolves the B2G question** instead of leaving it open. These are private companies with private economics.
+- It is the **closest match to work he has actually done**, more so than H1. The seminar paper modelled self-generation against grid supply, effective tariffs, and the Electricity Authority's grid-connection freeze (27,000 MW of requests against a fraction of that in capacity). That freeze is precisely these companies' central commercial constraint. The EcoTraders models were NPV, payback thresholds, degradation, and TAOZ tariff weighting, which is project economics.
+- It keeps the climate and energy motivation **without** requiring him to accept government timelines or NGO pay.
+- The sector is growing fast, which is where junior seats actually exist.
+
+Open and deliberately unverified for now, since checking it is search work and the direction work comes first: which specific Israeli developers and IPPs are hiring at junior level, and what those job descriptions actually ask for.
+
+**Honest read across the drafted five:** H1 is where his evidence is strongest and his story needs no explaining. H3 is where he is most likely to get an offer in the next two months. H2 and H4 are the ones that would most change his trajectory and are the least tested, which is exactly why they deserve the exploration time rather than more applications. H5 is not a competing option and should run regardless.
 
 ---
 
-## Next actions
+## Next actions, in order
 
+**Phase 1: direction (do this first, it gates the rest)**
+
+- [ ] **Run the brainstorm.** A `grill-me` session structured on the Probably Good method, capturing Omri's own answers rather than reacting to my drafts. Output goes to `brainstorms/2026-12-12_career-direction.md` and the hypothesis set in this file gets rewritten from it
+- [ ] **Apply for Probably Good's free 1:1 advising call.** Do this at the start, not the end, because they are in San Francisco and the scheduling queue takes time. The call itself can happen from Israel
 - [ ] Re-subscribe at probablygood.org (dropped off the list after the 2026-10-08 re-engagement email)
-- [ ] **Apply for the free 1:1 advising call.** Highest-value single item here: free, external, and specifically staffed to answer "which of these paths is real for someone with my background"
-- [ ] Rewrite the hypothesis table in Omri's own words -- cut, add, reorder
-- [ ] For each surviving hypothesis: read 5 real job descriptions and list the skills they ask for against what he has
+- [ ] Settle the open B2G question through the brainstorm and the advising call rather than by assumption
+
+**Phase 2: search (only once Phase 1 produces a direction)**
+
+- [ ] For each surviving hypothesis: read 5 real job descriptions and list what they ask for against what he has
+- [ ] Verify the renewables-developer path: which Israeli companies, which seats, what they want
 - [ ] Pick 3-5 people to reach out to, one specific question each
+- [ ] Reposition the CV against the chosen direction (Canva, so text edits only -- see [[cv_canva_english]])
 - [ ] Rewrite the `job-tracker` skill, which still targets junior data analyst roles and predates this whole reframe

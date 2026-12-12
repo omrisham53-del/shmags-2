@@ -7,24 +7,27 @@ The trip has a hard end date for the first time since September: **Omri flies Pa
 
 ## Priority 1: Career direction clarity (Q4 Goal 1)
 
-The actual purpose of the trip, and the thing that has gated the job search since July. It now has a method rather than an intention: the **Probably Good** career-planning sequence (probablygood.org), which Omri signed up for in July 2026 and never worked through. Full write-up and five candidate hypotheses in `projects/job-search/career-direction.md`.
+The actual purpose of the trip, and the thing that has gated the job search since July. It now has a method rather than an intention: the **Probably Good** career-planning sequence (probablygood.org), which Omri signed up for in July 2026 and never worked through. Full write-up in `projects/job-search/career-direction.md`.
 
 The method in one line: score options on **SELF** (Significance, Efficacy, Leverage, Fit), pick a route (direct work / career capital / effective giving), write testable career hypotheses rather than a plan, then go falsify them by reading job descriptions and talking to people.
 
-**Open:**
-- Rewrite the hypothesis table in his own words. The drafted five are a starting point to react to.
-- Apply for Probably Good's **free 1:1 advising call** -- the highest-value single item, and it answers exactly the question this goal is stuck on.
+**Open, in order:**
+- **Run the brainstorm.** A `grill-me` session on the Probably Good method, capturing his own answers rather than reacting to a drafted table. The five hypotheses currently in the file were written by me from the repo and are input, not a shortlist.
+- Apply for Probably Good's **free 1:1 advising call** -- highest-value single item, and it answers exactly the question this goal is stuck on. Do it early; they are in San Francisco and the call can happen from Israel.
 - Re-subscribe to their list. He was dropped after not clicking the 2026-10-08 re-engagement email.
+- Settle the open B2G question (was excluding government-client work about the sector, or about EcoTraders specifically?) through the brainstorm and the call, not by assumption.
 
-**Status:** Active, the top item for the next ten days.
+**Status:** Active, and the gate on Priority 2.
 
 ## Priority 2: Job search, restarted (2026-12-12)
 
-The July pause is over. Running **in parallel** with Priority 1, not after it -- the two feed each other, and Israeli hiring thins out over the last week of December, so waiting costs real opportunities. Goal: good directions and ideally some interviews lined up before landing on 2026-12-22.
+The July pause is over as a policy, but **Priority 1 comes first and gates this.** A parallel-tracks plan was proposed and reverted the same day at Omri's call: without the direction work actually done, the search just repeats the untargeted pattern that produced four silent applications. Accepted cost, flagged and overruled: Israeli hiring thins out over the last week of December, so applications probably land in January rather than before he lands on 2026-12-22.
 
 **MoonActive is closed.** Rejected at the home-test stage, message received 2026-12-12. Both roles. Second MoonActive rejection of the year after the May Game Economy Manager role, so gaming is a weak lane to keep pushing.
 
 **The honest diagnostic**, using Probably Good's own rule of thumb: nine closed applications, four of them silent, exactly one that reached a work test. That is the **no-interviews** failure mode, which points at targeting and legibility rather than interview execution. The fix is upstream of interview prep.
+
+**A path that was missing until Omri named it (2026-12-12):** analyst roles at **Israeli renewable energy companies** -- developers, IPPs and storage, in commercial, financial, project-finance or regulation seats. Private sector, so it dissolves the B2G question rather than leaving it open, and it is arguably the closest match to work he has already done (the seminar paper's self-generation and grid-connection-freeze modelling, the EcoTraders NPV and tariff work). Needs verifying in Phase 2.
 
 **Open:**
 - The `job-tracker` skill still targets junior data analyst roles and predates the whole career-direction reframe. Needs a rewrite before it is useful again.

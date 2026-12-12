@@ -2,10 +2,10 @@
 
 Running log of active applications. Found/unactioned jobs are in [tracker-archive.md](tracker-archive.md).
 
-**Search RESTARTED (2026-12-12).** The July pause is over. MoonActive rejected Omri at the home-test stage, the return flight to Israel is booked for 2026-12-22, and he wants real direction plus ideally some interviews lined up before he lands. Two workstreams run in parallel for the next 10 days:
+**Search UNPAUSED (2026-12-12), but direction comes first.** The July pause is over as a policy. MoonActive rejected Omri at the home-test stage, the return flight to Israel is booked for 2026-12-22, and he wants real direction plus ideally some interviews lined up before he lands. Two workstreams run in parallel for the next 10 days:
 
-1. **Career direction** (Q4 Goal 1, the gate the search was waiting on) -- worked through the **Probably Good** method. See [career-direction.md](career-direction.md).
-2. **Active applications** -- resumed now rather than after the direction work finishes, since the two feed each other and Israeli hiring thins out over the last week of December.
+1. **Career direction FIRST** (Q4 Goal 1) -- worked through the **Probably Good** method. See [career-direction.md](career-direction.md). This gates everything below it.
+2. **Then applications.** Reverted later the same day from a parallel-tracks plan, at Omri's call: the direction work has to actually happen before the search, or the search just repeats the untargeted pattern that produced four silent applications. Accepted cost: applications likely land in January rather than before he lands on 2026-12-22.
 
 **Historical note (2026-11-24):** the two MoonActive applications were a one-off exception to the pause, not a resumption of the search. CVs tailored in `C:\Users\User\Downloads\` (Product Economy Manager version primary, Business Data Analyst version secondary).
 
