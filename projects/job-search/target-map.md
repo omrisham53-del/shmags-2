@@ -6,6 +6,52 @@
 
 ---
 
+## VERIFIED STATUS, 2026-12-13 (Omri checked every one of these himself)
+
+My first two passes put postings on this list from search snippets. Three of them were not real. Omri checked each company directly and this table is his result, not mine.
+
+| Employer | Status | Action |
+|---|---|---|
+| **OPC Energy** | **LIVE** -- economist/analyst, business development | **Apply.** Closest match to what he actually did |
+| **Enlight** | **LIVE: Performance Data Analyst only.** Project Finance Analyst is not open | **Apply** to the one live role |
+| **Energix** | **LIVE: two relevant roles on LinkedIn** | **Apply to both** |
+| **Doral Energy** | No open positions | Send a general approach for a role in his field |
+| **Ellomay** | No openings | Message Reichman graduates in key roles there, via LinkedIn |
+| **Shikun & Binui Energy** | Nothing relevant | Drop for now |
+| **Nofar Energy** | **STALE.** The posting is ~3 years old | Not applicable, but see the note below -- the role text is still useful |
+| **BDO, KPMG** | Ruled out by Omri | Do not re-propose |
+| Boutique energy consultancy (AllJobs 8433015) | **DEAD.** HTTP 410, employer-marked inactive, dated 15/01/2026 | Gone |
+
+**Four to apply to: OPC, Enlight (Performance Data Analyst), and the two at Energix.** Two to approach without a posting: Doral and Ellomay.
+
+### The verification gap, and the fix
+
+Omri's correction: *"I think it would be best if you could check yourself before giving me a job posting, for example, by taking a screenshot of the page you linked and seeing if it's actually live."* Fair. Built `scripts/verify_posting.py`, which loads a URL in a real browser, follows redirects, screenshots it, and reports three different failure modes:
+
+- **DEAD** -- HTTP 4xx, or a Hebrew/English expiry banner. Caught AllJobs 8433015 at HTTP 410 with `סומנה ע"י המעסיק כלא אקטואלית`.
+- **STALE** -- the page states its own age and it is over 90 days. This check only exists because the first version passed Nofar's posting as LIVE: it serves HTTP 200 with no expiry banner while the page itself says `לפני 3 שנים`. Some Israeli boards never expire a listing, so status and banners are not enough.
+- **SUSPECT** -- a weak marker only.
+
+**Standing rule: no posting goes on a list until it has been through that script.**
+
+### Why Nofar's stale posting is still worth keeping
+
+The text is the best available description of what an Israeli energy-company economist role actually asks for, and it is worth mirroring in the CV and recognising in live postings. The role was: build the company's financial forecasts; build and maintain project-finance models in Excel and run financing scenarios; collect data from across the company; run sensitivity analysis; **work with company management presenting the models and their results**; interface with legal, engineering and business development.
+
+That bolded line is the own-and-present criterion appearing verbatim in a real Israeli energy job description, which is good evidence the criterion describes a real category of role rather than a thing invented in a brainstorm.
+
+Requirements were: BA in economics, business, accounting, maths or computer science (mandatory); master's an advantage; at least a year in financial modelling a significant advantage; **Excel expertise or strong programming ability, mandatory**; high-level English. Offices in Kfar Saba or Ashdod, not Tel Aviv.
+
+Worth noting Omri clears every mandatory requirement on that list, including the programming one, which is the Blunderbook argument in a sentence.
+
+### Why the Big Four are out, in Omri's words
+
+*"They are known to be very demanding, especially from their junior workers, and I don't think that's the right fit for me to develop a career path."*
+
+This resolves the puzzle flagged earlier, where consultancy ranked first on Fit and he rejected it. The objection is not to consultancy work, it is to **Big Four working conditions for juniors**. Those are different claims, and the distinction leaves smaller and mid-sized economic consultancies genuinely open rather than ruled out with them. Not pushed, just not closed by this answer.
+
+## The channel finding
+
 ## The channel finding (2026-12-13), which matters more than any single posting
 
 **Omri has been searching on the wrong boards.** The nine closed applications were all tech and gaming companies, the kind that advertise in English on LinkedIn and Glassdoor. Searching for the roles this direction actually targets turns up something different: the energy, consulting and regulation roles are advertised **in Hebrew, on Israeli job boards** -- AllJobs, JobMaster, JobNet, Indeed Israel, Jobify, svt.jobs. English searches on LinkedIn and Glassdoor mostly surface senior roles at these firms, or nothing at all.
@@ -20,7 +66,11 @@ Boards that actually carry these roles: **AllJobs, drushim.co.il, JobMaster, Job
 
 The OPC business-development economist role was found on **Tel Aviv University's economics department alumni job board** (`econ.tau.ac.il`, under the alumni job-offers section). Israeli economics departments circulate exactly these roles to their own graduates, and those listings are largely invisible to public job search.
 
-**Reichman almost certainly runs an equivalent, and Omri is an alumnus on the Dean's List.** That is a channel with far less competition than a public board, and he has not used it. Worth an email to the economics faculty or careers office asking to be added to whatever list exists. Low effort, and the kind of thing that pays off disproportionately for a recent graduate with no network.
+**Confirmed 2026-12-13: Reichman's career centre exists and Omri rates it.** His words: *"I looked at the career center at reichman and it's amazing. There is also an option for consultation and help finding jobs."*
+
+So this is now a live channel, not a hypothesis, and it offers more than listings: **consultation and active help finding roles**. For someone whose diagnosed problem is targeting and legibility rather than interview performance, a careers adviser who places graduates into the Israeli market every year is worth more than another ten applications. Book it.
+
+The OPC role was not on it, so it does not replace searching the boards. Use both.
 
 ---
 
@@ -137,9 +187,20 @@ Apply opportunistically only. Demoted because it is the most modelling-pure and 
 
 ## Immediate next steps
 
-1. **Nofar Energy, the entry-level economist role.** The only posting found anywhere that advertises itself as entry-level. Highest priority.
-2. **OPC Energy, economist/analyst in business development.** Closest match to what he actually did, and a presenting seat.
-3. **Enlight**, Performance Data Analyst and Project Finance Analyst -- Omri is handling these.
-4. **Get on Reichman's economics alumni job list.** One email, low competition, and it is how the OPC role surfaced at the peer institution.
-5. Check the careers pages of **Doral, Shikun & Binui Energy, Meshek Energy, Energix and Ellomay** directly, since aggregators showed nothing for them and that is not evidence of nothing.
-6. For every posting from here: **confirm its date and status before it goes on a list.**
+**Apply (four verified live roles):**
+
+1. **OPC Energy** -- economist/analyst, business development
+2. **Enlight** -- Performance Data Analyst
+3. **Energix** -- both relevant LinkedIn roles
+
+**Approach without a posting:**
+
+4. **Doral Energy** -- general approach for a role in his field
+5. **Ellomay** -- LinkedIn messages to Reichman graduates in key roles there
+
+**Channels:**
+
+6. **Book the Reichman career centre consultation.** Highest-leverage single item: active placement help aimed at exactly the diagnosed problem
+7. Keep searching the Hebrew boards, and run every posting through `scripts/verify_posting.py` before it lands on this list
+
+**Before any of the above goes out:** the CV edits in `cv-edits-2026-12-13.md` need pasting into Canva, since all five approaches attach it.
