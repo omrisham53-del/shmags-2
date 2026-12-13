@@ -6,6 +6,16 @@
 
 ---
 
+## The channel finding (2026-12-13), which matters more than any single posting
+
+**Omri has been searching on the wrong boards.** The nine closed applications were all tech and gaming companies, the kind that advertise in English on LinkedIn and Glassdoor. Searching for the roles this direction actually targets turns up something different: the energy, consulting and regulation roles are advertised **in Hebrew, on Israeli job boards** -- AllJobs, JobMaster, JobNet, Indeed Israel, Jobify, svt.jobs. English searches on LinkedIn and Glassdoor mostly surface senior roles at these firms, or nothing at all.
+
+So this is not only a targeting problem, it is a **channel** problem, and it compounds the no-interviews diagnosis: he was competing in the one market where his energy background counts for least, through the one channel where the roles that value it do not appear.
+
+**Practical consequence: search in Hebrew, on Israeli boards, from here on.** Useful query terms: `כלכלן אנליסט`, `אנליסט אנרגיה מתחדשת`, `כלכלה ורגולציה`, `ייעוץ כלכלי`, `מודלים פיננסיים`.
+
+---
+
 ## Tier 1: economic consultancies with a diverse client book
 
 The direction put these first, because client-facing writing and presenting is the job rather than a side effect, and the B2G question resolved to "fine as a client, not as the only client."
@@ -29,6 +39,18 @@ Role titles to look for: economist, analyst, or associate in Economics & Regulat
 **Worth knowing:** BDO is a Big-Four-adjacent firm, so it hires graduate cohorts, has a real ladder, and recruits on process rather than only on networking. That suits someone with no full-time experience better than a boutique does.
 
 **To check:** whether the other Big Four Israeli practices (Deloitte, EY, KPMG, PwC) have equivalent economics/regulation or infrastructure-advisory groups. Not searched yet, and they almost certainly do.
+
+### Live findings, 2026-12-13
+
+**A boutique energy-consulting firm in Tel Aviv is advertising for an economist-analyst** (`כלכלן-אנליסט`), on AllJobs, job ID 8433015: https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8433015
+
+This is the closest match to the settled direction of anything found so far, closer even than BDO. The firm has advised in the energy sector for over 15 years, with a client base of **electricity consumers, suppliers and major generators** -- so a genuinely diverse private book, in energy, doing economic consulting, in Tel Aviv. Check it first and check whether it is still open.
+
+**KPMG Israel runs a Business & Economic Consulting group** doing complex public-sector and municipal projects: economic and business analysis, feasibility studies, market research. Structurally the same diverse-book profile as BDO's practice. The posting found was at Manager level, so the junior rung needs finding rather than assuming.
+
+**BDO Israel** lists Economist roles among its open positions. A Financial Analyst role in Tel Aviv was also found, but it asks for **3+ years**, so it is out of range. For a firm this size the junior entry is usually a graduate or internship track rather than a posted analyst seat, and BDO does run structured internships, so that route is worth asking about directly rather than waiting for a posting.
+
+**Deloitte, EY and PwC Israel** all have consulting and advisory arms with roles open, but no clearly equivalent economics-and-regulation group surfaced in this pass. Worth a direct look at each firm's own careers page rather than through aggregators.
 
 ---
 
@@ -87,7 +109,14 @@ Role titles seen on their careers listings:
 - **Performance Data Analyst** -- the one most likely to touch a real data stack, which the direction's data-skill goal wants
 - **Budget & Cost Control Manager**, **Business Development Manager**, **Business and Execution Manager** -- more senior, listed for context on where the ladder goes
 
-Aggregators showed roughly 11-18 open roles in late 2026. Apply through Enlight's own careers page rather than an aggregator.
+**Confirmed open as of late 2026** (verify before applying):
+
+- **Performance Data Analyst** -- analysing portfolio data across PV, battery storage and wind assets to find trends and anomalies, and building KPIs, dashboards, reports and visualisations. **This is the one role found anywhere on the map that directly serves the data-skills half of the direction**, and it sits inside the energy domain rather than requiring a trade-off.
+- **Project Finance Analyst** -- explicitly focused on building financial models.
+
+Aggregators showed roughly 18 open roles in October 2026, weighted to Operations, with 2 in Finance and 1 in Business Development. Enlight posts through Comeet (https://www.comeet.com/jobs/enlightenergy/99.006); apply there or on their own careers page rather than through an aggregator.
+
+**Also live on the Hebrew boards**, from the same search, employer not yet identified in each case: a junior analyst role in renewables asking explicitly for junior-level experience, financial analysis and strong Excel; a business-development analyst role building and mapping financial models for solar, ground-mounted PV, dual-use and hedging, and testing commercial feasibility; and a commercial-and-regulation manager role combining commercial activity, asset optimisation and electricity-sector regulation. The first of those is the right seniority; the third is the right shape but likely too senior.
 
 ### Also in this tier, less researched
 
@@ -119,8 +148,9 @@ Apply opportunistically only. Demoted because it is the most modelling-pure and 
 
 ## Immediate next steps
 
-1. Check BDO Israel's careers page for open Economics & Regulation or Project Finance roles, and check the other Big Four Israeli practices for equivalent groups.
-2. Check Enlight's own careers page for the Business Performance & Planning Analyst and Project Finance Analyst roles.
-3. Email Erez Sommer or Iddo Katoshevski at IDI with one specific question. No posting needed.
-4. Filter `climatechjobsboard.com` for analyst and commercial titles.
-5. Pull 5 real job descriptions across tiers 1 and 2, and test each against the own-and-present criterion rather than the title.
+1. **Check the AllJobs boutique energy-consulting posting first** (job 8433015). Best-matched live role found.
+2. **Enlight: Performance Data Analyst and Project Finance Analyst**, via Comeet or their own careers page.
+3. **Search the Hebrew boards properly** -- AllJobs, JobMaster, JobNet, Indeed Israel -- using `כלכלן אנליסט`, `אנליסט אנרגיה מתחדשת`, `כלכלה ורגולציה`. This is the channel fix, and it is probably worth more than any single application.
+4. **BDO and KPMG: ask rather than wait.** Both have the right practice and no junior posting found. Graduate and internship tracks are the likely entry, which means contacting them directly.
+5. **IDI: done.** Email sent to Katoshevski 2026-12-13.
+6. Pull the actual text of the top 5 and test each against the own-and-present criterion rather than the title.

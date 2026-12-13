@@ -1,68 +1,69 @@
 # Probably Good: free 1:1 advising application
 
-**Drafted 2026-12-12.** Omri asked me to take the necessary steps on the newsletter and the advising call.
+**Form:** https://probablygood.org/advising-application/ (an embedded Airtable, whose field labels are not reachable by any fetch-based tool). Questions supplied by Omri 2026-12-13. The answers below match the form's own fields, in its order, at the 1-3 paragraphs it asks for.
 
 ## Newsletter: DONE
 
-Re-subscribed by following the "Yes, keep them coming" link from their 2026-10-08 re-engagement email. Confirmation page returned **"You're still subscribed. Thanks!"** No further action needed. (Identified the right link by its anchor text first, since the same email also carried an unsubscribe link.)
+Re-subscribed 2026-12-12 by following the "Yes, keep them coming" link from their 2026-10-08 re-engagement email. Confirmation page returned **"You're still subscribed. Thanks!"** (Identified the right link by its anchor text first, since the same email also carried an unsubscribe link.)
 
-## Advising call: BLOCKED on the real form questions
+## A note on Q1
 
-Form: https://probablygood.org/advising-application/
-
-**This draft is wrong and Omri said so.** I could not read the form, so I invented four sections of my own ("Background", "What I am trying to figure out", "Specific questions I would bring", "Constraints") and wrote content into them. Those are not the form's fields and they do not answer its questions. The content below is still usable raw material, but it is **not** a paste-ready application and should not be treated as one.
-
-**What I tried, so this is not re-attempted blindly.** The page embeds an **Airtable form** (`airtable.com/embed/appIMAuz0jQ9tiOdc/pagJTywOTJsAB2UyB/form`). The field labels are not in the page HTML; Airtable loads the form schema client-side. Both shared-view data endpoints return `NOT_FOUND` without a session. So the labels are not reachable by any fetch-based tool.
-
-**To unblock:** Omri opens the form and pastes the actual questions here, verbatim, including any dropdowns and required fields. Then the answers get rewritten to match the fields exactly, one answer per question, in their order and at their length.
-
-Their own stated framing, which should shape the answers whatever the fields turn out to be: the service is for people with clear plans *or* significant uncertainty, sessions start by exploring background, goals and concerns, and they say to apply anyway if unsure. They also note capacity limits, so a specific application beats a vague one.
-
-Questions for them: `advising@probablygood.org`.
+Q1 asks what would make a career feel well spent, submitted to an organisation whose whole premise is impact. The temptation is to write a more impact-driven answer than is true. **Don't.** Omri's settled position is that impact is a strong tiebreaker rather than a constraint, and an inflated answer would get him advice calibrated to a different person, which wastes the one free session. The draft says so plainly, and in practice that is the kind of answer an advisor can actually work with.
 
 ---
 
-## Raw material (NOT the application -- see above)
+# Answers to paste
 
-Content to draw on once the real questions are known. Reorganise freely; nothing here is structurally committed.
+## Q1. Imagine your future self: what outcome(s) would make you feel your career was well spent?
 
+Three things, and I want to be straight about the order.
 
+First, that I became genuinely good at something rather than broadly competent at a lot. Specifically, at taking a messy economic question with incomplete data and producing an answer someone can act on. I have had a taste of that and it is the part of work I find most absorbing. I would consider a career wasted if I spent it being adequate at several things and excellent at none.
 
-### On his background
+Second, that the work mattered, in the concrete sense that some decision went differently because of what I produced. I am more drawn to energy and climate than to anything else, partly from my degree and partly from a year on Israeli energy policy, and I would like that to be where I end up. But I would rather be honest than tell you what I suspect you want to hear: impact is a strong tiebreaker for me, not an absolute constraint. At this stage I am also optimising for becoming good and for having real options, and I would rather you advise the person I actually am.
 
-I finished a BA in Economics and Sustainability at Reichman University in 2026, on the Dean's List, with a distinction-track seminar paper on the economics of data-centre energy sourcing in Israel. Alongside the degree I worked part-time for about a year as a policy analyst at EcoTraders, a small techno-economic consultancy whose main client was Israel's Ministry of Energy.
+Third, and this is the one I think about most, that I chose it. Your first email described taking the first reasonable job, following a common path, and ending up deep in a career you did not fully choose. That landed, because it is a live risk for me right now rather than an abstraction. I would rather make a deliberate decision I later revise than drift into something by default and find out in ten years that I never actually decided.
 
-That job was more substantive than the title suggests. I built the cost-benefit analysis for a national industrial energy-efficiency grants programme, and I built the accelerated-depreciation tax-incentive model from scratch: NPV and payback across several technologies, the state's fiscal cost measured properly as the net present value of deferred tax rather than the headline deduction, and market sizing off national energy balances. I also wrote the programme chapters that went to the ministry.
+## Q2. Please describe an achievement related to your career.
 
-The finding I am most pleased with is one that undercut my own chapter. Once adoption was modelled on a realistic private payback threshold rather than a twenty-year social NPV, two of the three technologies turned out to clear the bar without any incentive at all, which makes the subsidy deadweight for them. I raised it rather than burying it, and it changed the policy recommendation.
+For about a year alongside my degree I worked as a policy analyst at a small techno-economic consultancy whose work went to Israel's Ministry of Energy. My main project was the economic case for a tax incentive meant to get industrial firms to buy more efficient equipment: the government would let a firm write off the cost faster than normal, which improves cash-flow timing and is supposed to tip the investment decision. I built the model from scratch, including the state's own cost, which I argued should be measured as the present value of tax collected later rather than the headline size of the deduction, since the firm deducts the same amount either way and only the timing changes.
 
-Outside work I build things. The most developed is a chess training pipeline in Python and SQLite that pulls my own games, analyses them with a local engine, and finds patterns in how I actually lose. It recently overturned a theory I had held for months about my own play, which was satisfying in the same way the deadweight finding was.
+The achievement is not the model. It is what I did when the model produced the wrong answer. The original framing assumed a firm adopts if the investment is worthwhile over the equipment's twenty-year life. Real firms do not decide that way; they use a short internal payback hurdle. When I switched the adoption rule to a realistic payback threshold, two of the three technologies turned out to clear the bar already, with no incentive at all. That means the subsidy would mostly pay firms to do what they were going to do anyway, which undercut the recommendation my own chapter was building toward.
 
-### What I am trying to figure out
+I raised it rather than leaving it in a footnote, and it changed the recommendation we gave. A cleaner story would have been easier to deliver, and in all likelihood nobody would have caught it. I count it as the achievement because the analysis was only worth anything if I was willing to let it tell me I was wrong. Separately, my seminar paper on the economics of data centre energy sourcing in Israel was selected for my university's distinction track and presented in July 2026.
 
-I have just worked through your career-planning sequence and reached a direction I believe, but I would like to pressure-test it with someone outside my own head.
+## Q3. Imagine you have completed a successful advising session with us. What do you hope to have achieved, learned or decided after such a session?
 
-Where I landed: I want to be an economic and financial modelling analyst who **owns and presents his own analysis**, rather than one who feeds models to whoever presents them. Energy and climate by preference, since that is where my knowledge is, but I am not excluding other industries. Israel-based for now. I am treating impact as a strong tiebreaker rather than a hard constraint, which means career capital is my lead route for this next role.
+I have just worked through your five-part sequence properly, and it produced a direction I believe: an economic and financial modelling analyst role where I own the analysis and present it myself rather than handing models to whoever presents them, in energy and climate by preference but not exclusively, in Israel for now. What I want from a session is someone outside my own head testing that, because I notice it is suspiciously convenient. I would count the session a success if I left either more confident in it for reasons I had not thought of, or genuinely persuaded out of part of it.
 
-The part that surprised me in your framework was the Fit question. Of everything I have done, the thing that actually energises me is explaining analysis so that someone acts on it, not the modelling craft itself and not building the systems. That sits in slight tension with wanting a modelling career, and the way I have resolved it is as a screening question about role shape. I would like to know whether that is a sound resolution or whether I am talking myself into something.
+Three specific things I would bring. One, your Fit question surprised me: the only thing I identified as genuinely energising was explaining analysis so that someone acts on it, not the modelling craft itself and not building the tools. That sits in tension with wanting a modelling career, and I resolved it as a screening question about whether a given role owns and presents its own output. I want to know whether that is a sound resolution or whether I talked myself into one. Two, my energy and climate knowledge is the only thing I have that other junior economics graduates do not, and I cannot tell whether committing to that domain now is a real edge or narrowing myself too early. Three, economic consultancy scores highest for me on fit, because presenting analysis to regulators is the job rather than a side effect, but my one year of government-client work was slow and low-leverage, and I genuinely do not know whether that was the sector or just a very small firm where I was the part-time student.
 
-### Specific questions I would bring
+On deadlines and other programmes: I have no outstanding offers, so nothing is forcing a decision. There is a soft deadline of roughly mid-February, which is when I want to be self-funding and living independently; I have a fallback if that does not happen, so it is a preference under pressure rather than a cliff. I return to Israel on 22 December after several months abroad and am available immediately. Your email sequence is the only career programme I have worked through. The part of it I have not yet explored is the effective giving route, which I set aside as something for later once I am earning, though I am not certain that was the right call.
 
-1. I am one year out of a BA with a part-time student job as my only experience. Nine applications so far have produced four silences and one work test. Using your own diagnostic, that reads as a targeting and legibility problem rather than an interview problem. Does that match what you see, and what usually fixes it?
-2. My energy and climate knowledge is the only thing I have that other junior economics graduates do not. Is committing to that domain now a genuine edge, or does it narrow me too early?
-3. Economic consultancy scores highest for me on fit, because presenting to regulators is the job rather than a side effect. But my one year of government-client work was slow and low-leverage. Was that the sector or just a two-person firm where I was the part-time student?
-4. I have a fallback if money runs short, but I want to be self-funding and independent by roughly mid-February. How do people hold a direction under that kind of soft deadline, instead of taking the first thing and drifting?
-5. I have a Polish passport, so EU work is legally open. I checked and the AI-policy work I find most interesting appears not to exist in Israel at all. Is that worth planning a move around for 2027-28, or is it a distraction from building something real where I am?
+## Referral Code (Optional)
 
-### Constraints worth stating
+*(leave blank)*
 
-- Based in Israel, returning 2026-12-22 from several months abroad. Available immediately.
-- Timezone: Israel, GMT+2.
-- Soft deadline of roughly mid-February 2027 for being self-funding, with a fallback if not.
-- EU work rights via a Polish passport.
+## Q5. Is there anything else you would like to share? (Optional)
+
+Two things that might be relevant. I hold a Polish passport, so I can work in the EU without a visa. While researching paths I found that the AI policy and governance work I am most curious about barely exists in Israel, with no dedicated programmes and no real market, while the roles do exist in the US, UK and Brussels. I have filed that as a possible 2027-28 move rather than something to act on now, but I would be interested in whether that is a reasonable read or an excuse to defer a harder question.
+
+Also, outside work I build things, which is how I have been learning the data side of analysis. The most developed is a chess training pipeline in Python and SQLite that pulls my own games, analyses them with a local engine, and surfaces the patterns behind how I actually lose. It recently overturned a theory I had held for months about my own play, which was satisfying in the same way the policy finding above was. I am releasing it publicly this week.
+
+## Q6. Would you like to be recommended for roles, grants, and programs? (name, email, LinkedIn/CV shared)
+
+**Yes.**
+
+No hesitation on this one: it is free distribution from an organisation whose entire function is matching people to roles, and what they would share is already public on his LinkedIn.
+
+## Q7. Would you like to receive our newsletter?
+
+**Yes.** Already re-subscribed on 2026-12-12, but say yes here too.
 
 ---
 
-## Note before sending
+## Before submitting
 
-Question 3 names EcoTraders as slow and low-leverage. That is Omri's own read and it is honest, but Israel's analyst world is small and Ron wrote his reference letter. Worth a glance to decide whether to keep the firm unnamed, which costs nothing since the question works just as well describing it as "a two-person consultancy."
+- [ ] The CV/LinkedIn they would share under Q6 should be current: the live portfolio is [portfolio-2.0](https://github.com/omrisham53-del/portfolio-2.0), and the hyphenated-versus-not LinkedIn URL question applies here too
+- [ ] Q2 describes the employer as "a small techno-economic consultancy" without naming EcoTraders, and Q3 calls that year slow and low-leverage. That is Omri's own read and it is honest, but if he would rather it not be written down at all, Q3's question works just as well without the characterisation
+- [ ] Q5 says Blunderbook is "releasing publicly this week," which is true only if the repo actually ships. Cut the last clause if it slips
