@@ -1,6 +1,10 @@
-# IDI outreach email (draft)
+# IDI outreach email -- SENT 2026-12-13
 
-**Drafted 2026-12-12.** Cold outreach to the Israel Democracy Institute's Climate Change Project, to find out what a research role there actually looks like. Not an application, since there may be no open posting.
+**Drafted 2026-12-12, SENT by Omri 2026-12-13 13:30** to , subject פנייה בנושא עבודת המחקר בפרויקט שינוי האקלים. Hebrew. He rewrote the middle and kept the structure and closing lines; the differences are captured as a durable preference in the  memory. Good timing by accident or design: Sunday morning Israeli time is the first working slot of the week.
+
+**Two things to fix before the next email.** The signature used  (hyphenated), but the repo record from 2026-11-24 says his working URL is  with no hyphen, which would make it a dead link. And no portfolio link was included, which is a real asset for a research role. Both worth settling before the Sommer follow-up.
+
+Original brief: cold outreach to the Israel Democracy Institute's Climate Change Project, to find out what a research role there actually looks like. Not an application, since there may be no open posting.
 
 ---
 
