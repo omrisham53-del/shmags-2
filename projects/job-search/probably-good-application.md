@@ -6,19 +6,31 @@
 
 Re-subscribed by following the "Yes, keep them coming" link from their 2026-10-08 re-engagement email. Confirmation page returned **"You're still subscribed. Thanks!"** No further action needed. (Identified the right link by its anchor text first, since the same email also carried an unsubscribe link.)
 
-## Advising call: form is at https://probablygood.org/advising-application/
+## Advising call: BLOCKED on the real form questions
 
-**I could not submit this one.** The form is rendered in JavaScript, so it is neither readable nor submittable by a tool that fetches HTML. The content below is drafted for Omri to paste into whatever fields it asks for. Questions for them go to `advising@probablygood.org`.
+Form: https://probablygood.org/advising-application/
 
-Their own stated framing, from the advising page: the service is for people with clear plans *or* significant uncertainty, sessions start by exploring background, goals and concerns, and they explicitly say to apply anyway if unsure. They also note capacity limits, so not everyone gets a slot. That argues for a specific, concrete application rather than a vague one.
+**This draft is wrong and Omri said so.** I could not read the form, so I invented four sections of my own ("Background", "What I am trying to figure out", "Specific questions I would bring", "Constraints") and wrote content into them. Those are not the form's fields and they do not answer its questions. The content below is still usable raw material, but it is **not** a paste-ready application and should not be treated as one.
+
+**What I tried, so this is not re-attempted blindly.** The page embeds an **Airtable form** (`airtable.com/embed/appIMAuz0jQ9tiOdc/pagJTywOTJsAB2UyB/form`). The field labels are not in the page HTML; Airtable loads the form schema client-side. Both shared-view data endpoints return `NOT_FOUND` without a session. So the labels are not reachable by any fetch-based tool.
+
+**To unblock:** Omri opens the form and pastes the actual questions here, verbatim, including any dropdowns and required fields. Then the answers get rewritten to match the fields exactly, one answer per question, in their order and at their length.
+
+Their own stated framing, which should shape the answers whatever the fields turn out to be: the service is for people with clear plans *or* significant uncertainty, sessions start by exploring background, goals and concerns, and they say to apply anyway if unsure. They also note capacity limits, so a specific application beats a vague one.
+
+Questions for them: `advising@probablygood.org`.
 
 ---
 
-## Draft answers
+## Raw material (NOT the application -- see above)
 
-### Background
+Content to draw on once the real questions are known. Reorganise freely; nothing here is structurally committed.
 
-I finished an Economics BA at Reichman University in 2026 (GPA 93), with a distinction-track seminar paper on the economics of data-centre energy sourcing in Israel. Alongside the degree I worked part-time for about a year as a policy analyst at EcoTraders, a small techno-economic consultancy whose main client was Israel's Ministry of Energy.
+
+
+### On his background
+
+I finished a BA in Economics and Sustainability at Reichman University in 2026, on the Dean's List, with a distinction-track seminar paper on the economics of data-centre energy sourcing in Israel. Alongside the degree I worked part-time for about a year as a policy analyst at EcoTraders, a small techno-economic consultancy whose main client was Israel's Ministry of Energy.
 
 That job was more substantive than the title suggests. I built the cost-benefit analysis for a national industrial energy-efficiency grants programme, and I built the accelerated-depreciation tax-incentive model from scratch: NPV and payback across several technologies, the state's fiscal cost measured properly as the net present value of deferred tax rather than the headline deduction, and market sizing off national energy balances. I also wrote the programme chapters that went to the ministry.
 
@@ -39,14 +51,14 @@ The part that surprised me in your framework was the Fit question. Of everything
 1. I am one year out of a BA with a part-time student job as my only experience. Nine applications so far have produced four silences and one work test. Using your own diagnostic, that reads as a targeting and legibility problem rather than an interview problem. Does that match what you see, and what usually fixes it?
 2. My energy and climate knowledge is the only thing I have that other junior economics graduates do not. Is committing to that domain now a genuine edge, or does it narrow me too early?
 3. Economic consultancy scores highest for me on fit, because presenting to regulators is the job rather than a side effect. But my one year of government-client work was slow and low-leverage. Was that the sector or just a two-person firm where I was the part-time student?
-4. My runway is tight, so I need income reasonably soon. How do people hold a direction while under that pressure, instead of taking the first thing and drifting?
+4. I have a fallback if money runs short, but I want to be self-funding and independent by roughly mid-February. How do people hold a direction under that kind of soft deadline, instead of taking the first thing and drifting?
 5. I have a Polish passport, so EU work is legally open. I checked and the AI-policy work I find most interesting appears not to exist in Israel at all. Is that worth planning a move around for 2027-28, or is it a distraction from building something real where I am?
 
 ### Constraints worth stating
 
 - Based in Israel, returning 2026-12-22 from several months abroad. Available immediately.
 - Timezone: Israel, GMT+2.
-- Runway is tight, so a role within the next few months matters.
+- Soft deadline of roughly mid-February 2027 for being self-funding, with a fallback if not.
 - EU work rights via a Polish passport.
 
 ---
