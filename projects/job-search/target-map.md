@@ -12,47 +12,25 @@
 
 So this is not only a targeting problem, it is a **channel** problem, and it compounds the no-interviews diagnosis: he was competing in the one market where his energy background counts for least, through the one channel where the roles that value it do not appear.
 
-**Practical consequence: search in Hebrew, on Israeli boards, from here on.** Useful query terms: `כלכלן אנליסט`, `אנליסט אנרגיה מתחדשת`, `כלכלה ורגולציה`, `ייעוץ כלכלי`, `מודלים פיננסיים`.
+**Practical consequence: search in Hebrew, on Israeli boards, from here on.** Useful query terms: `כלכלן אנליסט`, `אנליסט אנרגיה מתחדשת`, `כלכלה ורגולציה`, `ייעוץ כלכלי`, `מודלים פיננסיים`, `כלכלן מתחיל`.
+
+Boards that actually carry these roles: **AllJobs, drushim.co.il, JobMaster, JobNet, jobhunt.co.il, Jobify, svt.jobs, Indeed Israel.**
+
+### A second channel, and he has privileged access to it
+
+The OPC business-development economist role was found on **Tel Aviv University's economics department alumni job board** (`econ.tau.ac.il`, under the alumni job-offers section). Israeli economics departments circulate exactly these roles to their own graduates, and those listings are largely invisible to public job search.
+
+**Reichman almost certainly runs an equivalent, and Omri is an alumnus on the Dean's List.** That is a channel with far less competition than a public board, and he has not used it. Worth an email to the economics faculty or careers office asking to be added to whatever list exists. Low effort, and the kind of thing that pays off disproportionately for a recent graduate with no network.
 
 ---
 
-## Tier 1: economic consultancies with a diverse client book
+## Tier 1: economic consultancies -- RULED OUT by Omri 2026-12-13
 
-The direction put these first, because client-facing writing and presenting is the job rather than a side effect, and the B2G question resolved to "fine as a client, not as the only client."
+**BDO and KPMG: "not interesting to me."** Dropped. Do not re-propose them.
 
-### BDO Israel, Economics & Regulation practice
+This is worth recording rather than just deleting, because consultancies were ranked **first** on this map by the Fit logic from the direction session, and Omri has now overruled that ranking directly. Either the Fit inference was wrong, or something about consultancy specifically outweighs it. Not re-litigated here, but it is the kind of thing the Probably Good advising call is well placed to probe, since "consultancy should fit you best on paper and you do not want it" is exactly the sort of gap an outside advisor is useful for.
 
-The strongest single match found, and it is not close.
-
-- They run **their own sector models for Israeli energy (electricity, gas, transport)**, plus models for infrastructure and transport. That is structurally the same artifact Omri built at EcoTraders, maintained as a practice asset rather than a one-off.
-- Separate **Project Finance** department, described as a leading player in Israel's major infrastructure and project-finance transactions. So the modelling depth and the energy domain sit in the same firm.
-- The practice describes itself as representing companies and organisations **to regulatory bodies and government authorities**. That is the presenting component, and it is the core of the service rather than an occasional task.
-- **Mixed client book by construction**: corporate clients being represented to regulators, not a single ministry. This is exactly the criterion from Q6a.
-- Chief Economist is **Chen Herzog**, Partner, 20+ years in economic consulting. A named, findable person who publishes, which makes him a realistic outreach target.
-
-Role titles to look for: economist, analyst, or associate in Economics & Regulation; analyst in Project Finance.
-
-- Practice page: https://www.bdo.co.il/en-gb/services/advisory/economics-regulation
-- Project finance / financial modelling: https://www.bdo.co.il/en-gb/services/advisory/financial-modeling-project-finance
-- Natural resources sector: https://www.bdo.co.il/en-gb/industries/natural-resources
-
-**Worth knowing:** BDO is a Big-Four-adjacent firm, so it hires graduate cohorts, has a real ladder, and recruits on process rather than only on networking. That suits someone with no full-time experience better than a boutique does.
-
-**To check:** whether the other Big Four Israeli practices (Deloitte, EY, KPMG, PwC) have equivalent economics/regulation or infrastructure-advisory groups. Not searched yet, and they almost certainly do.
-
-### Live findings, 2026-12-13
-
-**A boutique energy-consulting firm in Tel Aviv is advertising for an economist-analyst** (`כלכלן-אנליסט`), on AllJobs, job ID 8433015: https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8433015
-
-This is the closest match to the settled direction of anything found so far, closer even than BDO. The firm has advised in the energy sector for over 15 years, with a client base of **electricity consumers, suppliers and major generators** -- so a genuinely diverse private book, in energy, doing economic consulting, in Tel Aviv. Check it first and check whether it is still open.
-
-**KPMG Israel runs a Business & Economic Consulting group** doing complex public-sector and municipal projects: economic and business analysis, feasibility studies, market research. Structurally the same diverse-book profile as BDO's practice. The posting found was at Manager level, so the junior rung needs finding rather than assuming.
-
-**BDO Israel** lists Economist roles among its open positions. A Financial Analyst role in Tel Aviv was also found, but it asks for **3+ years**, so it is out of range. For a firm this size the junior entry is usually a graduate or internship track rather than a posted analyst seat, and BDO does run structured internships, so that route is worth asking about directly rather than waiting for a posting.
-
-**Deloitte, EY and PwC Israel** all have consulting and advisory arms with roles open, but no clearly equivalent economics-and-regulation group surfaced in this pass. Worth a direct look at each firm's own careers page rather than through aggregators.
-
----
+**The boutique energy-consultancy posting is dead.** AllJobs 8433015 is marked by the employer as no longer current and is dated 15/01/2026, roughly eleven months old, and it was a staffing-agency listing rather than the firm itself. I presented it as the best live find without checking either its date or its status, because search snippets carry neither. **Standing rule from here: confirm a posting's date and status before putting it on a list.**
 
 ## Tier 1b: the think tank (Omri asked for a preview of this specifically)
 
@@ -94,37 +72,48 @@ Sits inside IDI's **Center for Governance and the Economy**. This is a research 
 
 ---
 
-## Tier 2: renewables developers and IPPs
+## Tier 2: renewables and energy firms -- now the lead tier
 
-The path Omri named. Favour **commercial and business-development** seats over pure financial-analyst seats, since those carry the presenting component.
+With consultancies out, this is where the search actually lives. Researched properly on 2026-12-13 rather than named from memory.
 
-### Enlight Renewable Energy
+### Nofar Energy -- the single best-matched role found anywhere
 
-The best-developed target in this tier. Founded 2008, develops, finances, builds, owns and operates utility-scale solar, wind and storage across Israel, Europe and the US. **Dual-listed on Nasdaq and TASE**, which matters: a listed company has real reporting, real financial discipline, and a structured analyst function rather than an improvised one.
+**`כלכלנ/ית מתחיל/ה`, an explicitly entry-level economist**, in the finance and risk management department. Listed on jobhunt.co.il; company page at https://www.drushim.co.il/דרושים-2299440-נופר-אנרגיה/
 
-Role titles seen on their careers listings:
+Why this is the strongest lead on the map:
 
-- **Business Performance & Planning Analyst** -- described as a central function in the Project Execution division, responsible for analysis, control and reporting across the portfolio of projects under execution. Closest fit to Omri's existing skillset of anything found on this map.
-- **Project Finance Analyst**
-- **Performance Data Analyst** -- the one most likely to touch a real data stack, which the direction's data-skill goal wants
-- **Budget & Cost Control Manager**, **Business Development Manager**, **Business and Execution Manager** -- more senior, listed for context on where the ladder goes
+- **The title says entry-level.** Nothing else found says that. Against a profile whose single biggest friction is "no full-time experience," a posting that advertises for a beginner is worth more than a better-fitting role that wants three years.
+- Requirements, from the company's comparable listings: a BA in economics, industrial engineering and management, or another analytical field; **1-3 years** as a trading, financial or data analyst; strong Excel **and BI tools**. His year at EcoTraders sits at the bottom of that band, which is in range for a posting that calls itself entry-level.
+- **The BI requirement serves the data half of the direction.** Not SQL exactly, but the same move away from Excel-only.
+- The company is TASE-listed, global, solar and storage, and describes itself as in an accelerated growth phase, which is where junior seats come from.
 
-**Confirmed open as of late 2026** (verify before applying):
+Nofar also has an **analyst for global business activities** and an **analyst role building financial models and running economic feasibility analysis**. Three live openings at one company is a strong signal.
 
-- **Performance Data Analyst** -- analysing portfolio data across PV, battery storage and wind assets to find trends and anomalies, and building KPIs, dashboards, reports and visualisations. **This is the one role found anywhere on the map that directly serves the data-skills half of the direction**, and it sits inside the energy domain rather than requiring a trade-off.
-- **Project Finance Analyst** -- explicitly focused on building financial models.
+### OPC Energy -- the best shape-match
 
-Aggregators showed roughly 18 open roles in October 2026, weighted to Operations, with 2 in Finance and 1 in Business Development. Enlight posts through Comeet (https://www.comeet.com/jobs/enlightenergy/99.006); apply there or on their own careers page rather than through an aggregator.
+**`כלכלן/אנליסט` in the Business Development department.** Wants background in economic analysis, infrastructure projects and project financing, strong analytical skills, and English.
 
-**Also live on the Hebrew boards**, from the same search, employer not yet identified in each case: a junior analyst role in renewables asking explicitly for junior-level experience, financial analysis and strong Excel; a business-development analyst role building and mapping financial models for solar, ground-mounted PV, dual-use and hedging, and testing commercial feasibility; and a commercial-and-regulation manager role combining commercial activity, asset optimisation and electricity-sector regulation. The first of those is the right seniority; the third is the right shape but likely too senior.
+That is almost a transcription of his EcoTraders work, and **business development is a presenting seat rather than a back-room modelling one**, which is the criterion the direction says matters most. OPC also runs trading-analyst roles, which want energy or gas sector experience.
 
-### Also in this tier, less researched
+OPC is a larger, more structured electricity producer than the pure renewables players, which usually means a better-defined junior ladder.
 
-- **Nofar Energy / Nofar Israel** -- the group's domestic arm, initiating, building and operating generation and storage projects in Israel. A small number of open roles seen.
-- **Energix Renewable Energies** -- confirmed to exist and to be a peer of the above; not yet researched.
-- **To add:** Teralight, Shikun & Binui Energy, Meshek Energy, Doral Energy. All named from general knowledge rather than verified here, so confirm before relying on them.
+### Energix
 
----
+Company page on JobNet: https://www.jobnet.co.il/jobs?companyid=17182 -- confirmed to exist, no specific role pulled yet. Check directly.
+
+### Checked and found nothing, or complicated
+
+- **Doral Energy** (about ₪13B market cap), **Shikun & Binui Energy**, **Meshek Energy**, **Ellomay**: no job listings surfaced in this pass. Their own careers pages need checking directly; absence from aggregators is not absence of roles.
+- **Teralight**: reportedly in talks to be acquired by Ofer Yanai for over ₪600M. Live M&A usually freezes hiring. Deprioritise.
+- **Enlight**: covered above. Performance Data Analyst and Project Finance Analyst, which Omri is taking himself.
+
+### Sector weather, stated honestly
+
+Two things are true at once and both matter. **Israeli renewable energy equities have fallen hard**, roughly 30% at one point, and green energy stocks dropped specifically on fears that industry benefits would be discontinued; Shikun & Binui Energy swung to a loss in 2025. That is a real hiring headwind. **But deal activity is heavy**: Doral and Meshek signed roughly ₪950M of green electricity supply to Fattal and Ashtrom, and Melisron is buying Green Electric for about ₪1B.
+
+Read: the sector is transacting even while its equities are nervous, so the big players are probably still hiring, but it is worth checking rather than assuming.
+
+**And there is an angle in it.** The share-price drop was driven by *a policy-benefit change*, which is precisely the thing Omri spent a year modelling. A company whose valuation just moved on a regulatory question has an obvious use for someone who can model regulatory questions. That is a real talking point for an interview or a cold email, not a stretch.
 
 ## Tier 3: climatech companies
 
@@ -148,9 +137,9 @@ Apply opportunistically only. Demoted because it is the most modelling-pure and 
 
 ## Immediate next steps
 
-1. **Check the AllJobs boutique energy-consulting posting first** (job 8433015). Best-matched live role found.
-2. **Enlight: Performance Data Analyst and Project Finance Analyst**, via Comeet or their own careers page.
-3. **Search the Hebrew boards properly** -- AllJobs, JobMaster, JobNet, Indeed Israel -- using `כלכלן אנליסט`, `אנליסט אנרגיה מתחדשת`, `כלכלה ורגולציה`. This is the channel fix, and it is probably worth more than any single application.
-4. **BDO and KPMG: ask rather than wait.** Both have the right practice and no junior posting found. Graduate and internship tracks are the likely entry, which means contacting them directly.
-5. **IDI: done.** Email sent to Katoshevski 2026-12-13.
-6. Pull the actual text of the top 5 and test each against the own-and-present criterion rather than the title.
+1. **Nofar Energy, the entry-level economist role.** The only posting found anywhere that advertises itself as entry-level. Highest priority.
+2. **OPC Energy, economist/analyst in business development.** Closest match to what he actually did, and a presenting seat.
+3. **Enlight**, Performance Data Analyst and Project Finance Analyst -- Omri is handling these.
+4. **Get on Reichman's economics alumni job list.** One email, low competition, and it is how the OPC role surfaced at the peer institution.
+5. Check the careers pages of **Doral, Shikun & Binui Energy, Meshek Energy, Energix and Ellomay** directly, since aggregators showed nothing for them and that is not evidence of nothing.
+6. For every posting from here: **confirm its date and status before it goes on a list.**
