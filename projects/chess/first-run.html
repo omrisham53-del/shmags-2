@@ -233,7 +233,7 @@
     <p class="standfirst">
       The whole path from never having heard of Blunderbook to drilling your own
       blunders, step by step: what you click, what you read, what the machine does
-      while you wait, and the two points where Claude Code has to take over.
+      while you wait, and where Claude Code has to take over.
     </p>
     <div class="legend">
       <span class="key k-you"><span class="dot"></span><b>You</b>, by hand</span>
@@ -356,46 +356,45 @@
 
   <h2>Where Claude Code comes in</h2>
   <p class="sub">
-    Two places, both of them prose rather than computation. Everything else is plain
-    Python and runs whether or not Claude Code is installed.
+    One command, and it is not optional. The Python underneath produces numbers;
+    this is what turns them into something a person can use.
   </p>
 
   <ol class="steps">
     <li class="step">
-      <div class="num n-ai">A</div>
+      <div class="num n-you">10</div>
       <div class="body">
-        <h3><code>/chess-explain</code> <span class="where">once the board exists</span></h3>
-        <p>The drill board works without this: it still scores answers and shows the engine's
-          move. What is missing is the sentence explaining <em>why</em> the move loses.
-          <code>explain_drills.py</code> runs a depth-18 scan and assembles the evidence, and
-          deliberately writes no prose at all. Claude Code reads that evidence and writes the
-          explanations, under five fixed rules that exist because breaking each one caused a
-          real problem.</p>
-        <div class="sees"><b>How they find out:</b> the first run ends by counting unexplained
-          drills and naming the command. Framed as a pointer, not an error.</div>
+        <h3>Install Claude Code, and open it <em>in the folder</em> <span class="where">Setup guide, step 6</span></h3>
+        <p>The part that actually breaks people. Claude Code finds a project's commands
+          through the <code>.claude/commands/</code> folder in whatever directory it was
+          opened in. Start it from anywhere else and <code>/chess-review</code> simply
+          does not exist, with no error explaining why.</p>
+        <div class="sees"><b>So the instruction has to be:</b> open the unzipped
+          Blunderbook folder first, then start Claude Code there. The guide now says this
+          in its own callout rather than leaving it implied.</div>
       </div>
     </li>
 
     <li class="step">
-      <div class="num n-ai">B</div>
+      <div class="num n-ai">11</div>
       <div class="body">
-        <h3><code>/chess-review</code> <span class="where">the ongoing routine, after every session</span></h3>
-        <p>This is the product, really. It pulls the new games itself, quietly rebuilds the
-          drills in the background, then <strong>asks five fixed questions about the session
-          before showing a single number</strong>. Only once the player has committed to
-          their own read does it reveal what the engine found, score the gap between the
-          two, and write the study log.</p>
-        <div class="sees"><b>Why it is a command and not a script:</b> cp_loss and seconds
-          are data. "You had six seconds left and grabbed the pawn without checking the back
-          rank" is the thing a person can use, and that translation is the only part a model
-          does better than code.</div>
+        <h3><code>/chess-review</code> <span class="where">the whole routine, after every session</span></h3>
+        <p>It pulls the new games itself, quietly rebuilds the drills in the background,
+          then <strong>asks five fixed questions about the session before showing a single
+          number</strong>. Only once the player has committed to their own read does it
+          reveal what the engine found, score the gap between the two, and write the study
+          log. It also writes the plain-language explanation under every drill.</p>
+        <div class="sees"><b>The first time they run it</b> there are no new games, because
+          the wizard already pulled everything. So it takes the other branch: it writes the
+          explanations onto the board it just built, and says so. That branch is the reason
+          this works as a single command.</div>
       </div>
     </li>
   </ol>
 
-  <h2>Two breaks found while tracing this</h2>
-  <p class="sub">Walking the path end to end, rather than describing it, turned up two places
-    where a new user stops.</p>
+  <h2>Three things this turned up</h2>
+  <p class="sub">Walking the path end to end, rather than describing it, turned up two places where
+    a new user stops dead, and one place carrying more machinery than it needed.</p>
 
   <div class="note fixed">
     <h4><span class="tag">Fixed</span>The guide sent people to a folder that does not exist</h4>
@@ -406,19 +405,30 @@
       A new user would have been stuck at step 5 with nowhere to put the engine.</p>
   </div>
 
-  <div class="note">
-    <h4><span class="tag">Open</span>The guide never mentions Claude Code</h4>
-    <p>Not once, anywhere in it. Its final line is "Played more games? Run
-      <code>/chess-review</code>" with no explanation of what that is, that it needs Claude
-      Code, that Claude Code has to be installed, or that it must run from the project
-      folder. <code>/chess-explain</code> is not mentioned at all.</p>
-    <p>So the guide walks someone carefully through installing Python and ends by naming a
-      command from a tool it never introduced. The README does say Claude Code is required,
-      which means the two documents currently disagree about what the product needs.</p>
+  <div class="note fixed">
+    <h4><span class="tag">Fixed</span>The guide never mentioned Claude Code</h4>
+    <p>Not once, anywhere in it. Its final line named <code>/chess-review</code> with no
+      explanation of what that was, that it needed Claude Code, or that Claude Code had to
+      be installed, while the README said it was required. The two documents disagreed
+      about what the product needs.</p>
+    <p>Now a sixth step, written at the same beginner level as the Python one, including
+      the folder requirement as its own callout. Claude Code is not framed as an upgrade,
+      because it is not one: without it you have a drill board with no explanations and no
+      way to review a session.</p>
+  </div>
+
+  <div class="note fixed">
+    <h4><span class="tag">Fixed</span>There were two commands where one would do</h4>
+    <p><code>/chess-explain</code> is gone, merged into <code>/chess-review</code>.
+      The split was never justified: the review already called
+      <code>explain_drills.py</code> and wrote the explanations itself, so for the normal
+      routine the second command was dead weight. The one case it genuinely covered, a
+      first run with a board full of bare drills and no new games to review, is now a
+      branch at the top of the single command.</p>
   </div>
 
   <h2>What is actually in the box</h2>
-  <p class="sub">Thirty-three files. Only six of them are things a user ever touches directly.</p>
+  <p class="sub">Thirty-two files. Only six of them are things a user ever touches directly.</p>
 
   <div class="scroller">
     <table>
@@ -443,8 +453,7 @@
         <tr><td>explain_drills.py</td><td><span class="pill p-code">python</span></td><td>Gathers engine evidence. Writes no prose, on purpose</td></tr>
         <tr><td>convert.py</td><td><span class="pill p-code">python</span></td><td>Conversion drills against a live engine, run by hand</td></tr>
         <tr><td>patterns.py · sync_puzzles.py · store.py · config.py · review_session.py</td><td><span class="pill p-code">python</span></td><td>Concept matcher, puzzle pool, database, settings, review data</td></tr>
-        <tr><td>.claude/commands/chess-review.md</td><td><span class="pill p-ai">claude</span></td><td>The session routine, including the commit-before-explain rule</td></tr>
-        <tr><td>.claude/commands/chess-explain.md</td><td><span class="pill p-ai">claude</span></td><td>The five rules for writing a drill explanation</td></tr>
+        <tr><td>.claude/commands/chess-review.md</td><td><span class="pill p-ai">claude</span></td><td>The only command. The session routine, the commit-before-explain rule, and the five rules for writing a drill explanation</td></tr>
       </tbody>
     </table>
   </div>
@@ -461,6 +470,6 @@
 
   <footer>
     Traced against the shipped repo on 14 December 2026, not from memory.
-    Two breaks found, one fixed.
+    Three findings, all three fixed.
   </footer>
 </div>
