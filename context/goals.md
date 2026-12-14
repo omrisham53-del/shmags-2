@@ -15,7 +15,10 @@
 
 ## Q4 Goal 2: Chess conclusions
 - Original target: 36 rapid games analyzed (about 3 weeks at 4 sessions/week), locked 2026-11-13
-- **Not met, and conceded 2026-12-12.** The games were never played -- rapid play needed laptop time that the trip did not provide, and ten days is not enough to catch up. Carrying it further would only generate guilt flags
+- **Conceded 2026-12-12 on a wrong premise, corrected 2026-12-14.** I wrote that the games were never played because rapid play needed laptop time the trip did not provide. **That is factually wrong.** The routine's own rating log shows **27 rapid games since 2026-11-24**, 24 of them in the Dec 1-7 window alone. He has been playing plenty
+- **The real gap is the review, not the play.** `projects/chess/study-log.md` has sessions on 2026-11-02, 11-24 and 11-28 and nothing since, so roughly 24 December games sit unreviewed. The goal says 36 games *analyzed*, and analysis is the half that stopped
+- Worth noting alongside it, as an observation rather than a claim: rapid rating fell 1212 to 1157 across exactly the period of heavy play and zero review
+- **So the goal is closer than conceded and the fix is different from what was assumed.** It is not laptop access for playing, it is running `/chess-review` on a backlog. Still not this week's priority, but it should not have been written off
 - **What did land instead, and it is arguably the better outcome:** real conclusions from the existing 74-game analysed archive (2026-12-06), including one that overturned Omri's own standing theory about why he collapses. Blunder rate is 8.0% right after the opponent plays accurately and 31.4% right after they make a real mistake -- a 3.9x spread on large samples. The dangerous moment is the move after they slip, not when they are pressing
 - So the goal as written (36 games played) failed; the goal as intended (real conclusions about key features of his games) was met from the archive. Worth setting the Q1 2027 version against games actually played, now that he will have a desk
 
