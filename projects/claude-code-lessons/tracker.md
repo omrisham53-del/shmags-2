@@ -438,6 +438,14 @@ Row colors are HTML, so they only render as color in **VS Code Markdown Preview*
 <td>Fixed properly rather than promised: <code>scripts/verify_posting.py</code> separates DEAD (4xx or an expiry banner) from STALE (page states its own age, over 90 days) from SUSPECT. The STALE check exists because some Israeli boards serve three-year-old listings at HTTP 200 with no banner. Saved as the <code>feedback_verify_postings</code> memory.</td>
 </tr>
 
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-14</td>
+<td><strong>Do not strip a token out of prose with a regex.</strong> Removing the M0-M6 milestone labels with a blind pattern left wreckage across nine files: "Batch driver for works through games", "Gated on verdict", "Resolved the same way resolved it". The diff stat looked harmless (23 insertions, 25 deletions) because a trailing-whitespace cleanup in the same pass inflated the line counts and hid the real damage.</td>
+<td>Habit-workflow</td>
+<td><strong>Done</strong></td>
+<td>Reverted and redone as explicit per-sentence rewrites. Two habits worth keeping: when a bulk edit touches prose, rewrite the sentence rather than deleting the token; and read <code>git diff -w</code> content, not the stat line, before trusting a mechanical edit.</td>
+</tr>
+
 </tbody>
 </table>
 

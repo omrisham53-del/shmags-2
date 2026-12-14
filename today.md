@@ -31,7 +31,19 @@
 
 4. **The two public pages now ship as GitHub Pages rather than Claude artifacts.** Artifacts are private by default and public sharing was blocked on the account back in July, which is a bad dependency for a project's front page. `docs/index.html` and `docs/setup.html` are in the repo with their links rewired. Caught after the push that the repo was created as `Blunderbook` with a capital B while GitHub Pages paths are case-sensitive, so the lowercase README links would have 404'd.
 
-**Owed, and small:** switch on Pages (Settings -> Pages -> main / /docs), then add the now-real Blunderbook URL to the CV, which was held back only because a dead link is worse than none.
+5. **Pages switched on and confirmed live.** https://omrisham53-del.github.io/Blunderbook/ and /setup.html both render. The Pages API 404s without auth, so verified by loading them in a browser rather than trusting the endpoint.
+
+6. **Blunderbook now ships one command, not two.** `/chess-explain` merged into `/chess-review` and deleted, on Omri's call after asking a second time why both existed. The merge exposed why the case could not just be dropped: a first-time player's board is built by the wizard, so their first review finds no new games, stops, and would leave the explanations unwritten forever. That is now an explicit branch at the top of the single command.
+
+7. **Claude Code is now step 6 of the setup guide, framed as required.** It had never been mentioned once, anywhere in the guide, which then signed off by naming `/chess-review`. I proposed framing it as an optional upgrade; Omri overruled that and was right. The folder requirement he insisted on gets its own callout, because Claude Code finds commands through `.claude/commands/` in the directory it was opened in, so starting it elsewhere means the command silently does not exist.
+
+8. **Three manual bugs, all the same shape: the guide describing a context the reader is not in.** It pointed at a `scripts/chess` folder that stopped existing when the repo was flattened; it ended on a command from a tool it never introduced; and step 2 said "On the project's GitHub page" without saying how to get there, which Omri caught. All three surfaced by walking the path rather than reading it.
+
+9. **Stranger test re-run against the published ZIP**, since flattening had invalidated the December 6 one and the shipped artifact had never actually been run. Downloaded from GitHub into a clean folder, dropped in Stockfish, drove it against an unrelated account. 37 files with no personal data, `.claude/` survives the ZIP, the wizard found Stockfish in `engine/`, 162 games fetched, 3 analysed, 15 drills built, board playable. Degradation is real rather than claimed: with 3 games the clock patterns said "not enough games yet" instead of emitting nonsense. Found and fixed the private milestone labels (M0-M6) leaking into reports a stranger reads.
+
+10. **Published the first-run walkthrough** at https://claude.ai/code/artifact/b9d18ae2-a31d-4d6f-9f23-38865356d711, covering the whole path a new person walks, where Claude Code takes over, and the three findings.
+
+**Where it stands:** Blunderbook is public and Omri is sending the landing page to a human tester before the LinkedIn post. The CV's Blunderbook line can now carry a real URL. Still owed on the project: the conversion-drills explanation from 2026-12-06, and the setup questionnaire flow he deliberately left for last.
 
 ## Recent Work (December 13)
 
