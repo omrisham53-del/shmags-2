@@ -23,6 +23,26 @@
 
 ## Today's Completed
 
+1. **CV repositioned and finished.** Omri applied the edits in Canva into a new energy-specific version. Subtitle moved from a degree restatement to **Economic & Financial Analyst | Energy and Climate**; the profile now closes on delivering end-to-end analysis directly to decision makers; all three EcoTraders bullets rewritten to lead with the modelling and to **name the Ministry of Energy as end client**, which is the credibility marker this audience actually reads; youth work compressed rather than deleted; Blunderbook added to Projects, shortened at his request to read as a self-taught data-analysis project built with AI coding tools. Recommended against putting "vibe coding" on the page literally, since his readers are energy finance leads and research directors rather than a tech audience.
+
+2. **IDI replied within half an hour, from both people, and the reply changed the picture.** Katoshevski offered a call and asked what scale of role Omri wants; **Erez Sommer, who heads the Climate Project, wrote that the institute is entering the subject of data centres in Israel in the coming months** and has passed the approach to his superiors, with contact possible within days. That is the exact subject of Omri's distinction-track seminar paper. Reply sent the same day: 100% on scale, the paper offered unconditionally rather than as a bargaining chip, call accepted.
+
+3. **The pattern behind it, which is worth more than the single thread.** Enlight's own board also carries "PMO - AI Data Center" and "Senior Data Center Engineer", both Israel. A public renewables developer and a policy research institute are independently staffing into the topic of a paper he wrote in July, before either signal existed. That makes the seminar paper a timing advantage rather than a credential, and it belongs in the Doral and Ellomay outreach and as its own search category.
+
+4. **Six live targets, every one verified by Omri himself.** OPC Energy (economist/analyst, business development, the best fit on the board), Enlight Performance Data Analyst, two Energix roles on LinkedIn, plus direct approaches to Doral (whose careers page explicitly invites them) and Ellomay (no careers page at all, so the route is Reichman graduates). Hebrew outreach drafted for both.
+
+5. **Two channel findings that reframe the whole search.** First, **he had been searching the wrong market**: the nine closed applications were tech and gaming companies advertising in English on LinkedIn, while energy, consulting and regulation roles live in Hebrew on Israeli boards. That compounds the no-interviews diagnosis. Second, **Reichman's career centre offers consultation and active placement help**, which attacks the diagnosed targeting problem far more directly than another application does. Still unbooked, and still the highest-leverage item on the list.
+
+6. **Built `scripts/verify_posting.py` after three of my leads turned out not to exist.** Omri's correction was that I should check a posting is live before handing it over. Loads the page in Playwright/Chromium, screenshots it, and separates DEAD (4xx or an expiry banner) from STALE (the page states its own age, over 90 days) from SUSPECT. The STALE check exists because the first version passed a Nofar posting that serves HTTP 200 with no banner while saying `לפני 3 שנים`.
+
+7. **Corrected my own Enlight recommendation after reading the real JD.** I had called the Performance Data Analyst the one role serving the data half of the direction. It is actually a data-engineering seat asking for a B.Sc. in CS or Engineering and 2-3 years in analytics engineering, and it is a feed-the-model role rather than an own-and-present one. Demoted to a long shot, with one genuine edge: it explicitly wants hands-on AI tooling, where Blunderbook and HoTake make him stronger than most of the field.
+
+8. **Probably Good**: newsletter re-subscription confirmed, and the advising application rewritten against the real form questions once Omri supplied them. Q1 deliberately states that impact is a tiebreaker rather than a constraint, since inflating it would produce advice calibrated to someone else.
+
+**Still to do from this batch:** submit the Probably Good application, send the four applications and two approaches, and book the Reichman career centre.
+
+## Recent Work (December 12)
+
 1. **Found the career website Omri could not locate in his inbox: Probably Good** (`team@probablygood.org`), a nonprofit advising on careers that are good for you and good for the world -- same family as 80,000 Hours but broader on causes and less US/UK-centric. He received their full 5-part career-planning course between 2026-07-29 and 2026-08-20 and then the weekly newsletter. Extracted the actual method out of the HTML bodies rather than just handing over links, since the plain-text parts of those emails are empty fallbacks. **One thing worth acting on: their last message was a re-engagement email on 2026-10-08 ("Click to keep getting our career advice") and nothing has arrived since, so he has been dropped from the list.** Re-subscribing takes a minute.
 2. **Wrote up the method and applied it to his actual position** in `projects/job-search/career-direction.md`: the SELF framework (Significance, Efficacy, Leverage, Fit), the three routes to impact (direct work, career capital, effective giving), career hypotheses as testable guesses rather than a plan, the search and outreach tactics, and their stuck-search diagnostic. **That diagnostic reads his own history sharply:** 20+ applications with no interviews means targeting and legibility, not interview execution. He has nine closed applications, four of them silent, and exactly one that reached a work test. That is the no-interviews failure mode, not the no-offers one, so the fix is upstream of interview prep.
 3. **Drafted five candidate hypotheses** to react to rather than leaving the page blank: climate/energy economics in Israel (where his evidence is strongest and needs no explaining), development economics and M&E (highest significance and the best evidence base of any cause area, but likely gated behind a master's), data/economic analyst at a mission-driven company as a deliberate career-capital play (most likely to actually convert), AI policy on the economics side (his AI-tooling fluency plus policy training is a genuinely unusual pair, but the Israeli market may not exist -- and if it is a US/UK/Brussels path, the Polish passport matters), and continuing to ship public work as a multiplier on all four. Flagged plainly that the ones he writes himself are the ones that will survive a real conversation.
@@ -119,14 +139,14 @@
 
 ---
 
-## This Week's Focus (Dec 12-22, the last ten days abroad)
+## This Week's Focus (to 2026-12-22)
 
-Two things, not five. Everything else waits for Israel.
+1. **Applications out.** OPC, Energix x2, Enlight (long shot), plus the Doral and Ellomay approaches. Order and reasoning in `projects/job-search/application-pack-2026-12-13.md`.
+2. **Book the Reichman career centre**, and submit the Probably Good advising application. Both are higher-leverage than any single application.
+3. **Blunderbook shipped.** Now a job-search dependency rather than a side project, since the CV names it and there is no public repo yet. No URL goes on the CV until it exists.
+4. **IDI**: wait. Sommer said days. If nothing lands by 2026-12-21, one short follow-up before the flight.
 
-1. **Job search.** Direction is settled, so this is now execution: map one employer type, apply into it, map the next. Plus Probably Good's free advising call, the CV repositioning, and the three decisions owed (exclusion list, bridge income, Blunderbook on the CV). Target before the flight is *some leads*, not a finished search.
-2. **Blunderbook shipped.** Repo extraction, README, the last genericizing pass, and the LinkedIn post. Nothing here is blocked.
-
-**Explicitly not this week:** HoTake, the Workspace email (unless there is slack time), and the 36-rapid-games Q4 chess target, which is not reachable in ten days and should not pretend to be.
+**Explicitly not this week:** HoTake, the Workspace email, and the 36-rapid-games chess target, which is conceded.
 
 ## Quick Links
 

@@ -406,6 +406,38 @@ Row colors are HTML, so they only render as color in **VS Code Markdown Preview*
 <td>Relevant to every future out-of-repo project (HoTake, portfolio, Economics Final).</td>
 </tr>
 
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-13</td>
+<td><strong>Playwright 1.64 and Chromium are installed on this machine and usable for any page, not just the chess drill board.</strong> That means real page loads, client-side-rendered content, and screenshots are available as a general capability. Verified live job postings, read a Canva design the editor would not expose as text, and tested URLs that block fetch tools.</td>
+<td>Capability</td>
+<td><strong>Done</strong></td>
+<td>Built <code>scripts/verify_posting.py</code> off the back of it. Installed originally for the M3 drill-board testing (2026-10-21) and then forgotten about as a general tool.</td>
+</tr>
+
+<tr style="background-color:#eaeaea;"> <!-- Not Started -->
+<td>2026-12-13</td>
+<td><strong>Check what tooling is actually available before declaring something impossible.</strong> Told Omri the Probably Good advising form could not be read because it is a JavaScript-rendered Airtable embed, and asked him to paste the questions. Playwright was installed the whole time and would very likely have rendered it. Discovered the capability an hour later, for an unrelated reason.</td>
+<td>Habit-workflow</td>
+<td><strong>Not Started</strong></td>
+<td>The honest failure was not the missing capability, it was not checking. Worth a standing habit: before saying "no tool can do this", enumerate what is installed.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-13</td>
+<td><strong>Backticks inside <code>python -c "..."</code> run through Bash get command-substituted and silently delete the quoted text.</strong> Mangled four spans of a committed markdown file into empty strings, which only surfaced because the harness echoed the diff back. Related to the known heredoc-escape gotcha but a distinct mechanism.</td>
+<td>Gotcha</td>
+<td><strong>Done</strong></td>
+<td>Fix: write edit scripts with the Write tool and run them as files, which is already the rule from <code>windows_bash_heredoc_escapes</code>. Extend that rule to cover any inline <code>-c</code> string containing backticks or <code>$</code>.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-13</td>
+<td><strong>A search-result snippet is not evidence that a job posting exists.</strong> Snippets carry neither the posting's date nor its status. Three of the first batch surfaced to Omri were dead, three years stale, or not actually open, and he had to check each himself.</td>
+<td>Habit-workflow</td>
+<td><strong>Done</strong></td>
+<td>Fixed properly rather than promised: <code>scripts/verify_posting.py</code> separates DEAD (4xx or an expiry banner) from STALE (page states its own age, over 90 days) from SUSPECT. The STALE check exists because some Israeli boards serve three-year-old listings at HTTP 200 with no banner. Saved as the <code>feedback_verify_postings</code> memory.</td>
+</tr>
+
 </tbody>
 </table>
 
