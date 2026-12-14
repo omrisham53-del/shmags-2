@@ -1,0 +1,466 @@
+<title>Blunderbook First Run</title>
+<style>
+  /* Inherits the Blunderbook identity from drill-board / code-map / landing page.
+     code-map.html used two hues to separate deterministic Python from
+     model-written prose. This page needs a third actor, because its whole
+     question is "when does a person do something by hand", so the legend
+     becomes you / the computer / Claude Code. */
+  :root {
+    --ground:      #F2ECDF;
+    --surface:     #FBF7EE;
+    --surface-sunk:#E9E1D0;
+    --ink:         #2A1E13;
+    --ink-soft:    #4A3A29;
+    --muted:       #7A6A56;
+    --rule:        #D6CAB2;
+    --rule-soft:   #E3DAC6;
+
+    --you:         #5E4B8B;  /* a person does this by hand */
+    --you-bg:      #E6E1F0;
+    --code:        #9A6B1E;  /* deterministic Python, no model involved */
+    --code-bg:     #F6E9CF;
+    --model:       #2A5C66;  /* Claude Code writes the prose */
+    --model-bg:    #DDEBED;
+
+    --warn:        #8C3A1F;
+    --warn-bg:     #F7E2D8;
+    --ok:          #3F6B3A;
+    --ok-bg:       #E2EEDE;
+
+    --font-display: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+    --font-body:    system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-mono:    ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:      #1A1510;
+      --surface:     #221C15;
+      --surface-sunk:#15110C;
+      --ink:         #EDE4D4;
+      --ink-soft:    #CDBFA8;
+      --muted:       #9A8A73;
+      --rule:        #3E342A;
+      --rule-soft:   #2E261E;
+
+      --you:         #B4A3DC;
+      --you-bg:      #2B2440;
+      --code:        #E0AE57;
+      --code-bg:     #3A2D15;
+      --model:       #85C3CE;
+      --model-bg:    #16333A;
+
+      --warn:        #E89470;
+      --warn-bg:     #3B2016;
+      --ok:          #9DC795;
+      --ok-bg:       #1F2E1C;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground:      #1A1510;
+    --surface:     #221C15;
+    --surface-sunk:#15110C;
+    --ink:         #EDE4D4;
+    --ink-soft:    #CDBFA8;
+    --muted:       #9A8A73;
+    --rule:        #3E342A;
+    --rule-soft:   #2E261E;
+
+    --you:         #B4A3DC;
+    --you-bg:      #2B2440;
+    --code:        #E0AE57;
+    --code-bg:     #3A2D15;
+    --model:       #85C3CE;
+    --model-bg:    #16333A;
+
+    --warn:        #E89470;
+    --warn-bg:     #3B2016;
+    --ok:          #9DC795;
+    --ok-bg:       #1F2E1C;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 62rem;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 5rem;
+  }
+
+  header { border-bottom: 2px solid var(--rule); padding-bottom: 1.75rem; margin-bottom: 2.5rem; }
+  .eyebrow {
+    font-size: .72rem; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4.5vw, 2.9rem);
+    line-height: 1.1; margin: 0 0 .7rem; text-wrap: balance;
+    letter-spacing: -.015em;
+  }
+  .standfirst { font-size: 1.06rem; color: var(--ink-soft); max-width: 46rem; margin: 0; }
+
+  h2 {
+    font-family: var(--font-display);
+    font-size: 1.5rem; margin: 3.25rem 0 .4rem; letter-spacing: -.01em;
+  }
+  h2 + .sub { color: var(--muted); margin: 0 0 1.5rem; max-width: 46rem; }
+
+  /* ---- actor legend ---- */
+  .legend { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0 0; }
+  .key {
+    display: inline-flex; align-items: center; gap: .5rem;
+    font-size: .82rem; padding: .35rem .7rem; border-radius: 2px;
+    border: 1px solid var(--rule);
+  }
+  .key b { font-weight: 600; }
+  .dot { width: .62rem; height: .62rem; border-radius: 50%; flex: none; }
+  .k-you  { background: var(--you-bg);   color: var(--you);   border-color: var(--you); }
+  .k-code { background: var(--code-bg);  color: var(--code);  border-color: var(--code); }
+  .k-ai   { background: var(--model-bg); color: var(--model); border-color: var(--model); }
+  .k-you .dot  { background: var(--you); }
+  .k-code .dot { background: var(--code); }
+  .k-ai .dot   { background: var(--model); }
+
+  /* ---- the journey spine ---- */
+  ol.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+  li.step {
+    display: grid;
+    grid-template-columns: 3.1rem 1fr;
+    gap: 0 1.1rem;
+    position: relative;
+    padding-bottom: 1.6rem;
+  }
+  li.step::before {
+    content: ""; position: absolute; left: 1.52rem; top: 2.5rem; bottom: 0;
+    width: 2px; background: var(--rule-soft);
+  }
+  li.step:last-child::before { display: none; }
+
+  .num {
+    grid-column: 1; width: 3.1rem; height: 2.5rem;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-mono); font-size: .9rem; font-weight: 700;
+    border-radius: 2px; border: 1.5px solid currentColor;
+  }
+  .n-you  { color: var(--you);   background: var(--you-bg); }
+  .n-code { color: var(--code);  background: var(--code-bg); }
+  .n-ai   { color: var(--model); background: var(--model-bg); }
+
+  .body { grid-column: 2; padding-top: .1rem; }
+  .step h3 {
+    font-size: 1.05rem; margin: 0 0 .15rem; font-weight: 650;
+    display: flex; align-items: baseline; gap: .6rem; flex-wrap: wrap;
+  }
+  .where {
+    font-size: .72rem; letter-spacing: .06em; text-transform: uppercase;
+    color: var(--muted); font-weight: 500;
+  }
+  .step p { margin: .35rem 0 0; color: var(--ink-soft); max-width: 44rem; }
+  .sees {
+    margin: .6rem 0 0; padding: .6rem .85rem;
+    background: var(--surface); border-left: 2px solid var(--rule);
+    font-size: .92rem; color: var(--ink-soft); max-width: 44rem;
+  }
+  .sees b { color: var(--ink); font-weight: 600; }
+
+  code {
+    font-family: var(--font-mono); font-size: .88em;
+    background: var(--surface-sunk); padding: .1em .35em; border-radius: 2px;
+  }
+
+  /* ---- callouts ---- */
+  .note {
+    margin: 1.25rem 0; padding: 1rem 1.15rem; border-radius: 2px;
+    border-left: 3px solid var(--warn); background: var(--warn-bg);
+  }
+  .note.fixed { border-left-color: var(--ok); background: var(--ok-bg); }
+  .note h4 {
+    margin: 0 0 .35rem; font-size: .95rem; font-weight: 650;
+    color: var(--ink);
+  }
+  .note p { margin: .3rem 0 0; color: var(--ink-soft); font-size: .95rem; }
+  .tag {
+    display: inline-block; font-size: .68rem; letter-spacing: .1em;
+    text-transform: uppercase; font-weight: 700; padding: .12rem .45rem;
+    border-radius: 2px; margin-right: .5rem; vertical-align: .08em;
+    background: var(--warn); color: var(--ground);
+  }
+  .note.fixed .tag { background: var(--ok); }
+
+  /* ---- inventory ---- */
+  .scroller { overflow-x: auto; margin: 1rem 0 0; }
+  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: .92rem; }
+  th, td { text-align: left; padding: .5rem .7rem; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+  th {
+    font-size: .7rem; letter-spacing: .09em; text-transform: uppercase;
+    color: var(--muted); font-weight: 600; border-bottom: 1.5px solid var(--rule);
+  }
+  td:first-child { font-family: var(--font-mono); font-size: .85rem; white-space: nowrap; }
+  .pill {
+    display: inline-block; font-size: .7rem; padding: .08rem .4rem;
+    border-radius: 2px; font-weight: 600; white-space: nowrap;
+  }
+  .p-you  { background: var(--you-bg);   color: var(--you); }
+  .p-code { background: var(--code-bg);  color: var(--code); }
+  .p-ai   { background: var(--model-bg); color: var(--model); }
+
+  footer {
+    margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule);
+    color: var(--muted); font-size: .85rem;
+  }
+  @media (max-width: 34rem) {
+    li.step { grid-template-columns: 2.4rem 1fr; gap: 0 .8rem; }
+    li.step::before { left: 1.17rem; }
+    .num { width: 2.4rem; }
+  }
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Blunderbook · pre-launch review</p>
+    <h1>What a stranger actually does</h1>
+    <p class="standfirst">
+      The whole path from never having heard of Blunderbook to drilling your own
+      blunders, step by step: what you click, what you read, what the machine does
+      while you wait, and the two points where Claude Code has to take over.
+    </p>
+    <div class="legend">
+      <span class="key k-you"><span class="dot"></span><b>You</b>, by hand</span>
+      <span class="key k-code"><span class="dot"></span><b>Plain Python</b>, no model</span>
+      <span class="key k-ai"><span class="dot"></span><b>Claude Code</b> writes it</span>
+    </div>
+  </header>
+
+  <h2>The first run</h2>
+  <p class="sub">
+    Nine steps. Realistically twenty to forty minutes, most of it downloads and the
+    first engine pass.
+  </p>
+
+  <ol class="steps">
+
+    <li class="step">
+      <div class="num n-you">01</div>
+      <div class="body">
+        <h3>Find it <span class="where">Landing page, or the GitHub repo</span></h3>
+        <p>Someone arrives from a link. The landing page makes the argument: puzzles always
+          tell you a win is there, real games never do. Both its <em>Get started</em> buttons
+          go to the setup guide.</p>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="num n-you">02</div>
+      <div class="body">
+        <h3>Pick an operating system <span class="where">Setup guide, step 0</span></h3>
+        <p>The first thing the guide asks. The choice carries through every later step, so
+          Windows readers never see Mac instructions.</p>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="num n-you">03</div>
+      <div class="body">
+        <h3>Install Python <span class="where">Setup guide, step 1</span></h3>
+        <p>The guide explains what a terminal is and how to open one, because it assumes
+          the reader has never used one. They run <code>python --version</code> and install
+          only if it comes back under 3.10.</p>
+        <div class="sees"><b>Easy to get wrong:</b> on Windows the installer's
+          <em>Add python.exe to PATH</em> checkbox has to be ticked on the first screen.
+          Miss it and nothing afterwards works. The guide calls this out.</div>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="num n-you">04</div>
+      <div class="body">
+        <h3>Download the project <span class="where">Setup guide, step 2</span></h3>
+        <p>Green <em>Code</em> button on GitHub, <em>Download ZIP</em>, unzip anywhere.
+          No git, no terminal, no account. Cloning is mentioned only as an aside for people
+          who already know what that means.</p>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="num n-you">05</div>
+      <div class="body">
+        <h3>Install Stockfish <span class="where">Setup guide, step 3</span></h3>
+        <p>Download from stockfishchess.org, open the zip, and drag the program file into
+          the <code>engine</code> folder. No renaming, no PATH, no package manager. The
+          <code>engine</code> folder exists in the download for exactly this reason.</p>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="num n-you">06</div>
+      <div class="body">
+        <h3>Double-click the setup file <span class="where">Setup guide, step 4</span></h3>
+        <p><code>setup.bat</code> on Windows, <code>setup.command</code> on Mac. Linux users
+          run <code>python3 setup_wizard.py</code>. This is the last thing the reader has to
+          decide about: everything after it is the wizard asking questions.</p>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="num n-code">07</div>
+      <div class="body">
+        <h3>The wizard takes over <span class="where">setup_wizard.py, in a terminal window</span></h3>
+        <p>Three plain questions, then it handles the rest itself.</p>
+        <div class="sees">
+          <b>Asks:</b> chess.com username · whether they play rapid, blitz or bullet ·
+          the exact time control, with worked examples (<code>600</code> is ten minutes,
+          <code>180+2</code> is three minutes plus two seconds a move).<br>
+          <b>Then does:</b> writes <code>config.json</code> · installs the two pip packages ·
+          checks it can find Stockfish and says so plainly if it cannot ·
+          offers the optional Lichess puzzle download, stating the 300 MB up front and
+          letting them skip it · offers to run the first analysis.
+        </div>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="num n-code">08</div>
+      <div class="body">
+        <h3>The first analysis <span class="where">run_session.py, seven stages</span></h3>
+        <p>Fetch the games, read the clock out of each one, run the engine over twenty of
+          them, find the mistakes, check the clock patterns, build the drills, bake the board.
+          Each stage prints a plain-language line as it starts, and a failure stops the run
+          rather than carrying on quietly.</p>
+        <div class="sees"><b>Ends with:</b> the full path to <code>drill-board.html</code>,
+          ready to open.</div>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="num n-you">09</div>
+      <div class="body">
+        <h3>Drill <span class="where">drill-board.html, in a browser</span></h3>
+        <p>One self-contained file. No server, no internet, no login. Their own blunders,
+          their own quiet positions, and puzzles matched to their rating if they took the
+          download. A stopwatch counts up against a target drawn from their own measured
+          per-move time, and never cuts them off.</p>
+      </div>
+    </li>
+  </ol>
+
+  <h2>Where Claude Code comes in</h2>
+  <p class="sub">
+    Two places, both of them prose rather than computation. Everything else is plain
+    Python and runs whether or not Claude Code is installed.
+  </p>
+
+  <ol class="steps">
+    <li class="step">
+      <div class="num n-ai">A</div>
+      <div class="body">
+        <h3><code>/chess-explain</code> <span class="where">once the board exists</span></h3>
+        <p>The drill board works without this: it still scores answers and shows the engine's
+          move. What is missing is the sentence explaining <em>why</em> the move loses.
+          <code>explain_drills.py</code> runs a depth-18 scan and assembles the evidence, and
+          deliberately writes no prose at all. Claude Code reads that evidence and writes the
+          explanations, under five fixed rules that exist because breaking each one caused a
+          real problem.</p>
+        <div class="sees"><b>How they find out:</b> the first run ends by counting unexplained
+          drills and naming the command. Framed as a pointer, not an error.</div>
+      </div>
+    </li>
+
+    <li class="step">
+      <div class="num n-ai">B</div>
+      <div class="body">
+        <h3><code>/chess-review</code> <span class="where">the ongoing routine, after every session</span></h3>
+        <p>This is the product, really. It pulls the new games itself, quietly rebuilds the
+          drills in the background, then <strong>asks five fixed questions about the session
+          before showing a single number</strong>. Only once the player has committed to
+          their own read does it reveal what the engine found, score the gap between the
+          two, and write the study log.</p>
+        <div class="sees"><b>Why it is a command and not a script:</b> cp_loss and seconds
+          are data. "You had six seconds left and grabbed the pawn without checking the back
+          rank" is the thing a person can use, and that translation is the only part a model
+          does better than code.</div>
+      </div>
+    </li>
+  </ol>
+
+  <h2>Two breaks found while tracing this</h2>
+  <p class="sub">Walking the path end to end, rather than describing it, turned up two places
+    where a new user stops.</p>
+
+  <div class="note fixed">
+    <h4><span class="tag">Fixed</span>The guide sent people to a folder that does not exist</h4>
+    <p>It said to find <code>scripts/chess</code> inside the download, five separate times,
+      including where to put Stockfish and which file to double-click. That folder existed
+      in the private repo; the public one was flattened to its root this morning so the
+      launchers would work from a plain ZIP, and the guide was copied across unchanged.
+      A new user would have been stuck at step 5 with nowhere to put the engine.</p>
+  </div>
+
+  <div class="note">
+    <h4><span class="tag">Open</span>The guide never mentions Claude Code</h4>
+    <p>Not once, anywhere in it. Its final line is "Played more games? Run
+      <code>/chess-review</code>" with no explanation of what that is, that it needs Claude
+      Code, that Claude Code has to be installed, or that it must run from the project
+      folder. <code>/chess-explain</code> is not mentioned at all.</p>
+    <p>So the guide walks someone carefully through installing Python and ends by naming a
+      command from a tool it never introduced. The README does say Claude Code is required,
+      which means the two documents currently disagree about what the product needs.</p>
+  </div>
+
+  <h2>What is actually in the box</h2>
+  <p class="sub">Thirty-three files. Only six of them are things a user ever touches directly.</p>
+
+  <div class="scroller">
+    <table>
+      <thead>
+        <tr><th>What</th><th>Who</th><th>Does</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>setup.bat / .command / .sh</td><td><span class="pill p-you">touched</span></td><td>Double-click to start. The only entry point a beginner needs</td></tr>
+        <tr><td>update.bat / .command / .sh</td><td><span class="pill p-you">touched</span></td><td>Re-run a session without Claude Code</td></tr>
+        <tr><td>engine/</td><td><span class="pill p-you">touched</span></td><td>Where the downloaded Stockfish goes. Ships with just a README</td></tr>
+        <tr><td>config.json</td><td><span class="pill p-you">touched</span></td><td>Written by the wizard. Hand-editable, never hand-required</td></tr>
+        <tr><td>output/drill-board.html</td><td><span class="pill p-you">touched</span></td><td>The generated board. Works offline, on any device</td></tr>
+        <tr><td>docs/</td><td><span class="pill p-you">touched</span></td><td>The landing page and the setup guide, served from GitHub Pages</td></tr>
+        <tr><td>setup_wizard.py</td><td><span class="pill p-code">python</span></td><td>The three questions, the pip install, the engine check</td></tr>
+        <tr><td>run_session.py</td><td><span class="pill p-code">python</span></td><td>The seven-stage sequence, in the order that matters</td></tr>
+        <tr><td>fetch.py</td><td><span class="pill p-code">python</span></td><td>Pulls the archive from chess.com, with backoff on rate limits</td></tr>
+        <tr><td>clock.py</td><td><span class="pill p-code">python</span></td><td>Per-move clock, time spent, game phase. Must run before the engine</td></tr>
+        <tr><td>engine.py · analyze_batch.py</td><td><span class="pill p-code">python</span></td><td>Stockfish wrapper, and the resumable bulk pass</td></tr>
+        <tr><td>detect.py</td><td><span class="pill p-code">python</span></td><td>Cliffs, slow decays, and the pattern reports</td></tr>
+        <tr><td>clock_patterns.py</td><td><span class="pill p-code">python</span></td><td>Seven time patterns, scaled to the player's own pace</td></tr>
+        <tr><td>drills.py · build_board.py</td><td><span class="pill p-code">python</span></td><td>Picks the positions, bakes the HTML</td></tr>
+        <tr><td>explain_drills.py</td><td><span class="pill p-code">python</span></td><td>Gathers engine evidence. Writes no prose, on purpose</td></tr>
+        <tr><td>convert.py</td><td><span class="pill p-code">python</span></td><td>Conversion drills against a live engine, run by hand</td></tr>
+        <tr><td>patterns.py · sync_puzzles.py · store.py · config.py · review_session.py</td><td><span class="pill p-code">python</span></td><td>Concept matcher, puzzle pool, database, settings, review data</td></tr>
+        <tr><td>.claude/commands/chess-review.md</td><td><span class="pill p-ai">claude</span></td><td>The session routine, including the commit-before-explain rule</td></tr>
+        <tr><td>.claude/commands/chess-explain.md</td><td><span class="pill p-ai">claude</span></td><td>The five rules for writing a drill explanation</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>The idea that makes the rest legible</h2>
+  <p class="sub">Worth knowing before reading any of the code.</p>
+  <p style="max-width:44rem;color:var(--ink-soft)">
+    Nothing passes data to anything else. Every stage reads from and writes to one SQLite
+    file, which is why any stage can be re-run alone, why a failure halfway through costs
+    nothing, and why the order in <code>run_session.py</code> matters: the clock parser has
+    to populate the moves table before the detectors have anything to join against. That
+    single dependency is the one real piece of sequencing in the whole system.
+  </p>
+
+  <footer>
+    Traced against the shipped repo on 14 December 2026, not from memory.
+    Two breaks found, one fixed.
+  </footer>
+</div>
