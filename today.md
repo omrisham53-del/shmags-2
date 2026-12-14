@@ -23,7 +23,15 @@
 
 ## Today's Completed
 
-*(nothing yet)*
+1. **Taglit Excel applied**, ahead of the 2026-12-16 09:00 deadline. Recommended by Tomer. Needed its own CV, re-weighted from the energy version: the weighting inverts, because Excel selects on leadership and Israel/Jewish community work rather than sector depth, so the Jewish Agency and Scouts entries compressed yesterday for energy employers became the strongest ones here. Jewish Agency expanded with a line about working across the Israeli-American gap, since the programme pairs Israeli fellows with North American ones. No essay in the application, so the CV carried the whole case. Kept as a separate Canva file so the energy CV is untouched.
+
+2. **Sent Iddo Katoshevski the seminar paper**, which he asked for directly the same day. The 20-page policy paper on data-centre energy sourcing in Gush Dan, co-authored with Tomer, supervised by Prof. Osnat Lifshitz. The IDI thread stays warm and is still with Sommer's management.
+
+3. **Blunderbook is public: https://github.com/omrisham53-del/Blunderbook.** MIT licensed, 33 files, three commits. Extracted via `git ls-files` so only tracked files came across and nothing gitignored could leak by construction, with a name/username sweep returning nothing. Flattened to the repo root so the double-click launchers work from a plain ZIP, which cost ~45 path rewrites across 14 modules. `chess-review.md` rewritten in second person with the internal references stripped. Verified before pushing: all 17 modules import, the unconfigured path exits with the right setup hint, and the output folder resolves locally rather than into this repo.
+
+4. **The two public pages now ship as GitHub Pages rather than Claude artifacts.** Artifacts are private by default and public sharing was blocked on the account back in July, which is a bad dependency for a project's front page. `docs/index.html` and `docs/setup.html` are in the repo with their links rewired. Caught after the push that the repo was created as `Blunderbook` with a capital B while GitHub Pages paths are case-sensitive, so the lowercase README links would have 404'd.
+
+**Owed, and small:** switch on Pages (Settings -> Pages -> main / /docs), then add the now-real Blunderbook URL to the CV, which was held back only because a dead link is worse than none.
 
 ## Recent Work (December 13)
 
