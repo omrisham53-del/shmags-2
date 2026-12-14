@@ -1,7 +1,7 @@
-# Today - 2026-12-12
+# Today - 2026-12-14
 
-**Date:** 2026-12-12
-**Updated:** 2026-12-12
+**Date:** 2026-12-14
+**Updated:** 2026-12-14
 
 ---
 
@@ -22,6 +22,10 @@
 ---
 
 ## Today's Completed
+
+*(nothing yet)*
+
+## Recent Work (December 13)
 
 1. **CV repositioned and finished.** Omri applied the edits in Canva into a new energy-specific version. Subtitle moved from a degree restatement to **Economic & Financial Analyst | Energy and Climate**; the profile now closes on delivering end-to-end analysis directly to decision makers; all three EcoTraders bullets rewritten to lead with the modelling and to **name the Ministry of Energy as end client**, which is the credibility marker this audience actually reads; youth work compressed rather than deleted; Blunderbook added to Projects, shortened at his request to read as a self-taught data-analysis project built with AI coding tools. Recommended against putting "vibe coding" on the page literally, since his readers are energy finance leads and research directors rather than a tech audience.
 
