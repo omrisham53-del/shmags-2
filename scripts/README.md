@@ -76,3 +76,20 @@ Notes:
 - Push only updates a Notion row if at least one field changed.
 - Pull regenerates `tracker.md` from scratch, sorted by Date Found (newest first), grouped by status priority. The file's surrounding prose (legend, etc.) is preserved by the template in `write_tracker()`.
 - Database ID and data-source ID are hardcoded in the script. If the DB is recreated, update `DATABASE_ID` at the top.
+
+## update_portfolio_cv.py
+
+Swaps a downloadable asset inside `portfolio-2.0` without hand-editing the bundle.
+
+```
+python scripts/update_portfolio_cv.py "C:/Users/User/Downloads/Omri shamgar CV-Energy.pdf" --commit
+```
+
+The portfolio is a Claude Artifact exported as a single self-contained HTML file, so
+the CV lives as a base64 blob inside a `__bundler/manifest` script tag keyed by UUID.
+Updating it by hand means decoding the manifest, finding the right UUID and
+re-encoding. This does it in one command and refuses to write unless every other
+resource and the page template come out byte-identical.
+
+`--resource referenceLetter` swaps the reference letter instead. Run it every time the
+CV changes in Canva, so the portfolio copy never drifts from the one being emailed.
