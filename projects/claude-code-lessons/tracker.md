@@ -446,6 +446,38 @@ Row colors are HTML, so they only render as color in **VS Code Markdown Preview*
 <td>Reverted and redone as explicit per-sentence rewrites. Two habits worth keeping: when a bulk edit touches prose, rewrite the sentence rather than deleting the token; and read <code>git diff -w</code> content, not the stat line, before trusting a mechanical edit.</td>
 </tr>
 
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-15</td>
+<td><strong>A script is not automation. If something should happen every time X happens, it needs a hook.</strong> Omri asked for the portfolio CV update to be automated. A one-command script was built, which removed the fiddly part but still depended on someone remembering to run it, which was the actual failure being fixed. He had to ask a second time before the trigger got built.</td>
+<td>Settings config</td>
+<td><strong>Done</strong></td>
+<td><code>.claude/hooks/sync-portfolio-cv.py</code> added as a second <code>Stop</code> hook beside <code>merge-to-master.sh</code>. Hashes the newest export, exits silently when unchanged, swaps and pushes otherwise. The general rule: when the ask is "every time we do X", stop at a script only if the trigger is genuinely impossible.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-15</td>
+<td><strong>Make a hook testable with env overrides before wiring it in.</strong> Proving the sync hook worked meant publishing a CV to a live public site, which is not something to test by trying it.</td>
+<td>Habit-workflow</td>
+<td><strong>Done</strong></td>
+<td>Added <code>CV_SYNC_GLOB</code>, <code>CV_SYNC_PORTFOLIO</code>, <code>CV_SYNC_STATE</code> and <code>CV_SYNC_DRY_RUN</code>, then ran all four branches against a scratch copy carrying a deliberately stale CV. Real repo confirmed untouched with <code>git status</code> afterwards. Worth doing for any hook with an outward-facing side effect.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-15</td>
+<td><strong>A "confirmed working" claim in a commit message needs to name who confirmed it and how.</strong> Commit <code>a616257</code> (2026-11-24) changed the portfolio's LinkedIn URL and described it as matching "Omri's confirmed-working link". It was backwards, and the portfolio served a dead profile link for three weeks while its URL went into job applications. LinkedIn returns HTTP 999 to automated checks, so no later session could have caught it by testing.</td>
+<td>Habit-workflow</td>
+<td><strong>Done</strong></td>
+<td>Fixed, and the working form recorded in the <code>cv_canva_english</code> memory. The rule generalises: when a fact can only be verified by a human, write down that a human verified it, or the claim decays into an unfalsifiable assertion that outranks later evidence.</td>
+</tr>
+
+<tr style="background-color:#eaeaea;"> <!-- Not Started -->
+<td>2026-12-15</td>
+<td><strong>jq is not installed in this Git Bash environment</strong>, so the standard hook-validation step from the <code>update-config</code> skill fails with exit 127.</td>
+<td>Other</td>
+<td><strong>Not Started</strong></td>
+<td>Worked around by validating <code>settings.json</code> with a short Python script instead, which also printed every hook per event so nothing silently got dropped in the merge. Installing jq would make the documented path work, but the Python check is arguably better output anyway.</td>
+</tr>
+
 </tbody>
 </table>
 

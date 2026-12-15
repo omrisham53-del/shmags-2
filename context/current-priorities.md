@@ -29,6 +29,8 @@ The trip has a hard end date for the first time since September: **Omri flies Pa
 
 **Settled 2026-12-12, so stop re-raising:** the six-item exclusion list stays (FinTech, HealthTech, defence, Playtika, Wix, monday.com -- values, not stale preferences); Blunderbook goes on the portfolio and into the CV Projects section once finished, which makes shipping it a job-search dependency; AI-tooling work is permanently off the table; no short-term bridge work.
 
+**Progress, 2026-12-15:** three applications in (Taglit Excel, OPC, Energix Project Finance Analyst), the Reichman career centre emailed with a named-company referral list, and the Probably Good advising application confirmed submitted. Two roles dropped before applying rather than rejected, both the wrong shape: Enlight (a feed-the-model seat) and Energix FP&A (pitched mid-senior). Remaining: the Doral approach, the Ellomay alumni messages, and one IDI follow-up on 12-21 if nothing lands first.
+
 **Status:** Active, top priority. The 2026-12-22 flight is a change of conditions, not a deadline -- the criterion before he flies is *some leads*, and the work continues in Israel against a mid-February horizon.
 
 ## Priority 2: Blunderbook shipped

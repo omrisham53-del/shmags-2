@@ -1,3 +1,5 @@
+**Where it stands:** Three applications in (Taglit, OPC, Energix Project Finance), the Reichman career centre emailed with a named-company referral list, and the Probably Good advising application confirmed submitted. Two roles were dropped before applying rather than rejected: Enlight and Energix FP&A, both the wrong shape. Nothing is left in the to-apply column. What remains on the board is the Doral approach, the Ellomay alumni messages, and the IDI thread, which gets one short follow-up on 2026-12-21 if nothing lands first. Still owed on Blunderbook: the conversion-drills explanation from 12-06 and the setup questionnaire flow.
+
 # Today - 2026-12-15
 
 **Date:** 2026-12-15
@@ -64,6 +66,10 @@
 10. **Published the first-run walkthrough** at https://claude.ai/code/artifact/b9d18ae2-a31d-4d6f-9f23-38865356d711, covering the whole path a new person walks, where Claude Code takes over, and the three findings.
 
 10. **Reichman career centre email sent, and the Energix Project Finance application submitted.** Two of the three highest-value items on the week's list closed in one afternoon. The Energix letter went with the energy CV and the portfolio link; the Reichman email went with the named-company referral list.
+
+11. **Portfolio CV updated to the energy version, and the update automated.** The swap itself is now `scripts/update_portfolio_cv.py`, which finds the CV inside the artifact bundle by name and refuses to write unless every other resource and the page template come out byte-identical. Then automated properly on Omri's push-back that a script you have to remember to run is not automation: `.claude/hooks/sync-portfolio-cv.py` is a `Stop` hook that hashes the newest `*CV-Energy*.pdf` export, does nothing when it is unchanged, and otherwise swaps and pushes. It deliberately ignores the Taglit CV variant, since publishing the wrong CV is worse than publishing a stale one.
+
+12. **Found and fixed a dead LinkedIn link that had been live for three weeks.** Commit `a616257` on 2026-11-24 changed the portfolio's URL from the hyphenated form to the unhyphenated one and called it a fix. It was backwards. Omri's own CV had the right one the whole time, and LinkedIn returns HTTP 999 to automated checks, so only a human clicking it could settle it.
 
 **Where it stands:** Blunderbook is public and Omri is sending the landing page to a human tester before the LinkedIn post. The CV's Blunderbook line can now carry a real URL. Still owed on the project: the conversion-drills explanation from 2026-12-06, and the setup questionnaire flow he deliberately left for last.
 
