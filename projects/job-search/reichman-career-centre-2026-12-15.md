@@ -13,15 +13,24 @@ The site itself is cookie-walled and would not serve the booking page to a fetch
 
 ## Draft, Hebrew
 
-Subject: בוגר תשפ"ו - בקשה לפגישת ייעוץ קריירה
+**Revised 2026-12-15** on Omri's call: the referral ask now names the companies instead of asking the general question. A career centre can search its alumni database for a named employer in seconds; "do you know anyone in energy" is a question nobody answers.
+
+Subject: בוגר תשפ"ו - בקשה לפגישת ייעוץ והפניות למעסיקים
 
 שלום,
 
 שמי עמרי שמגר, בוגר תואר ראשון בכלכלה וקיימות באוניברסיטת רייכמן (סיימתי את התואר בקיץ 2026, מסלול מצטיינים בסמינר בכלכלה).
 
-אני בתחילת חיפוש עבודה ואשמח לפגישת ייעוץ. הכיוון שגיבשתי הוא תפקידי אנליסט כלכלי ופיננסי, עם העדפה לתחום האנרגיה והאקלים - עבדתי כשנה כאנליסט מדיניות בחברת ייעוץ טכנו-כלכלי, על מודלים כלכליים עבור משרד האנרגיה.
+אני בתחילת חיפוש עבודה ואשמח לפגישת ייעוץ. הכיוון שגיבשתי הוא תפקידי אנליסט כלכלי ופיננסי, עם העדפה לתחום האנרגיה המתחדשת - עבדתי כשנה כאנליסט מדיניות בחברת ייעוץ טכנו-כלכלי, על מודלים כלכליים עבור משרד האנרגיה.
 
-שתי נקודות שאשמח להתייעץ עליהן: אילו סוגי מעסיקים מתאימים לפרופיל שלי, ואיך למקם את עצמי מול מעסיקים בתחום. בנוסף אשמח לשמוע אם יש לכם קשרים או הפניות למעסיקים רלוונטיים.
+מעבר לייעוץ עצמו, יש לי בקשה ממוקדת. אני מגיש מועמדות לחברות הבאות, ואשמח לדעת אם יש בוגרי רייכמן שעובדים בהן או אם למרכז יש קשר ישיר מולן:
+
+- OPC Energy - הגשתי מועמדות לתפקיד אנליסט פיתוח עסקי
+- אנרג'יקס - שני תפקידים, Project Finance Analyst ו-FP&A Analyst
+- אנלייט אנרגיה מתחדשת
+- דוראל אנרגיה ואלומיי קפיטל - אין משרות פתוחות, ואני פונה אליהן ישירות
+
+גם הפניה לבוגר שעובד באחת מהן תעזור מאוד, ואם יש חברות נוספות בתחום שאתם עובדים מולן אשמח לשמוע.
 
 אני בחו"ל עד ה-22 בדצמבר וזמין לשיחת זום בינתיים, ומה-23 בדצמבר זמין גם לפגישה פיזית.
 
@@ -34,8 +43,10 @@ Subject: בוגר תשפ"ו - בקשה לפגישת ייעוץ קריירה
 
 ## Notes on the draft
 
-- **Opens with eligibility**, because the service is graduates-only and the first thing they need to confirm is that he qualifies. Degree, year and the distinction track in one line.
-- **Names the direction rather than asking them to find one.** Arriving with "economic and financial analyst, energy preferred" gets a sharper session than arriving with "what should I do", and it is now a settled answer rather than a guess.
-- **Two consultation questions plus the referral ask.** The referral line is the highest-value part of the whole thing and most people never ask for it, so it is stated plainly rather than implied.
-- **Availability stated in both directions**, so being abroad reads as a scheduling detail rather than a reason to defer. Zoom now, in person from the 23rd.
-- Phone and LinkedIn left as placeholders. Note the LinkedIn URL is the unhyphenated `omrishamgar-7112b32b6`, not the hyphenated variant that was wrong in portfolio-2.0.
+- **Subject line now names both asks**, consultation and referrals, so the person opening it knows there is something concrete to action rather than another graduate wanting advice.
+- **The company list is the point of the revision.** Each line says what stage he is at, which matters: for OPC the ask is a referral that resurfaces an application already in the system, while for Doral and Ellomay there is no posting at all and a graduate contact is the only real route in. Naming the stage stops them duplicating work he has already done.
+- **It asks for two things from one list**: alumni who work there, and any direct relationship the centre itself has with the company. Those are different assets and career centres hold both.
+- **The open-ended line at the end** ("if there are other companies in the sector you work with") is deliberately last. It is the lowest-effort question for them and the highest-value answer for him, but it only reads as informed because the specific list came first.
+- **Availability stated in both directions**, so being abroad reads as scheduling rather than a reason to defer.
+- Length is about 200 words, longer than the usual outreach rule. That rule is for cold emails to strangers, where brevity buys a reply. This is a service request to his own university, where specificity is what makes it actionable.
+- Phone and LinkedIn left as placeholders. The LinkedIn URL is the unhyphenated `omrishamgar-7112b32b6`.
