@@ -1,5 +1,7 @@
 # Probably Good: free 1:1 advising application
 
+**SUBMITTED.** Confirmed by Omri 2026-12-15. The repo had carried it as outstanding since 12-13; it was already sent. Answers below are the record of what went in. Awaiting their reply.
+
 **Form:** https://probablygood.org/advising-application/ (an embedded Airtable, whose field labels are not reachable by any fetch-based tool). Questions supplied by Omri 2026-12-13. The answers below match the form's own fields, in its order, at the 1-3 paragraphs it asks for.
 
 ## Newsletter: DONE
@@ -48,7 +50,7 @@ On deadlines and other programmes: I have no outstanding offers, so nothing is f
 
 Two things that might be relevant. I hold a Polish passport, so I can work in the EU without a visa. While researching paths I found that the AI policy and governance work I am most curious about barely exists in Israel, with no dedicated programmes and no real market, while the roles do exist in the US, UK and Brussels. I have filed that as a possible 2027-28 move rather than something to act on now, but I would be interested in whether that is a reasonable read or an excuse to defer a harder question.
 
-Also, outside work I build things, which is how I have been learning the data side of analysis. The most developed is a chess training pipeline in Python and SQLite that pulls my own games, analyses them with a local engine, and surfaces the patterns behind how I actually lose. It recently overturned a theory I had held for months about my own play, which was satisfying in the same way the policy finding above was. I am releasing it publicly this week.
+Also, outside work I build things, which is how I have been learning the data side of analysis. The most developed is a chess training pipeline in Python and SQLite that pulls my own games, analyses them with a local engine, and surfaces the patterns behind how I actually lose. It recently overturned a theory I had held for months about my own play, which was satisfying in the same way the policy finding above was. It is public at https://github.com/omrisham53-del/Blunderbook if you want to look.
 
 ## Q6. Would you like to be recommended for roles, grants, and programs? (name, email, LinkedIn/CV shared)
 
@@ -66,4 +68,4 @@ No hesitation on this one: it is free distribution from an organisation whose en
 
 - [ ] The CV/LinkedIn they would share under Q6 should be current: the live portfolio is [portfolio-2.0](https://github.com/omrisham53-del/portfolio-2.0), and the hyphenated-versus-not LinkedIn URL question applies here too
 - [ ] Q2 describes the employer as "a small techno-economic consultancy" without naming EcoTraders, and Q3 calls that year slow and low-leverage. That is Omri's own read and it is honest, but if he would rather it not be written down at all, Q3's question works just as well without the characterisation
-- [ ] Q5 says Blunderbook is "releasing publicly this week," which is true only if the repo actually ships. Cut the last clause if it slips
+- [x] Q5's Blunderbook line now carries the real URL rather than a promise (repo went public 2026-12-14): https://github.com/omrisham53-del/Blunderbook

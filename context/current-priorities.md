@@ -18,7 +18,7 @@ The trip has a hard end date for the first time since September: **Omri flies Pa
 **Target employer types, in order:** economic consultancies with a **diverse** private/public client book (highest Fit, and the B2G question resolved to "fine as a client, not as the only client"), renewables developers and IPPs favouring commercial and BD seats over pure financial ones, climatech companies, strong modelling roles outside energy, and energy project finance opportunistically. Searched and applied to on a rolling basis: map one type, apply into it, map the next.
 
 **Open:**
-- Apply for Probably Good's **free 1:1 advising call**, and re-subscribe to their list. Early rather than late; they are in San Francisco and the call can happen from Israel.
+- Probably Good **advising application submitted** (confirmed 2026-12-15) and list re-subscribed. Awaiting their reply; the call can happen from Israel.
 - Target map built 2026-12-12 at `projects/job-search/target-map.md`. Strongest match found is **BDO Israel's Economics & Regulation practice**; the **IDI Climate Change Project** is the highest-Fit employer and is approached by outreach rather than application.
 - Reposition the CV once, around modelling with real energy depth. Canva, so text edits only.
 - Rewrite the `job-tracker` skill, which still targets junior data analyst roles and predates this reframe.
