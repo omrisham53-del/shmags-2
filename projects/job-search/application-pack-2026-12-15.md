@@ -75,7 +75,7 @@ The demotion was reasoned from the archetype rather than from a real job descrip
 3. **Energix FP&A.** Degree match and genuine board-level reporting, against a 3-year bar and an Oracle ERP gap.
 4. **Doral**, general approach. Add the data-centre line.
 5. **Ellomay**, alumni messages. Two or three people, not one.
-6. **Enlight**, long shot, twenty minutes, AI-workflow framing.
+6. ~~**Enlight**, long shot~~ **Dropped 2026-12-15 by Omri**, before applying. Wrong shape of role: it feeds a model rather than owning and presenting one. Enlight as an employer stays live for their data-centre roles.
 
 Both Energix roles sit in the same building and the same finance function, so applying to both is coherent rather than scattershot. Worth one line acknowledging it if a form allows free text.
 
