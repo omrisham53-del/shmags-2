@@ -93,3 +93,16 @@ resource and the page template come out byte-identical.
 
 `--resource referenceLetter` swaps the reference letter instead. Run it every time the
 CV changes in Canva, so the portfolio copy never drifts from the one being emailed.
+
+### Automatic trigger
+
+`.claude/hooks/sync-portfolio-cv.py` runs this as a `Stop` hook after every response.
+It hashes the newest `*CV-Energy*.pdf` in Downloads, exits silently if that export
+was already synced, and otherwise swaps the embedded copy and pushes, reporting what
+it did. It only matches the energy CV on purpose: several CV variants live in
+Downloads (the Excel/Taglit version is weighted for leadership, plus old MoonActive
+exports) and publishing the wrong one is worse than publishing nothing. Change
+`CV_GLOB` in the hook to track a different variant.
+
+Testable without touching the live portfolio via `CV_SYNC_GLOB`, `CV_SYNC_PORTFOLIO`,
+`CV_SYNC_STATE` and `CV_SYNC_DRY_RUN`.
