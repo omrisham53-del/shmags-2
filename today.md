@@ -63,6 +63,8 @@
 
 10. **Published the first-run walkthrough** at https://claude.ai/code/artifact/b9d18ae2-a31d-4d6f-9f23-38865356d711, covering the whole path a new person walks, where Claude Code takes over, and the three findings.
 
+10. **Reichman career centre email sent, and the Energix Project Finance application submitted.** Two of the three highest-value items on the week's list closed in one afternoon. The Energix letter went with the energy CV and the portfolio link; the Reichman email went with the named-company referral list.
+
 **Where it stands:** Blunderbook is public and Omri is sending the landing page to a human tester before the LinkedIn post. The CV's Blunderbook line can now carry a real URL. Still owed on the project: the conversion-drills explanation from 2026-12-06, and the setup questionnaire flow he deliberately left for last.
 
 ## Recent Work (December 13)
