@@ -1,9 +1,9 @@
 **Where it stands:** Three applications in (Taglit, OPC, Energix Project Finance), the Reichman career centre emailed with a named-company referral list, and the Probably Good advising application confirmed submitted. Two roles were dropped before applying rather than rejected: Enlight and Energix FP&A, both the wrong shape. Nothing is left in the to-apply column. What remains on the board is the Doral approach, the Ellomay alumni messages, and the IDI thread, which gets one short follow-up on 2026-12-21 if nothing lands first. Still owed on Blunderbook: the conversion-drills explanation from 12-06 and the setup questionnaire flow.
 
-# Today - 2026-12-18
+# Today - 2026-12-19
 
-**Date:** 2026-12-18
-**Updated:** 2026-12-18
+**Date:** 2026-12-19
+**Updated:** 2026-12-19
 
 ---
 
