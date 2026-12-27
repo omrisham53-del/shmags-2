@@ -478,6 +478,46 @@ Row colors are HTML, so they only render as color in **VS Code Markdown Preview*
 <td>Worked around by validating <code>settings.json</code> with a short Python script instead, which also printed every hook per event so nothing silently got dropped in the merge. Installing jq would make the documented path work, but the Python check is arguably better output anyway.</td>
 </tr>
 
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-27</td>
+<td><strong>A Canva design can be read without an export by swapping the share URL to <code>/view</code>.</strong> A <code>canva.link/&lt;id&gt;</code> share link redirects to <code>/edit</code>, which sits behind a Cloudflare challenge and a login, so Playwright gets "Just a moment..." and WebFetch gets nothing.</td>
+<td>Tooling</td>
+<td><strong>Done</strong></td>
+<td>Take the design URL the redirect lands on and replace the trailing <code>/edit?...</code> with <code>/view</code>, then render with Playwright. Loads publicly and yields the full text. Used to review a CV that had not been exported yet. Recorded in the <code>cv_canva_english</code> memory.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-27</td>
+<td><strong>PDF text extraction silently removes hyphens at line breaks, which can make a correct URL look wrong.</strong> An exported CV appeared to carry the dead <code>omrishamgar-7112b32b6</code> LinkedIn URL when the real string was the working <code>omri-shamgar-7112b32b6</code>, wrapped across two lines.</td>
+<td>Tooling</td>
+<td><strong>Done</strong></td>
+<td>Dehyphenation heuristics treat a trailing hyphen at a line break as soft and drop it, which is right for prose and wrong for URLs. Check <code>page.get_text("dict")</code> spans rather than concatenated text. Cost a false alarm on a link that had already caused a real three-week outage on the portfolio, so the instinct to check was right and the method was not.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-27</td>
+<td><strong>The gws CLI needs every path parameter inside <code>--params</code> JSON, and Hebrew output needs <code>PYTHONIOENCODING=utf-8</code>.</strong> There is no <code>--q</code> flag; <code>userId</code> must be passed explicitly; and <code>metadataHeaders</code> is accepted but ignored.</td>
+<td>Tooling</td>
+<td><strong>Done</strong></td>
+<td><code>gws gmail users messages list --params '{"userId":"me","q":"...","maxResults":80}'</code>. Message bodies need the charset read off the part's own Content-Type, since Israeli senders use windows-1255 and decoding as UTF-8 returns mojibake. Without <code>PYTHONIOENCODING=utf-8</code> the console encoder is cp1255 and throws on emoji. Reusable script pattern kept in the session scratchpad.</td>
+</tr>
+
+<tr style="background-color:#eaeaea;"> <!-- Not Started -->
+<td>2026-12-27</td>
+<td><strong>The laptop's clock was still on Thailand time (+0700) after returning to Israel</strong>, so every local timestamp in <code>ls</code>, <code>stat</code> and <code>date</code> read seven hours ahead and a file saved minutes earlier looked like it came from the future.</td>
+<td>Other</td>
+<td><strong>Not Started</strong></td>
+<td>Caught by cross-checking a Downloads mtime against Gmail's <code>internalDate</code>, which disagreed by exactly seven hours. Omri fixed it later the same day. Worth a standing habit: when local file times and server-side times disagree by a round number of hours, suspect the timezone before suspecting the data. Note <code>TZ=Asia/Jerusalem</code> silently falls back to GMT in this Git Bash because the tzdata entry is absent.</td>
+</tr>
+
+<tr style="background-color:#eaeaea;"> <!-- Not Started -->
+<td>2026-12-27</td>
+<td><strong>A repo-level sync hook cannot see a capture surface that is not the repo.</strong> Three weekly reviews flagged <code>scripts/sync_jobs.py</code> as unused cruft, when it is actually the missing link between Omri's phone-captured Notion job board and the desktop.</td>
+<td>Workflow</td>
+<td><strong>Not Started</strong></td>
+<td>Needs a <code>NOTION_TOKEN</code> in <code>.env</code> plus the integration added through the board's Connections menu. Also needs an append-only mode written before <code>pull</code> is ever safe, since <code>write_tracker()</code> regenerates <code>tracker.md</code> from scratch and would destroy the prose notes. Generalisable: before calling an unused script cruft, ask what gap it was built to close and whether that gap still exists. Recorded in the <code>notion_job_board</code> memory.</td>
+</tr>
+
 </tbody>
 </table>
 
