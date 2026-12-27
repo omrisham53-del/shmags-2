@@ -113,3 +113,14 @@ The four hard rules are enforced by the tools, not by willpower: nothing shows
 you an evaluation before you have committed to a move, nothing tells you a win
 exists, level positions are mixed into every drill set, and the clocks are
 stopwatches that never cut you off.
+
+## Blunderbook: Mac setup blocked (reported 2026-12-27)
+
+A Mac user opened `setup.command` and macOS blocked it, saying it could contain malware. Not yet fixed.
+
+- **Cause:** macOS Gatekeeper blocks unsigned downloaded scripts.
+- **Guide is out of date:** `docs/setup.html` says right-click, then Open. macOS 15 (Sequoia) removed that route; it is now System Settings > Privacy & Security > Open Anyway.
+- **Second problem:** `setup.command` and `update.command` are committed without the executable bit (mode 100644), so double-click would still fail after being allowed.
+- **Workaround to send the user:** right-click the folder > New Terminal at Folder, then run `bash setup.command` (same for `update.command`).
+- **Fix:** `git update-index --chmod=+x setup.command update.command` in Blunderbook, and update the Mac step in the guide.
+- **Unchecked:** macOS may also block the downloaded Stockfish program.
