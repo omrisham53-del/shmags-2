@@ -133,6 +133,16 @@ Note the consistency point again: the letter says "student policy analyst", the 
 
 ---
 
+## Letter file
+
+Built as **`c:\עמרי\עבודה\חיפוש עבודה 2026\Omri_Shamgar_Cover_Letter_Altura.docx`**, alongside the BOI, Nexxen and RealPlay letters.
+
+Produced by cloning the BOI docx and swapping the content rather than rebuilding, so the template is identical by construction: A4, 1in margins, Calibri, name at 16pt bold, contact line at 9pt, body justified at 12pt with 12pt spacing, and the same header rule. Verified by rendering to PDF through Word and reading the raster, not by trusting the XML: Hebrew flows RTL, the text justifies correctly, and the Latin runs (EcoTraders, NPV) sit correctly inside the Hebrew.
+
+Merged to four body paragraphs rather than six, matching the BOI letter's shape, since two of the drafted paragraphs were single sentences and read choppy on the page. Easy to split again in Word.
+
+**The header carries a static date, 27/12/2026**, inherited from the BOI letter. It is plain text and not a field, so it will not auto-update. If the send slips past today, edit it in the header.
+
 ## Send checklist
 
 1. To **hr@altura.co.il**
