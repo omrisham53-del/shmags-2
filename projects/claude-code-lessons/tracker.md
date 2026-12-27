@@ -519,6 +519,14 @@ Row colors are HTML, so they only render as color in **VS Code Markdown Preview*
 </tr>
 
 </tbody>
+<tr style="background-color:#eaeaea;"> <!-- Not Started -->
+<td>2026-12-27</td>
+<td>A read-modify-write on a repo file can silently lose an edit when another process is writing the same file in the same session. Two sequential python edits to today.md: the first added an entry to Today's Completed, then the file was rewritten concurrently with the day's other work, and the second edit read the new version and wrote it back, dropping the first entry with no error anywhere.</td>
+<td>Workflow</td>
+<td><strong>Not Started</strong></td>
+<td>Caught only because git diff was reviewed before committing and showed content nobody in this session had written. Habit to adopt: after any scripted edit to a shared file such as today.md or a tracker, grep the file for the string just inserted rather than trusting the success message, and read git diff before commit rather than after. The Edit tool would have failed loudly here instead of overwriting, so prefer it over whole-file rewrites on files a hook may touch.</td>
+</tr>
+
 </table>
 
 ---
