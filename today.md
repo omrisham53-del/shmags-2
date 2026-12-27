@@ -1,31 +1,40 @@
-**Where it stands:** Three applications in (Taglit, OPC, Energix Project Finance), the Reichman career centre emailed with a named-company referral list, and the Probably Good advising application confirmed submitted. Two roles were dropped before applying rather than rejected: Enlight and Energix FP&A, both the wrong shape. Nothing is left in the to-apply column. What remains on the board is the Doral approach, the Ellomay alumni messages, and the IDI thread, which gets one short follow-up on 2026-12-21 if nothing lands first. Still owed on Blunderbook: the conversion-drills explanation from 12-06 and the setup questionnaire flow.
+**Where it stands:** Omri landed in Israel 2026-12-23 and the search is now running from home against a mid-February horizon. Three applications are in and all three are silent (Taglit 13 days with its own deadline passed, OPC 12, Energix Project Finance 12). Probably Good rejected the advising application on 12-21, which closes the item that had been carried as the highest-value thing on the page. The Reichman channel replaced it and then some: a 1:1 consultation is booked for 2027-01-27, and **Reichman's Government and Sustainability Career Week is running right now, 12-27 to 01-04**, with a renewable-energy headhunter tonight and Enlight's project development manager in the room on 12-30. Three finished drafts have been sitting unsent for two weeks, and that is the only part of this picture fully inside Omri's control.
 
-# Today - 2026-12-25
+# Today - 2026-12-27
 
-**Date:** 2026-12-25
-**Updated:** 2026-12-25
+**Date:** 2026-12-27
+**Updated:** 2026-12-27
 
 ---
 
 ## Current Priority
 
-**Flight home booked: departs Pai for Israel 2026-12-22.** The trip has a hard end date for the first time since September. Ten days left abroad, and Omri has named what they are for: **finish the Blunderbook share, and restart the job search with a real answer to the career-direction question.** MoonActive is closed -- rejected at the home-test stage, message received 2026-12-12.
+**Career Week is the week.** Reichman is running a Government and Sustainability career week from today to 2027-01-04, it arrived through the university email so the repo never saw it, and it is a better-aimed channel than anything the search has used so far. Everything else this week sequences around it.
 
-- **Job search restarted, and the direction is settled. Q4 Goal 1 is DONE.** Open since 2026-11-13, closed 2026-12-12 in a six-question brainstorm on the **Probably Good** method (found in his inbox this session; he had signed up in July and never worked through it). The direction: **economic/financial modelling analyst who owns and presents his own analysis**, energy and climate preferred but not exclusive, Israel-based, career capital first with impact as a tiebreaker, data skills as a deliberate build. Capture at `brainstorms/2026-12-12_career-direction.md`, direction at `projects/job-search/career-direction.md`. **The search starts now, rolling: map one employer type, apply into it, map the next.** The 2026-12-22 flight is a change of conditions rather than a deadline -- the criterion before he flies is *some leads*, and the work continues in Israel.
-- **Hard constraint recorded: the runway is tight.** Every direction preference is a tiebreaker, not a filter. Nothing in it is a reason not to apply. Two decisions owed by Omri: whether the six-item exclusion list from May is still affordable, and whether to take bridge income.
-- **MoonActive: rejected, both roles closed.** Did not pass the home test. His own read on the day was accurate -- time pressure on the video response, under-developed answers on the feature case. The 2026-12-03 missed call was not the good sign it looked like. Second MoonActive rejection of the year after the May Game Economy Manager role, so gaming is a weak lane to keep pushing.
-- **Blunderbook: one phase from shippable.** Everything through the end-to-end stranger test is done. What is left is the public repo extraction itself (layout decision, plus a plain `README.md` for the GitHub repo page), genericizing `.claude/commands/chess-review.md`, whether the setup wizard should mention `/chess-explain`, the setup questionnaire flow, and the conversion-drills explanation held over from last session. No code blockers, just finishing.
-- **HoTake stays parked.** Portfolio project, no deadline, and it is not competing for the next ten days. The `hotake` API key expired 2026-11-20, so it needs a new one in the Console before any live-LLM test. `projects/plms-hackathon/tracker.md` still reads as a live hackathon entry and needs a close-out edit.
-- **EcoTraders exit -- DONE.** Ron's reference letter received 2026-11-13. Nothing open.
-- **University: DONE, degree complete.**
-- **Google Workspace email still unread** (added 2026-11-25): the Feb 2027 API-limit and AI-policy notice affecting the `omri-gws-cli` project. Nothing breaks before 2027-02-01, so it stays low priority, but it is a laptop-time item and Omri now has laptop time.
-- **Through the Gap / Window Winners: killed 2026-09-03.** Not coming back as a suggestion.
+- **Tonight, 19:00, Zoom: תפקידים בקיימות.** Hosted by **Ayelet Elbaz, an independent headhunter who specialises in recruiting for renewable energy companies**. That is someone whose job is placing people into Energix, Enlight, Doral, Ellomay and OPC, which is the exact tier the 12-13 target map named. Omri is attending. Registration sits on his university email, so this repo cannot verify it or see the Zoom link.
+- **Wed 12-30, 19:00, in person, Daniel Jusidman Conference Center: alumni roundtables.** Registered today. **Naor Kanfi, Project Development Manager at Enlight Renewable Energy** is one of the alumni in the room, which makes this the Ellomay-style alumni route working by itself. There is a CV review desk that needs a **printed copy brought along**, and free professional LinkedIn photos, which the LinkedIn post plan has wanted anyway.
+- **Sun 01-03 and Mon 01-04**: LinkedIn workshop and the second company spotlight, billed as carrying real recruitment opportunities. Omri intends to register for both; registration still to do.
+- **Reichman career centre 1:1 booked: 2027-01-27 10:00**, Adv. Vered Danziger, Zoom, one hour. Two tails: the **RSVP is unanswered** so it is not on the calendar, and she has asked for the **current CV by email at least a day before**, so by 01-26. Her 12-29 18:30 "Beyond Government" session is a free warm-up with the same person.
+- **Three finished drafts, all unsent, all cheap.** The **IDI follow-up was due 12-21** and is six days overdue on the warmest thread on the board. **Doral** and **Ellomay** have sat drafted since 12-13, now 14 days. Verified rather than assumed: Omri has sent exactly two emails since 12-14. This is the only part of the board fully under his own control, and the weekly reviews on 12-18 and 12-25 both flagged it to a file nobody opened.
+- **Probably Good: rejected 12-21.** No advising call. They pointed at their Career Guide and How to Get a Job guide. Worth naming the knock-on, because this was logged on 12-12 as the single highest-value item on the whole page: the external, free, direction-specific advice channel is now Reichman alone.
+- **New roles are in Notion, not here.** Omri logged them from his phone into the "Job Applications" board. `scripts/sync_jobs.py` already exists for exactly this and is pointed at the right database, but `.env` has no `NOTION_TOKEN`, so the board is invisible from the desktop. Three weekly reviews called that script unused infrastructure; it is actually the missing link between phone capture and desktop work.
+- **Direction stays settled** (Q4 Goal 1, closed 2026-12-12): economic/financial modelling analyst who owns and presents his own analysis, energy and climate preferred but not exclusive, Israel-based, career capital first with impact as a tiebreaker. The screening question is still whether a seat owns its output or feeds a model to someone else.
+- **Real deadline is mid-February 2027**, roughly seven weeks out, and it is self-funded independent living rather than jeopardy. No short-term bridge work, by Omri's own call.
+- **Blunderbook** is public and live. Still owed: the conversion-drills explanation from 12-06, the setup questionnaire flow, and the LinkedIn post, which is the actual point of the exercise.
+- **Laptop clock is still on Thailand time (+0700)**, which made every local timestamp read seven hours ahead today. Worth fixing before it misdates something that matters.
+- **HoTake parked**, API key expired 2026-11-20, `projects/plms-hackathon/tracker.md` still reads as a live hackathon. **Google Workspace email still unread**, nothing breaks before 2027-02-01. **University: degree complete**; a "סגירת תואר" mail from Student Administration on 12-10 is unread.
 
 ---
 
 ## Today's Completed
 
-*(none yet)*
+1. **Reconstructed 12 days of job-search state from Gmail and Calendar**, because the repo had nothing written since 12-15 and could not answer the question. Found three things nobody had recorded: the **Probably Good rejection** (12-21), the **Reichman 1:1 booking** (2027-01-27 10:00, RSVP still unanswered, CV owed by 01-26), and **Career Week itself**, which the repo knew nothing about because it arrived on the university email. Pulled the full Career Week schedule by rendering the Canva site in Playwright, since it is a JS-built page that WebFetch returns empty.
+
+2. **Established what was and was not sent.** A Gmail `in:sent` query returns exactly two messages since 12-14, so the IDI follow-up due 12-21, the Doral approach and the Ellomay messages are all confirmed unsent rather than merely unrecorded. Separated that from the three silent applications, since only the unsent half is actionable.
+
+3. **Found the real reason the new roles were invisible.** First read was wrong: git was clean so I concluded they had been captured somewhere with no repo connection. Omri corrected it, they are in the Notion board, and `scripts/sync_jobs.py` is already built against the right database with its dependencies installed. Only `NOTION_TOKEN` is missing. **Flagged a live hazard in that script: `pull` regenerates `tracker.md` from scratch and would destroy every paragraph-length note in it.** Not run.
+
+4. **Reconciled `projects/job-search/tracker.md`**: summary block now states silence in days rather than status words, all six affected rows carry the real day counts, and a new Channels and Appointments section holds Probably Good, the Reichman 1:1 and the full Career Week schedule with a relevance verdict per event.
 
 ## Recent Work (December 15)
 
@@ -99,14 +108,19 @@
 
 ---
 
-## This Week's Focus (to 2026-12-22)
+## This Week's Focus (to 2027-01-04, Career Week)
 
-1. **Applications out.** OPC, Energix x2, Enlight (long shot), plus the Doral and Ellomay approaches. Order and reasoning in `projects/job-search/application-pack-2026-12-13.md`.
-2. **Book the Reichman career centre**, and submit the Probably Good advising application. Both are higher-leverage than any single application.
-3. **Blunderbook shipped.** Now a job-search dependency rather than a side project, since the CV names it and there is no public repo yet. No URL goes on the CV until it exists.
-4. **IDI**: wait. Sommer said days. If nothing lands by 2026-12-21, one short follow-up before the flight.
+1. **Attend Career Week.** Tonight 19:00 (renewable-energy headhunter) and Wed 12-30 19:00 in person (alumni roundtables, Enlight in the room, bring a printed CV). Register for Sun 01-03 and Mon 01-04. Optional warm-up: Tue 12-29 18:30 with Vered Danziger before the 01-27 1:1.
+2. **Send the three drafts.** IDI follow-up first, six days overdue on the warmest thread. Then Doral, then Ellomay. All three are written and have been for 14 days. Nothing blocks them.
+3. **Close the Reichman loop.** Accept the 01-27 invite so it lands on the calendar, and send Vered the energy CV by 01-26 as she asked.
+4. **Get the Notion board readable.** Add `NOTION_TOKEN` to `.env`, then pull the new roles across. Do not run `sync_jobs.py pull` as written, it would flatten the tracker.
+5. **Process the new roles** once visible: real JDs, `verify_posting.py` on each, screen against the own-and-present test before writing a line of cover letter.
 
-**Explicitly not this week:** HoTake, the Workspace email, and the 36-rapid-games chess target, which is conceded.
+**Also live:** the Bank of Israel careers site had a password reset today against requisition 5358, so there is an application in progress there. Note BOI rejected Omri in May 2026 after a filmed interview, which is context rather than a bar.
+
+**Explicitly not this week:** HoTake, the Workspace email, the chess review backlog.
+
+**Q4 ends 2026-12-31.** Q1 2027 goals are not yet written in `context/goals.md`.
 
 ## Quick Links
 
