@@ -124,3 +124,4 @@ A Mac user opened `setup.command` and macOS blocked it, saying it could contain 
 - **Workaround to send the user:** right-click the folder > New Terminal at Folder, then run `bash setup.command` (same for `update.command`).
 - **Fix:** `git update-index --chmod=+x setup.command update.command` in Blunderbook, and update the Mac step in the guide.
 - **Unchecked:** macOS may also block the downloaded Stockfish program.
+- **Also reported:** `.bat` files do not run on Mac. They are Windows only; Mac uses `setup.command` and `update.command`. The download ships all of them side by side, so the fix should make the right file obvious (e.g. say in the guide and README to ignore `.bat` on Mac).
