@@ -9,6 +9,26 @@
 
 ---
 
+## The real JD, from Altura's own site (supplied by Omri 2026-12-27)
+
+This is the third variant of this posting seen today, and it is the authoritative one. It differs from both the student ad Omri first captured and the LinkedIn/freehire copy.
+
+> הצטרפו לצוות המלווה מגה פרויקטים בתחום התשתיות והאנרגיה בארץ ובעולם, מתקני התפלה, פרויקטים סולאריים, **דאטה סנטרס**, כבישי אגרה ועוד. התפקיד כולל ייעוץ לחברות המובילות במשק ולגופים פיננסיים, ניתוחים פיננסיים, בניית מודלים וליווי פרויקטים ועסקאות מורכבות.
+
+Requirements: תואר ראשון בכלכלה, מנהל עסקים או חשבונאות **מאוניברסיטה מובילה, בממוצע 80 ומעלה**; יכולות אנליטיות ואוריינטציה פיננסית גבוהה; יכולת למידה מהירה, עצמאות ונכונות לעבודה מאתגרת; **Excel ברמה גבוהה, VBA יתרון**; ניסיון בבניית מודלים פיננסיים ובכתיבת תוכניות עסקיות **יתרון משמעותי**; אנגלית ברמה גבוהה.
+
+**What changes because of it:**
+
+**1. The seminar paper now belongs in the letter, and the reason is specific.** Omri proposed adding it and he is right, but the argument is stronger than general relevance: **דאטה סנטרס is named in their own project list**, alongside פרויקטים סולאריים. His distinction-track paper is a cost-benefit analysis of energy sourcing for data centres in Gush Dan, comparing grid connection against self-generation. That is not an adjacent credential, it is the exact intersection of two project types they say they advise on. It was left out of the first draft on the reasoning that Altura asks for modelling rather than research, which was correct against the LinkedIn copy and wrong against this one.
+
+**2. The degree list is narrower and he still clears it.** כלכלה, מנהל עסקים or חשבונאות, where the LinkedIn copy also allowed מימון. Economics is listed first. "מאוניברסיטה מובילה" is satisfied by Reichman. The ממוצע 80 floor is unchanged, and his 93 clears it comfortably.
+
+**3. One new gap, and it is small.** **VBA יתרון.** He does not have it. It is an advantage rather than a requirement and should not be raised in the letter, since volunteering a missing advantage invents an objection. Worth noting separately that VBA is a genuinely cheap thing to pick up and it is named by a firm whose core product is Excel models.
+
+**4. Client book confirmed again.** "ייעוץ לחברות המובילות במשק ולגופים פיננסיים" means they advise both sponsors and lenders. Diverse book, so the B2G test from 2026-12-12 passes cleanly.
+
+---
+
 ## The thing that makes this letter different from every other one this month
 
 **There is no gap to concede.** That has not been true of a single application since the search restarted.
@@ -42,6 +62,8 @@ So the letter carries no concession paragraph. Energix got one because that post
 
 עיקר העבודה שלי היה בניית מודלים פיננסיים. המרכזי שבהם הוא מודל להערכת תמריץ מס של פחת מואץ לציוד תעשייתי, שבניתי מקצה לקצה: איסוף ותיעוד נתוני עלות והנדסה, מידול החלטת ההשקעה על פני מספר טכנולוגיות, ניתוחי NPV, תקופת החזר ורגישות על פני אופק של עשרים שנה, וחישוב הערך לפירמה לצד העלות התקציבית למדינה. במקביל כתבתי שלושה מפרקי התוכנית הלאומית, ובהם סקירה משווה של מנגנוני פחת מואץ בחמש מדינות, והצגתי את הממצאים בפני ראש האגף.
 
+עבודת הסמינר שלי, שנבחרה למסלול ההצטיינות, עסקה בכדאיות מקורות האנרגיה למרכזי נתונים בגוש דן: השוואה בין חיבור לרשת לבין ייצור עצמי, ובחינת הרגישות למחירי דלק ופחמן. דאטה סנטרס ופרויקטים סולאריים מופיעים שניהם ברשימת הפרויקטים שאתם מלווים.
+
 אני מחפש להמשיך בעבודה מהסוג הזה, בתחום האנרגיה והתשתיות.
 
 אני בוגר תואר ראשון בכלכלה וקיימות מאוניברסיטת רייכמן בממוצע 93, עם אנגלית ברמת שפת אם ושליטה גבוהה באקסל.
@@ -66,6 +88,8 @@ omrisham53@gmail.com | 0522219787
 
 **The methodology example is deliberately left out.** It earned its place at BOI because `יכולת מחקר וחשיבה אנליטית עצמאית` was their second listed requirement. Altura asks for modelling ability, not research originality, so the detail would lengthen the letter without serving a stated requirement. Ron's attached letter carries it anyway.
 
+**The seminar paper is in, reversing the first draft.** It was cut when the only JD available was the LinkedIn copy, which names no sectors. The firm's own posting names **דאטה סנטרס** and **פרויקטים סולאריים** in its project list, and the paper sits exactly on that intersection. The paragraph describes the analysis rather than the market, the same correction Omri made to the Energix letter on 12-15, and it closes with a flat statement of the overlap rather than a claim about what the overlap means. **VBA is not mentioned**, since naming an advantage he lacks creates an objection the reader may never have formed.
+
 **Nothing flatters the firm and nothing claims knowledge of their deal book.** A short, substantive letter beats a padded one, and a boutique partner reads for substance. If Omri wants one line of specificity, the honest one is that their work sits where regulation, tenders and project economics meet, which is where his does.
 
 ---
@@ -76,11 +100,11 @@ Base it on the **BOI CV**, not the energy CV, because the BOI version already ca
 
 Three edits.
 
-**1. Subtitle**
+**1. Subtitle** (shortened on Omri's call, the first version ran too long)
 `Economic & Financial Analyst | Quantitative and Policy Research`
-→ `Economic & Financial Analyst | Financial Modelling and Project Economics`
+→ **`Economic & Financial Analyst | Financial Modelling`**
 
-Their role is project finance and their heaviest requirement is financial modelling. "Quantitative and Policy Research" was built for a central bank.
+Two words after the pipe, matching the length of the energy CV's `| Energy and Climate` which sat comfortably. Financial modelling is their `יתרון משמעותי`, so if only one qualifier fits, that is the one. `| Energy and Infrastructure` is the alternative and names their sector instead, but modelling is the scarcer and more screened-for claim.
 
 **2. Profile**
 
