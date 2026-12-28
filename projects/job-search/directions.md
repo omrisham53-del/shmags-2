@@ -17,6 +17,20 @@ The two screens still apply, just later:
 1. **Does the seat own and present its output, or feed a model to someone else who does?** The heaviest-weighted factor from 12-12.
 2. **Is it something he actually wants to do?** Added 12-28, and it governs the government-energy direction specifically.
 
+## Strategy, set 2026-12-28
+
+**Now (this week): connections, research, and applications only when something new surfaces.** Next week shifts toward applying directly.
+
+**The evidence behind it.** 13 cold applications since May 2026, one of which reached a work test, none of which produced an offer. One cold outreach to a named person (IDI, 12-13) produced replies from two people inside thirty minutes and is still the warmest thread on the board. Cold applications are running at roughly zero. Named approaches are one for one.
+
+**So the order is connection first, application second.** OPC and Energix are the current example of the reverse: applied, then silent, and now needing someone to follow up with after the fact.
+
+**Timing.** Omri's answer on the mid-February horizon: *"Really, I'm focusing on finding a job as soon as possible."* Speed is the driver rather than a fixed wall.
+
+**The Reichman 1:1 on 2027-01-27 is demoted.** Omri's call: four weeks out and *"not really relevant right now, I will probably have a lot of changes by then."* Keep the appointment and the CV deadline, stop treating it as a main channel.
+
+---
+
 ---
 
 ## Status of every direction

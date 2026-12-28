@@ -55,7 +55,7 @@ A living list of AI-tell words, phrases, and structural patterns Omri never want
 
 **Structural Tics**
 - Rule-of-three padding (three adjectives/examples used for rhythm, not because three is actually right)
-- "It's not just X, it's Y" construction
+- **The contrast-correction construction, in every variant.** "It's not just X, it's Y" / "it isn't X, it's Y" / "X wasn't Y, it was actually Z" / "the real question isn't X, it's Y" / "that's not a quibble, it's Z". Flagged twice by Omri on 2026-12-28 as a major pain point: *"they make no sense and they just frustrate me."* State the thing directly and stop. If a correction is needed, give the correct version on its own without staging the wrong one first for contrast
 - Restating the question before answering it
 - Random mid-sentence bolding for false emphasis
 - Bullet lists where every line opens with a bolded 2-3 word header + colon, used indiscriminately
