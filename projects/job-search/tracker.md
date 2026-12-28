@@ -61,21 +61,21 @@ Not applications, but they are the part of the search that attacks the diagnosed
 | Date | Channel | Status | Detail |
 |------|---------|--------|--------|
 | 2026-12-21 | Probably Good 1:1 advising | **Rejected** | "We've reviewed your application, and unfortunately, we're not able to offer a session at this time." Pointed at their Career Guide and How to Get a Job guide instead. This had been carried since 2026-12-12 as the single highest-value item on the whole page, so that assumption is now closed. |
-| 2027-01-27 10:00 | Reichman career centre 1:1 | **Booked** | Adv. Vered Danziger, career counsellor for the School of Sustainability and RRIS. Zoom, 1 hour, https://runi-ac-il.zoom.us/j/87515013874. Invite arrived 12-27 12:17. **RSVP still unanswered, so it is not on the calendar.** Her prep email asks for the current CV by email at least a day before (so by 01-26) and for role ideas brought to the session. |
+| 2027-01-27 10:00 | Reichman career centre 1:1 | **Booked** | Adv. Vered Danziger, career counsellor for the School of Sustainability and RRIS. Zoom, 1 hour, https://runi-ac-il.zoom.us/j/87515013874. Invite arrived 12-27 12:17 and **the meeting is on Omri's calendar** (confirmed by him 12-28). Her prep email asks for the current CV by email at least a day before (so by 01-26) and for role ideas brought to the session. |
 | 2026-12-27 to 2027-01-04 | **Reichman Career Week** (School of Government + School of Sustainability) | **Live now** | Registration required, Zoom link to registrants only one day before. Registrations go through Runi Career & Alumni (Symplicity). Full schedule below. Site: https://runi-career.my.canva.site/sustainabilitygovernment |
 
 ### Career Week schedule, with the relevance call
 
 | When | Event | Host | Verdict |
 |------|-------|------|---------|
-| Sun 12-27 19:00, Zoom | תפקידים בקיימות / Careers in Sustainability | **Ayelet Elbaz, independent headhunter specialising in renewable energy recruitment** | **Highest-value hour of the month.** She places people into exactly the target tier: Energix, Enlight, Doral, Ellomay, OPC. Omri is attending; registration is on his university email so it is not visible from this repo. |
+| Sun 12-27 19:00, Zoom | תפקידים בקיימות / Careers in Sustainability | **Ayelet Elbaz, independent headhunter specialising in renewable energy recruitment** | **Not attended.** Omri's priority call on the night. The reasoning for rating it highly still stands and is now an outreach item rather than an event: an independent headhunter who places into Energix, Enlight, Doral, Ellomay and OPC is worth contacting directly, with or without having sat in her session. |
 | Sun 12-27 20:00, Zoom (EN) | How to Hack Your Interview Using AI | Shy Baribi, EMEA staff lead at Google | Worth it. ATS filtering and AI interview practice, and the no-interviews diagnosis is a targeting and legibility problem, which is what this covers. |
 | Mon 12-28 19:00, in person, Chase Auditorium | Spotlight 1 | Mossad, Shin Bet, Israel Police, Unit 504 | Skip. Defence is on the exclusion list. Phones are confiscated at the door. |
 | Tue 12-29 18:30, Zoom (EN) | Beyond Government | **Adv. Vered Danziger** | Worth it purely as a warm-up: same counsellor as the 01-27 1:1. |
 | Tue 12-29 19:00, Zoom | תפקידים ומסלולי קריירה בעולמות הממשל | Shir Segal, governance/public policy/regulation | Secondary. Regulation is a live tier but government-only employers fail the diverse-client-book test. |
 | Tue 12-29 20:00, Zoom | אחריות תאגידית (ESG) | Adv. Ayala Livni Shoham, founder of MIRROR | Secondary. ESG reporting is adjacent, not the modelling seat. |
 | **Wed 12-30 19:00, in person, Daniel Jusidman Conference Center** | שולחנות עגולים / Alumni roundtables | Sustainability and Government alumni | **Go.** Includes **Naor Kanfi, Project Development Manager at Enlight Renewable Energy**, plus Dana Spektor Marminsky (EcoPeace). Free professional LinkedIn photos and a CV review desk. **Bring a printed CV**, it is required for the review desk. Registered 12-27. |
-| Sun 01-03 20:00, Zoom | LinkedIn workshop | Shay Theiberg, founder of Maya Digital | Omri intends to register. |
+| Sun 01-03 20:00, Zoom | LinkedIn workshop | Shay Theiberg, founder of Maya Digital | **Registered.** |
 | Mon 01-04 19:00, Zoom | Spotlight 2, leading sustainability and government companies | Companies listed as "אקטיב פנס / אנגריה / אום" and more, names not yet confirmed | Omri intends to register. Billed as carrying actual recruitment opportunities. |
 
 ---

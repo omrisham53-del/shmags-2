@@ -138,6 +138,16 @@ Reordered from the original four by Q5b (presenting beats modelling purity), Q6a
 4. **Strong modelling roles outside energy.** A real part of the search, not a fallback, per Q3 and Q6b.
 5. **Energy project finance and infrastructure investment.** Apply opportunistically. I had called this his likely best fit and was wrong: it is the most modelling-pure and least presenting of the types, so it scores worst on his heaviest factor, and it is also the hardest to enter at junior level.
 
+### Added 2026-12-28, by Omri
+
+The list above was settled on 12-12 and is kept as written. These are additions, not a renumbering.
+
+6. **Public sector economic work.** Omri's own naming, and he is explicit that it is a type in its own right rather than a variant of anything above: *"I think it marks a new type we haven't discussed which is public sector economic work. I think this type does require attention and can work for me."* The Bank of Israel application is the first instance. **Note the correction he made on 12-28: BOI is not a government body, it is independent of government.** That matters for the 12-12 diverse-client-book test, which was built to catch consultancies dependent on a single ministry; an independent central bank, and arguably a regulator, does not have that dependence at all, so the test does not bar this type. Also in scope: bodies doing economic analysis that reaches decision-makers directly rather than via a client.
+
+7. **Government positions in the energy sector**, explicitly wanted as well, *"but it really comes down to interest and specific roles."*
+
+**And a principle that governs how both are searched, in his words:** *"I would rather search on less filters and apply only on things I like."* So the filtering moves downstream. Cast the search wide, including into types that a strict reading of the criteria would have excluded, and apply the own-and-present test and the interest test **at the application decision**, not at the search query. This is a deliberate reversal of how the search has been run since 12-13, where filters were applied before roles were ever surfaced.
+
 ### Dropped, and why
 
 - **Development economics / M&E.** Was the highest-Significance option, and Significance is now the lowest-weighted factor. Likely needs a master's, which does not fit a mid-February timeline. Closed rather than parked, though the master's route could be revisited for a later application cycle if he ever wants it.

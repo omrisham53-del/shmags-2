@@ -13,8 +13,8 @@
 
 - **Tonight, 19:00, Zoom: תפקידים בקיימות.** Hosted by **Ayelet Elbaz, an independent headhunter who specialises in recruiting for renewable energy companies**. That is someone whose job is placing people into Energix, Enlight, Doral, Ellomay and OPC, which is the exact tier the 12-13 target map named. Omri is attending. Registration sits on his university email, so this repo cannot verify it or see the Zoom link.
 - **Wed 12-30, 19:00, in person, Daniel Jusidman Conference Center: alumni roundtables.** Registered today. **Naor Kanfi, Project Development Manager at Enlight Renewable Energy** is one of the alumni in the room, which makes this the Ellomay-style alumni route working by itself. There is a CV review desk that needs a **printed copy brought along**, and free professional LinkedIn photos, which the LinkedIn post plan has wanted anyway.
-- **Sun 01-03 and Mon 01-04**: LinkedIn workshop and the second company spotlight, billed as carrying real recruitment opportunities. Omri intends to register for both; registration still to do.
-- **Reichman career centre 1:1 booked: 2027-01-27 10:00**, Adv. Vered Danziger, Zoom, one hour. Two tails: the **RSVP is unanswered** so it is not on the calendar, and she has asked for the **current CV by email at least a day before**, so by 01-26. Her 12-29 18:30 "Beyond Government" session is a free warm-up with the same person.
+- **Sun 01-03 LinkedIn workshop: registered.** **Mon 01-04 company spotlight: dropped**, Omri has seen the companies on that panel and none of them are for him. That closes Career Week's remaining registrations.
+- **Reichman career centre 1:1 booked: 2027-01-27 10:00**, Adv. Vered Danziger, Zoom, one hour. One tail left: she has asked for the **current CV by email at least a day before**, so by 01-26. Her 12-29 18:30 "Beyond Government" session is a free warm-up with the same person.
 - **Three finished drafts, all unsent, all cheap.** The **IDI follow-up was due 12-21** and is six days overdue on the warmest thread on the board. **Doral** and **Ellomay** have sat drafted since 12-13, now 14 days. Verified rather than assumed: Omri has sent exactly two emails since 12-14. This is the only part of the board fully under his own control, and the weekly reviews on 12-18 and 12-25 both flagged it to a file nobody opened.
 - **Probably Good: rejected 12-21.** No advising call. They pointed at their Career Guide and How to Get a Job guide. Worth naming the knock-on, because this was logged on 12-12 as the single highest-value item on the whole page: the external, free, direction-specific advice channel is now Reichman alone.
 - **New roles are in Notion, not here.** Omri logged them from his phone into the "Job Applications" board. `scripts/sync_jobs.py` already exists for exactly this and is pointed at the right database, but `.env` has no `NOTION_TOKEN`, so the board is invisible from the desktop. Three weekly reviews called that script unused infrastructure; it is actually the missing link between phone capture and desktop work.
@@ -27,6 +27,10 @@
 ---
 
 ## Today's Completed
+
+*Nothing yet.*
+
+## Recent Work (December 27)
 
 1. **Reconstructed 12 days of job-search state from Gmail and Calendar**, because nothing had been written to the repo since 12-15. Three unrecorded facts surfaced: **Probably Good rejected the 1:1 advising application on 12-21**, closing the item carried since 12-12 as the highest-value thing on the page; the **Reichman career consultation is booked for 2027-01-27 10:00** with Vered Danziger over Zoom, RSVP still unanswered and her CV deadline 01-26; and **Reichman Career Week** is running 12-27 to 01-04, which the repo knew nothing about because it reaches his university email.
 
@@ -122,7 +126,7 @@
 
 **First thing on 12-28:** read `projects/job-search/search-directions-2026-12-27.md` and settle the four open calls at the bottom of it. Omri parked that discussion at the end of 12-27 rather than acting on it. It proposes reversing the Tier 1 ruling in `target-map.md`, adds three untouched directions, and argues this week should go to mapping and connections rather than applications, since the Israeli market does not reopen until the first week of January.
 
-1. **Attend Career Week.** Tonight 19:00 (renewable-energy headhunter) and Wed 12-30 19:00 in person (alumni roundtables, Enlight in the room, bring a printed CV). Register for Sun 01-03 and Mon 01-04. Optional warm-up: Tue 12-29 18:30 with Vered Danziger before the 01-27 1:1.
+1. **Career Week: one event left that matters.** Wed 12-30 19:00 in person, alumni roundtables, Enlight in the room, **bring a printed CV**. The 12-27 headhunter session was not attended, it lost a priority call on the night. 01-03 LinkedIn workshop is registered; 01-04 spotlight dropped as irrelevant. Optional warm-up: Tue 12-29 18:30 with Vered Danziger before the 01-27 1:1.
 2. **Send the three drafts.** IDI follow-up first, six days overdue on the warmest thread. Then Doral, then Ellomay. All three are written and have been for 14 days. Nothing blocks them.
 3. **Close the Reichman loop.** Accept the 01-27 invite so it lands on the calendar, and send Vered the energy CV by 01-26 as she asked.
 4. **Get the Notion board readable.** Add `NOTION_TOKEN` to `.env`, then pull the new roles across. Do not run `sync_jobs.py pull` as written, it would flatten the tracker.
