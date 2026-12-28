@@ -29,13 +29,13 @@ Status values: **Unsearched** (never looked) | **Mapped** (real employers and ro
 | 2 | **Renewables developers and IPPs** | Type | **Applied into** | 2 (OPC, Energix PF) | 2-3 years, the standing friction | Mixed. Commercial and BD seats yes, FP&A and data seats no | Doral and Ellomay outreach, 15 days unsent. Nofar via LinkedIn |
 | 3 | **Public sector economic work** | Type | **Applied into** | 1 (BOI) | **Often none at all.** Degree only | **High.** Analysis goes to decision-makers directly, not via a client | Map the institutions. Deadline-driven, needs a weekly check |
 | 4 | **Government roles in the energy sector** | Type | **Unsearched** | 0 | Typically none or low | Varies by seat | Search, then screen hard on interest per Omri's 12-28 caveat |
-| 5 | **Data centres** | **Field**, cuts across types | **Unsearched** | 0 | Unknown | Unknown | **Table inbound from Omri's father, 12-28.** Blocked on Gmail auth |
+| 5 | **Data centres** | **Field**, cuts across types | **Mapped 12-28** | 0 | Varies by segment | Varies by segment | Pick targets from the segment map below. Overlaps directions 2, 3, 4 and 7 |
 | 6 | **Climatech** | Type | **Unsearched** | 0 | Startup-variable, often lower | Variable, less structured | ~147 Israeli roles as of Oct 2026. Highest volume, zero touched |
-| 7 | **Infrastructure capital**: bank project-finance desks, insurers, infra funds | Type | **Unsearched** | 0 | Usually 2+, but structured junior intake | Moderate. Investment-committee facing | The counterparty side of Altura. Same modelling, other chair |
+| 7 | **Infrastructure capital**: bank project-finance desks, insurers, infra funds | Type | **Unsearched**, now named | 0 | Usually 2+, but structured junior intake | Moderate. Investment-committee facing | Real names from the 12-28 segment map: Phoenix, Menorah, Harel, Migdal, Altshuler, IIF, and the five Israeli banks |
 | 8 | **Strong modelling outside energy** | Type | **Dormant** | 0 directly | Varies | Varies | Thin once the exclusion list applies. BOI and Altura cover the honest version |
 | 9 | **Energy project finance** | Type | **Applied into** | 1 (Energix PF) | 2 years minimum, hardest tier to enter junior | Lower. Most modelling-pure | Opportunistic only |
 
-**Read of that table:** four of the nine directions have never been searched at all, and two of those four (public sector economic work, data centres) are ones Omri named himself in the last 48 hours. Three directions carry every application on the board.
+**Read of that table:** three of the nine directions have never been searched at all. Data centres moved to Mapped on 12-28 and, because it cuts across four other directions, it is where the named targets for them now come from. Three directions carry every application on the board.
 
 ---
 
