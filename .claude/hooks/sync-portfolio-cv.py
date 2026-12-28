@@ -1,16 +1,21 @@
-"""Stop hook: keep the CV inside portfolio-2.0 matching the latest Canva export.
+r"""Stop hook: keep the CV inside portfolio-2.0 matching the latest Canva export.
 
-Omri maintains his CV in Canva and exports it to Downloads for each application.
-The portfolio embeds its own copy inside an artifact bundle, so the two drift
-silently: a stale MoonActive-era CV sat on the live site for three weeks while
-the portfolio URL was going into job applications.
+Omri maintains his CV in Canva and exports a variant per application into
+c:\u05e2מרי\u05e2בודה\CV. The portfolio embeds its own copy inside an artifact
+bundle, so the two drift silently: a stale MoonActive-era CV sat on the live
+site for three weeks while the portfolio URL was going into job applications.
+
+Watched Downloads until 2026-12-28. Moved to the CV folder after an export
+with a new GPA line and a new Hebrew language line went straight there,
+leaving the portfolio publishing a two-week-old CV with neither.
 
 This runs after every response. It is a no-op unless the export has actually
 changed, in which case it swaps the embedded copy and pushes.
 
-Deliberately matches only *CV-Energy*.pdf. Omri keeps several CV variants in
-Downloads (an Excel/Taglit version weighted for leadership, old MoonActive
-exports), and publishing the wrong one is worse than publishing nothing.
+Deliberately matches only *CV-Energy*.pdf. The CV folder holds several
+variants (Altura, BOI, an Excel/Taglit version weighted for leadership, old
+MoonActive exports), and publishing the wrong one is worse than publishing
+nothing.
 Change CV_GLOB if the portfolio should track a different variant.
 """
 
@@ -23,7 +28,7 @@ import re
 import subprocess
 import sys
 
-CV_GLOB = os.environ.get("CV_SYNC_GLOB") or os.path.expanduser(r"~/Downloads/*CV-Energy*.pdf")
+CV_GLOB = os.environ.get("CV_SYNC_GLOB") or r"c:\עמרי\עבודה\CV\*CV-Energy*.pdf"
 PORTFOLIO = os.environ.get("CV_SYNC_PORTFOLIO") or r"c:\עמרי\portfolio-2.0"
 PROJECT = os.environ.get("CLAUDE_PROJECT_DIR") or r"c:\עמרי\Shmags 2"
 UPDATER = os.path.join(PROJECT, "scripts", "update_portfolio_cv.py")
@@ -85,11 +90,20 @@ def main():
     cmd = [sys.executable, UPDATER, source, "--repo", PORTFOLIO]
     if not DRY_RUN:
         cmd.append("--commit")
-    result = subprocess.run(cmd, capture_output=True, text=True, cwd=PROJECT)
+    # encoding is explicit: this box decodes subprocess output as cp1255 by
+    # default, and the updater prints a Hebrew path, which killed the reader
+    # thread and silently lost stderr (found 2026-12-28).
+    result = subprocess.run(
+        cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=PROJECT
+    )
 
     name = os.path.basename(source)
     if result.returncode == 0:
-        io.open(STATE, "w", encoding="utf-8").write(digest)
+        # Never record a dry run as synced. Doing so made the next real run
+        # short-circuit on the cheap-path check and leave the live site stale,
+        # which is the exact failure this hook exists to prevent (2026-12-28).
+        if not DRY_RUN:
+            io.open(STATE, "w", encoding="utf-8").write(digest)
         pushed = "swapped locally (dry run, not pushed)" if DRY_RUN else "updated and pushed; Vercel will redeploy"
         msg = f"Portfolio CV {pushed}: now {name} ({len(embedded):,} -> {len(pdf):,} bytes)."
     else:
