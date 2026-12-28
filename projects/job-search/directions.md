@@ -1,0 +1,147 @@
+# Search Directions
+
+**What this file is:** the answer to "which directions am I searching, and where does each one stand." Role-level status lives in [tracker.md](tracker.md). Market and company movement lives in [market.md](market.md). The reasoning behind the whole direction lives in [career-direction.md](career-direction.md).
+
+**Built 2026-12-28**, replacing [target-map.md](target-map.md), which is kept as a superseded record rather than deleted. Organised by **employer type**, Omri's call on 12-28 when offered a re-sort by experience bar and own-and-present instead. Those two fields are carried as columns inside this structure, because they are what actually predicted which roles were worth applying to.
+
+---
+
+## The governing principle, set 2026-12-28
+
+> *"I would rather search on less filters and apply only on things I like."*
+
+**Cast the search wide, screen at the application decision rather than at the search query.** This is a deliberate reversal. From 12-13 to 12-27 the criteria were applied before roles were ever surfaced, which is how the map ended up carrying a ruled-out Tier 1 and three directions nobody had searched. The two best-rated roles on the board, Bank of Israel and Altura, both came from Omri surfacing them himself rather than from the filtered map. That is the evidence for the reversal.
+
+The two screens still apply, just later:
+
+1. **Does the seat own and present its output, or feed a model to someone else who does?** The heaviest-weighted factor from 12-12.
+2. **Is it something he actually wants to do?** Added 12-28, and it governs the government-energy direction specifically.
+
+---
+
+## Status of every direction
+
+Status values: **Unsearched** (never looked) | **Mapped** (real employers and role shapes identified) | **Applied into** (at least one application submitted) | **Dormant** (searched, nothing live right now).
+
+| # | Direction | Kind | Status | Apps in | Typical experience bar | Own-and-present | Next action |
+|---|---|---|---|---|---|---|---|
+| 1 | **Boutique economic / financial advisory**, diverse client book | Type | **Applied into**, barely | 1 (Altura) | Graduate tracks exist; grade conditions rather than years | **High.** Client-facing writing and presenting is the job | **Map the tier properly.** One firm found of maybe fifteen |
+| 2 | **Renewables developers and IPPs** | Type | **Applied into** | 2 (OPC, Energix PF) | 2-3 years, the standing friction | Mixed. Commercial and BD seats yes, FP&A and data seats no | Doral and Ellomay outreach, 15 days unsent. Nofar via LinkedIn |
+| 3 | **Public sector economic work** | Type | **Applied into** | 1 (BOI) | **Often none at all.** Degree only | **High.** Analysis goes to decision-makers directly, not via a client | Map the institutions. Deadline-driven, needs a weekly check |
+| 4 | **Government roles in the energy sector** | Type | **Unsearched** | 0 | Typically none or low | Varies by seat | Search, then screen hard on interest per Omri's 12-28 caveat |
+| 5 | **Data centres** | **Field**, cuts across types | **Unsearched** | 0 | Unknown | Unknown | **Table inbound from Omri's father, 12-28.** Blocked on Gmail auth |
+| 6 | **Climatech** | Type | **Unsearched** | 0 | Startup-variable, often lower | Variable, less structured | ~147 Israeli roles as of Oct 2026. Highest volume, zero touched |
+| 7 | **Infrastructure capital**: bank project-finance desks, insurers, infra funds | Type | **Unsearched** | 0 | Usually 2+, but structured junior intake | Moderate. Investment-committee facing | The counterparty side of Altura. Same modelling, other chair |
+| 8 | **Strong modelling outside energy** | Type | **Dormant** | 0 directly | Varies | Varies | Thin once the exclusion list applies. BOI and Altura cover the honest version |
+| 9 | **Energy project finance** | Type | **Applied into** | 1 (Energix PF) | 2 years minimum, hardest tier to enter junior | Lower. Most modelling-pure | Opportunistic only |
+
+**Read of that table:** four of the nine directions have never been searched at all, and two of those four (public sector economic work, data centres) are ones Omri named himself in the last 48 hours. Three directions carry every application on the board.
+
+---
+
+## Direction 1: boutique economic and financial advisory
+
+**Reinstated 2026-12-28.** `target-map.md` carried this as "RULED OUT by Omri 2026-12-13" and that was wrong. What Omri ruled out was **BDO and KPMG**, on Big Four working conditions for juniors. The map dropped the whole type with them, while noting in the same paragraph that the Fit logic had ranked it **first**. Altura then went in on 12-27 and the tracker rates it the best fit on the board. Altura *is* this type.
+
+**Why it ranks high:** client-facing writing and presenting is the job rather than a side effect; it is the closest match to work he has actually done; and the diverse-client-book test is satisfiable and checkable from a firm's own website.
+
+**Gate:** mixed private and public client book. A single-ministry shop fails.
+
+**Known instance:** Altura (applied 12-27). Financial advisory in infrastructure, energy and complex transactions. Client book is "חברות האנרגיה והתשתיות המובילות בישראל" plus institutional bodies.
+
+**To verify before treating as leads** (the standing rule exists because three of my leads in December turned out not to exist): Giza Singer Even, BDSK, Trigo, Variance, Prometheus Consulting, plus the economics and transaction-advisory practices inside mid-tier accounting firms that are not Big Four. Nothing goes on this list until `scripts/verify_posting.py` has seen it.
+
+**Ruled out within the type:** BDO, KPMG and the rest of the Big Four. Do not re-propose.
+
+## Direction 2: renewables developers and IPPs
+
+The only direction worked properly so far, and it carries most of the board.
+
+| Employer | Where it stands |
+|---|---|
+| OPC Energy | Applied 12-15, silent 13 days. Reichman referral ask names it |
+| Energix | Project Finance applied 12-15, silent 13 days. FP&A dropped, pitched mid-senior |
+| Enlight | Performance Data Analyst dropped, a feed-the-model seat. **Employer stays live:** board carries two data-centre roles, see direction 5 |
+| Doral | No posting, careers page invites approaches. **Drafted 12-13, unsent, 15 days** |
+| Ellomay | No posting, no careers page. Alumni route. **Drafted 12-13, unsent, 15 days** |
+| **Nofar Energy** | **Contradiction in the old map, now resolved into an action.** Called "the single best-matched role found anywhere", an explicitly entry-level `כלכלנ/ית מתחיל/ה` with three openings, and simultaneously marked STALE because the posting Omri checked was three years old. **Omri's 12-28 call: check it through a LinkedIn connection, not the job boards** |
+| Teralight | Deprioritised, live M&A usually freezes hiring |
+| Shikun & Binui Energy, Meshek Energy | Nothing relevant found |
+
+## Direction 3: public sector economic work
+
+**Named by Omri on 2026-12-28** as a type in its own right, not a variant of anything else: *"I think this type does require attention and can work for me."*
+
+**The correction that unblocked it:** the Bank of Israel is **independent of government**, not a government body. The 12-12 diverse-client-book test was built to catch consultancies structurally dependent on one ministry, where the work bends toward keeping the client happy. An independent central bank has no such dependence, and its output reaches the Monetary Committee and the Governor directly. The test does not bar this type.
+
+**The structural advantage, and it is large.** The BOI posting's only תנאי סף was a recognised degree. **No experience requirement at all**, against the roughly one part-time year that is the friction on every other application. And own-and-present was written into the posting, with outputs "presented frequently in divisional forums and before the Monetary Committee and the Governor", plus ניסיון בהצגה לגורמים בכירים named as an advantage.
+
+**Institutions to map:** רשות החשמל (Electricity Authority), אגף התקציבים (Treasury budget division), רשות התחרות, רשות ניירות ערך, המשרד להגנת הסביבה, plus the research departments of other independent bodies.
+
+**Mechanics that differ from private-sector search:** these advertise as **מכרזים with hard closing dates** rather than rolling listings. BOI nearly slipped past on its own deadline. This direction needs a standing weekly check, not a one-off sweep.
+
+## Direction 4: government roles in the energy sector
+
+**Wanted by Omri on 2026-12-28**, with an explicit caveat: *"it really comes down to interest and specific roles."* So: search it, surface everything, and screen hard on whether he actually wants the specific seat. Overlaps direction 3 on mechanics (מכרזים, deadlines) and direction 5 on subject.
+
+Primary: משרד האנרגיה **as an employer rather than as a client**. The distinction matters, since EcoTraders made the Ministry his end client already.
+
+## Direction 5: data centres
+
+**A field rather than an employer type**, and the only entry on this page that cuts across all the others. Developers, utilities, advisory firms and think tanks are all staffing into it.
+
+**Why it is a timing advantage rather than a credential**, from the 12-13 log: a public renewables developer and a policy research institute independently started staffing into the exact topic of a paper he wrote in July, before either signal existed.
+
+**Signals on record:**
+- Enlight's board carries "PMO - AI Data Center" and "Senior Data Center Engineer"
+- Erez Sommer said IDI is entering the data-centre subject within months
+- Altura's own site names **דאטה סנטרס** among its project areas
+- The Electricity Authority's 16 December decisions reshape grid connection, which is the binding constraint on every data-centre project in the country
+
+**Open and blocked:** Omri's father emailed a table of companies working in the field on 12-28. Gmail's token has expired, so this session cannot read it. **That table is the natural seed for mapping this direction.**
+
+Search terms: data centre, חוות שרתים, AI infrastructure.
+
+## Direction 6: climatech
+
+`climatechjobsboard.com`, roughly **147 Israeli roles** as of October 2026. Named in the old map as "the single highest-volume starting point" and never touched. Lower modelling purity, more likely to touch a real data stack, which is the half of the direction that keeps going unserved. Filter for analyst, strategy, BizOps and commercial titles.
+
+## Direction 7: infrastructure capital
+
+The counterparty side of direction 1. The Altura letter has him sitting opposite banks and institutionals in financing processes; those institutions hire the same profile from the other chair, and often run a more structured junior intake than a boutique does.
+
+- Project finance and energy credit desks: **Leumi, Hapoalim, Discount**
+- Insurers' infrastructure arms: **Harel, Migdal, Phoenix, Clal**
+- Infrastructure funds: **Noy, Keystone, Generation Capital**
+
+---
+
+## Channels
+
+How roles get found, as distinct from where they are. The 12-13 finding still governs: the nine historic rejections were tech and gaming firms advertising in English on LinkedIn, while the roles this direction targets are advertised **in Hebrew on Israeli boards**.
+
+| Channel | Status | Note |
+|---|---|---|
+| Hebrew job boards | Active | AllJobs, drushim, JobMaster, JobNet, jobhunt, Jobify, svt.jobs, Indeed Israel. Terms: `כלכלן אנליסט`, `אנליסט אנרגיה מתחדשת`, `כלכלה ורגולציה`, `ייעוץ כלכלי`, `מודלים פיננסיים` |
+| Reichman career centre | **1:1 booked 2027-01-27 10:00**, on the calendar | Vered Danziger. CV owed by 01-26. Point it at the direction-1 alumni list, since an alumni-database search for named employers is the thing only she can do |
+| Reichman Career Week | Running to 01-04 | **Wed 12-30 19:00 in person is the one left that matters**, Enlight in the room, printed CV required. 01-03 LinkedIn workshop registered. 12-27 headhunter not attended; 01-04 spotlight dropped as irrelevant |
+| **Ayelet Elbaz**, independent headhunter | **Outreach item, not an event** | Specialises in renewable-energy recruitment, places into Energix, Enlight, Doral, Ellomay, OPC. The session was missed but the rationale for rating her highly is unchanged. Worth contacting directly |
+| TAU economics alumni board | Live | `econ.tau.ac.il`, alumni job-offers section. Where OPC #1267 was found |
+| LinkedIn connections | Active | **Now the designated route for Nofar**, per Omri 12-28. Also the Ellomay route |
+| Omri's father | **Recurring, and genuinely useful** | EBN Electricity Authority update 12-23, data-centre company table 12-28 |
+| Notion phone capture | **Blocked** | Board exists, `.env` has no `NOTION_TOKEN`. Both roles Omri captured there on 12-27 were real and both were applied to |
+| Probably Good | **Closed** | Advising application rejected 12-21 |
+
+---
+
+## Ruled out, and not to be re-proposed
+
+| What | Why | When |
+|---|---|---|
+| BDO, KPMG, Big Four | Working conditions for juniors. **Note: this never applied to the wider advisory type** | 2026-12-13 |
+| FinTech, HealthTech, defence, Playtika, Wix, monday.com | Values, not stale preferences. Confirmed | 2026-12-12 |
+| Gaming | Two MoonActive rejections eight months apart | 2026-12-12 |
+| Development economics / M&E | Needs a master's, does not fit the timeline | 2026-12-12 |
+| AI policy | No Israeli market. Moved to the 2027-2028 relocation lane | 2026-12-12 |
+| AI-tooling work, including paid | Not his direction | 2026-12-12 |
+| Short-term bridge work | His own call, stated twice | 2026-12-12 |

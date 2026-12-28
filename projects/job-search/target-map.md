@@ -1,3 +1,5 @@
+> **SUPERSEDED 2026-12-28 by [directions.md](directions.md).** Kept as a record rather than deleted, in line with how this repo handles superseded plans. Two things in it were wrong and are corrected in the replacement: it marked Tier 1 (economic consultancies) as RULED OUT when only BDO and KPMG were ruled out, and it described Nofar Energy as both the single best-matched role found anywhere and STALE in the same file. Its channel findings and the Nofar role text survive into `directions.md` and `market.md`.
+
 # Target Map (Phase 2)
 
 **Built 2026-12-12.** Real employers and real role titles for the direction settled in [career-direction.md](career-direction.md). Ordered by that direction's own priorities: Fit first (does the seat own and present its output), then energy domain, then modelling depth.

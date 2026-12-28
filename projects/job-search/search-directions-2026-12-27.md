@@ -1,3 +1,5 @@
+> **FOLDED IN 2026-12-28.** Discussed with Omri on the morning of 12-28, as planned. Outcomes: the Tier 1 reversal was accepted, the map keeps employer type as its organising axis (his call, over a re-sort by experience bar), regulators resolved into a broader type he named himself (**public sector economic work**), Nofar goes through a LinkedIn connection rather than a posting re-check, and applications stay opportunistic this week rather than being gated behind mapping. Content now lives in [directions.md](directions.md) and [market.md](market.md). Kept as the record of the review itself.
+
 # Search Directions, next few weeks
 
 **Written 2026-12-27, end of day. Omri asked to park this and discuss it first thing on 12-28.** Nothing here is ratified. It is a proposed reframe of [target-map.md](target-map.md), produced by reading that file and [career-direction.md](career-direction.md) against what the last two weeks actually did.

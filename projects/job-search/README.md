@@ -1,18 +1,44 @@
-# Job Search Project
+# Job Search
 
-**Description:** Find and secure a data analyst or adjacent role, initially targeting gaming industry but open to other sectors.
+**Status:** Active, top priority. Horizon is **mid-February 2027**, roughly seven weeks out, which is self-funded independent living rather than jeopardy. No short-term bridge work, by Omri's own call.
 
-**Status:** Active  
-**Target Companies:** Gaming industry (primary), other sectors (secondary)
+**The direction, settled 2026-12-12:** economic/financial modelling analyst who **owns and presents his own analysis**, energy and climate preferred but not exclusive, Israel-based with relocation a 2027-2028 option, optimising for **career capital** with impact as a tiebreaker, building data skills deliberately on the job.
 
-**Key Dates:**
-- **Goal completion:** August 2026
-- **Target start date:** October 2026
+---
 
-**Key Activities:**
-- LinkedIn networking and outreach
-- Job research and opportunity tracking
-- Company/sector investigation
-- Interview preparation
+## The four files, and which question each answers
 
-**Success Metric:** Accepted offer by August 2026
+Restructured 2026-12-28 at Omri's request, because the state of the search was spread across seven places and market movement was written down nowhere at all.
+
+| Question | File |
+|---|---|
+| **Why this direction?** The reasoning, the SELF scoring, what was dropped and why | [career-direction.md](career-direction.md) |
+| **Which directions am I searching, and where does each stand?** Nine directions, status, experience bar, own-and-present read, next action. Plus channels and the ruled-out list | [directions.md](directions.md) |
+| **What is the status of every role?** Live applications, outreach, rejections, appointments | [tracker.md](tracker.md) |
+| **What is the market doing, and what are companies doing?** Sector weather, company activity, hiring mechanics | [market.md](market.md) |
+
+Everything else in this folder is a per-application artifact (cover letters, CV edit lists, application packs), named by employer and date.
+
+---
+
+## The two screens, applied at the application decision rather than the search query
+
+Reversed 2026-12-28, in Omri's words: *"I would rather search on less filters and apply only on things I like."*
+
+1. **Does the seat own and present its output**, or feed a model to someone else who does? Heaviest-weighted factor, and two roles with identical titles differ completely on it.
+2. **Is it something he actually wants to do?**
+
+## Where it stands, one line each
+
+- **5 applications live**, all silent: Taglit (deadline itself passed), OPC, Energix Project Finance, Bank of Israel, Altura
+- **1 warm thread**: IDI, both contacts replied same day, follow-up sent 12-27
+- **2 outreach drafts unsent since 12-13**: Doral, Ellomay
+- **4 of 9 directions never searched**, two of which Omri named himself on 12-28
+- **1 appointment**: Reichman career centre 1:1, 2027-01-27 10:00, on the calendar, CV owed by 01-26
+
+## Superseded, kept as record
+
+- [target-map.md](target-map.md) — replaced by `directions.md` on 12-28. Carried Tier 1 as ruled out, which was wrong
+- [search-directions-2026-12-27.md](search-directions-2026-12-27.md) — the one-night review that triggered the restructure. Folded into `directions.md` and `market.md`
+- [tracker-archive.md](tracker-archive.md) — found-but-unactioned roles from the May 2026 search
+- [company-targets.md](company-targets.md), [preferences.md](preferences.md), [UA_MANAGER_PREP.md](UA_MANAGER_PREP.md) — artifacts of the 2026 gaming-era search
