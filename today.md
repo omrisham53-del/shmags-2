@@ -30,6 +30,16 @@
 
 *Nothing yet.*
 
+1. **Restructured the whole job search**, which was Omri's real ask once the tier discussion opened up: *"I want to arrange the job search better so I can understand what directions I'm searching, the status of every job role and field of interest and the trends in the job market and in company activity."* Four files now answer four questions. **New: `directions.md`** (nine directions, each with status, the stated experience bar, an own-and-present read and a next action) and **`market.md`** (sector weather and company activity, which had never been written down anywhere). `README.md` rewritten as the index, having been a year stale describing a gaming-industry data analyst search. `target-map.md` and yesterday's review marked superseded in place.
+
+2. **Three decisions recorded.** Omri named a sixth employer type, **public sector economic work**, plus government energy roles; and reversed how the search filters: **cast wide, screen at the application decision rather than the search query**, in his words *"I would rather search on less filters and apply only on things I like."* He also corrected a real error of mine: the **Bank of Israel is independent of government**, not a government body, which is why the diverse-client-book test never barred this type.
+
+3. **Built the dashboard**, published at https://claude.ai/code/artifact/b016d697-dd91-409d-badf-8081001600e7. Directions table, live roles with a silence meter per role against a 21-day reference, dated market timeline, the week, and the two blockers.
+
+4. **Corrected the repo against reality:** the Reichman 1:1 is on the calendar (the tracker claimed the RSVP was unanswered), the 12-27 headhunter session was not attended, 01-03 is registered and 01-04 is dropped as irrelevant.
+
+5. **The headhunter became an outreach item rather than a lost event.** Ayelet Elbaz places into Energix, Enlight, Doral, Ellomay and OPC; the reasoning for rating her highly does not depend on having sat in her session.
+
 ## Recent Work (December 27)
 
 1. **Reconstructed 12 days of job-search state from Gmail and Calendar**, because nothing had been written to the repo since 12-15. Three unrecorded facts surfaced: **Probably Good rejected the 1:1 advising application on 12-21**, closing the item carried since 12-12 as the highest-value thing on the page; the **Reichman career consultation is booked for 2027-01-27 10:00** with Vered Danziger over Zoom, RSVP still unanswered and her CV deadline 01-26; and **Reichman Career Week** is running 12-27 to 01-04, which the repo knew nothing about because it reaches his university email.

@@ -17,6 +17,8 @@ Restructured 2026-12-28 at Omri's request, because the state of the search was s
 | **What is the status of every role?** Live applications, outreach, rejections, appointments | [tracker.md](tracker.md) |
 | **What is the market doing, and what are companies doing?** Sector weather, company activity, hiring mechanics | [market.md](market.md) |
 
+**The dashboard view:** [Nine Directions](https://claude.ai/code/artifact/b016d697-dd91-409d-badf-8081001600e7) -- the four files above rendered as one scannable page (directions with status, every live role with days silent against a 21-day reference, the market timeline, and the week). The files stay the source of truth; the page is a view. Rebuild it when they change.
+
 Everything else in this folder is a per-application artifact (cover letters, CV edit lists, application packs), named by employer and date.
 
 ---
