@@ -8,7 +8,35 @@
 
 ---
 
-## Sector weather
+## Market log
+
+Every row carries what to **use it with** and what to **read first**, since a fact you cannot place in a conversation is not worth tracking.
+
+| Date | What happened | Use it with | Read first |
+|---|---|---|---|
+| **28 Dec** | Data-centre market map received: 8 segments, ~70 companies. See [directions.md](directions.md) direction 5 | Directions 2, 3, 4 and 7. It supplies the named targets for all four | [IDCA, the Israeli Data Center Association](https://www.idca.org.il/en) -- the industry body, and Omri already attended their summit. [Israel data centre market report](https://www.arizton.com/market-reports/israel-data-center-market) for sizing |
+| **27 Dec** | Altura's site names **דאטה סנטרס** among its project areas | The Altura follow-up with Omri Naftali. It is the specific thing the application already leaned on | [altura.co.il](https://altura.co.il/) |
+| **16 Dec** | Electricity Authority, four decisions. Two effective 1 Jan. From 2028 a competitive mechanism replaces the grid-connection queue with allocation by tariff bid. ~₪140M/yr system cost | **The single most useful opener you have.** Every developer, IPP, advisory firm and data-centre operator is reorganising around it, and the seminar paper modelled the constraint it replaces. Use with Elbaz, with Enlight on Wednesday, and in any interview | [Electricity Authority decisions and hearings](https://www.gov.il/he/departments/topics/decisions-and-hearings) (official). [Draft decision on connecting data centres](https://www.gov.il/BlobFolder/rfp/shim_sharatim_202610/he/Files_Shimuah_shim_sharatim_malle.pdf) (Oct 2026 hearing, over 8 MW). [Plain-language explainer on data-centre grid connection in 2026](https://www.elm.co.il/data-center-grid-connection/) |
+| **13 Dec** | Renewable equities fell ~30% on fears that industry benefits would end. **The data-centre boom has since been reviving them** | Direction 7 (the investor side) and any conversation about why demand is moving. Ties the two halves of the board together | [Data centres boom revives renewable energy stocks](https://www.jpost.com/business-and-innovation/article-881645) |
+| **13 Dec** | Deal flow heavy: ~₪950M of green supply from Doral and Meshek to Fattal and Ashtrom; Melisron buying Green Electric for ~₪1B | The Doral outreach. A company signing supply deals at that size is growing its commercial team | [Enlight on TASE Maya](https://maya.tase.co.il/en/companies/720?securityId=720011) for how listed Israeli renewables report deals |
+| **13 Dec** | Enlight posted "PMO - AI Data Center" and "Senior Data Center Engineer" | Naor Kanfi at the 30 Dec roundtable. They are hiring into this and he can say so | Enlight won a tender in March 2025 for a **100 MW data centre plus solar at Ashalim**, which is why those roles exist |
+
+---
+
+## Background reading
+
+Not tied to any single event. The things worth understanding once, so the rows above make sense.
+
+| Topic | Why it matters to the search | Source |
+|---|---|---|
+| **Israeli solar market size and growth** | 7.93 GW in 2026, forecast 17.72 GW by 2031, ~17.5% CAGR. This is the number behind every "accelerated growth phase" line in a job ad, and it is where junior seats come from | [Israel solar energy market](https://www.mordorintelligence.com/industry-reports/israel-solar-energy-market) |
+| **Who actually holds the capacity** | Enlight, Doral, Nofar, Shikun & Binui and EDF Israel held about 54% of installed capacity in 2025. Explains why direction 2 is a short list rather than a long one | [Key players](https://www.mordorintelligence.com/industry-reports/israel-solar-energy-market/companies) |
+| **Grid connection, the binding constraint** | The subject of his own seminar paper and the thing the 16 Dec decisions change. Understand this and most of the sector's commercial problems follow | [Decisions and hearings](https://www.gov.il/he/departments/topics/decisions-and-hearings), [data-centre connection explainer](https://www.elm.co.il/data-center-grid-connection/) |
+| **Data centres as the new demand driver** | The link between his seminar paper and current hiring. Enlight holds roughly half of Israel's grid-connected battery storage, which is the other side of the same problem | [IDCA](https://www.idca.org.il/en), [JPost on DCs and renewables stocks](https://www.jpost.com/business-and-innovation/article-881645) |
+
+---
+
+## Sector weather, long form
 
 ### 2026-12-16: the Electricity Authority's four decisions
 
