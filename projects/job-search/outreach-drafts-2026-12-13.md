@@ -10,7 +10,11 @@
 
 > **לא מצאת משהו מתאים? נשמח להכיר בכל מקרה!**
 
-So this is a solicited approach, not a cold one, and the message can say so. It links through to `doral-energy.com/contact-us/`, which is most likely a form rather than an email address, so keep the text plain and do not rely on signature formatting.
+So this is a solicited approach, not a cold one, and the message can say so. **Contact route verified 2026-12-28.** The careers page links to `doral-energy.com/contact-us/`, whose form has a **Subject dropdown** (General, Investor Relations, **Careers**, Media, Electricity Supply, Project Initiation), a message box, and **no CV upload field**. The same page lists **info@doral-energy.com** and +972 74-7876888, with offices at Menachem Begin 13, Ramat Gan.
+
+**So send it as an email to info@doral-energy.com with the CV attached**, rather than through the form. The form cannot carry the CV, and a general approach with no attachment makes the reader do work. If the form is used instead, select **Careers** in the dropdown and say the CV is available on request.
+
+**Subject line:** `פנייה בנושא תפקיד אנליסט/כלכלן בתחום האנרגיה - עמרי שמגר`, matching the pattern Omri already uses (`הגשת מועמדות לתפקיד... - עמרי שמגר`).
 
 **Hook worth using:** Doral's activity is solar, storage, environmental infrastructure, solar agriculture and green hydrogen, and it recently signed large green-electricity supply agreements with commercial customers. The pricing and feasibility work behind those agreements is the work Omri can do.
 
@@ -52,6 +56,8 @@ Attach the CV. If the form has no attachment field, add the LinkedIn URL on its 
 This is a **reusable template**, not an Ellomay one-off. "Find Reichman graduates at a target company and approach them as an alum" works at every company on the map, and it is the highest-yield version of cold outreach available to someone with no network. Reichman's alumni directory and LinkedIn's school filter both make the list easy to build.
 
 **Two messages, because LinkedIn splits them.** The connection request is capped at **300 characters**, so it cannot carry the pitch. Its only job is to get accepted. The real message comes after.
+
+**No subject line on either Ellomay message.** LinkedIn connection requests and direct messages have no subject field; only InMail does. If an email address turns up for a specific person, use `בוגר רייכמן, שאלה קצרה על התחום - עמרי שמגר`.
 
 ### Message A: the connection request (under 300 characters)
 
