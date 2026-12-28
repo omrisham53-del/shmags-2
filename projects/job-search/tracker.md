@@ -18,7 +18,7 @@ Running log of active applications. Found/unactioned jobs are in [tracker-archiv
 - To apply: 1 (Ministry of Finance, Accountant General, junior economist pool -- surfaced 12-28, deadline 15.01.2027)
 - **LinkedIn follow-ups are the live action on every applied role** (2026-12-28). OPC and Energix Project Finance are not stalled, they are waiting on a connection approach that did not happen while Omri was finishing the trip. That is now the focus.
 - **Enlight and Energix stay target employers even where a specific role was dropped.** Enlight's Performance Data Analyst was the wrong seat; the company is still being pursued through connections, same as Energix.
-- Outreach sent, awaiting: 1 (IDI -- both contacts replied same day, passed to management. **Follow-up sent 2026-12-27**, requesting a call with Katoshevski)
+- Outreach sent, awaiting: 2 (IDI; Ayelet Elbaz headhunter, sent 2026-12-28) (IDI -- both contacts replied same day, passed to management. **Follow-up sent 2026-12-27**, requesting a call with Katoshevski)
 - Outreach to send: 2 (Doral, Ellomay) -- **drafted 12-13, still unsent after 14 days**
 - In review: 0
 - Rejected: 9 (both MoonActive rows closed 2026-12-12)
@@ -63,6 +63,7 @@ Not applications, but they are the part of the search that attacks the diagnosed
 
 | Date | Channel | Status | Detail |
 |------|---------|--------|--------|
+| 2026-12-28 | **Ayelet Elbaz**, independent headhunter | **Sent 2026-12-28** | ayelet.elbaz@ayeletelbaz.com. Hebrew email, about 140 words, CV attached. **Her own site names Enlight, Nofar Energy and Volta Solar as clients**, which makes one contact a route into several direction-2 companies at once, and a better route to Nofar than hunting a LinkedIn connection there. She works for employers rather than candidates, so the ask was framed as being on her radar for searches she is already running, not as asking for help. She hosted the 12-27 Career Week session Omri did not attend; the email names that without claiming attendance. Draft and reasoning at `elbaz-outreach-2026-12-28.md`. First action under the 12-28 connections-first strategy. |
 | 2026-12-21 | Probably Good 1:1 advising | **Rejected** | "We've reviewed your application, and unfortunately, we're not able to offer a session at this time." Pointed at their Career Guide and How to Get a Job guide instead. This had been carried since 2026-12-12 as the single highest-value item on the whole page, so that assumption is now closed. |
 | 2027-01-27 10:00 | Reichman career centre 1:1 | **Booked** | Adv. Vered Danziger, career counsellor for the School of Sustainability and RRIS. Zoom, 1 hour, https://runi-ac-il.zoom.us/j/87515013874. Invite arrived 12-27 12:17 and **the meeting is on Omri's calendar** (confirmed by him 12-28). Her prep email asks for the current CV by email at least a day before (so by 01-26) and for role ideas brought to the session. |
 | 2026-12-27 to 2027-01-04 | **Reichman Career Week** (School of Government + School of Sustainability) | **Live now** | Registration required, Zoom link to registrants only one day before. Registrations go through Runi Career & Alumni (Symplicity). Full schedule below. Site: https://runi-career.my.canva.site/sustainabilitygovernment |
