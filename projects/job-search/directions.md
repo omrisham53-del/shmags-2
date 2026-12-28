@@ -88,19 +88,34 @@ Primary: משרד האנרגיה **as an employer rather than as a client**. The
 
 ## Direction 5: data centres
 
-**A field rather than an employer type**, and the only entry on this page that cuts across all the others. Developers, utilities, advisory firms and think tanks are all staffing into it.
+**A field rather than an employer type.** It cuts across five of the other eight directions and names real companies inside each, which makes it the most useful single page in this file.
 
-**Why it is a timing advantage rather than a credential**, from the 12-13 log: a public renewables developer and a policy research institute independently started staffing into the exact topic of a paper he wrote in July, before either signal existed.
+**Mapped 2026-12-28** from a sector market map (updated November 2026) shared with Omri privately through family. **Only the market columns are reproduced here.** The source document also carried a law firm's client-relationship column and its own business-development positioning; both were confidential and are deliberately excluded. Company names and segments are public facts and are safe to use; the relationship material is not and must not reach an application or a cover letter.
 
-**Signals on record:**
-- Enlight's board carries "PMO - AI Data Center" and "Senior Data Center Engineer"
-- Erez Sommer said IDI is entering the data-centre subject within months
-- Altura's own site names **דאטה סנטרס** among its project areas
-- The Electricity Authority's 16 December decisions reshape grid connection, which is the binding constraint on every data-centre project in the country
+### Market players by segment
 
-**Open and blocked:** Omri's father emailed a table of companies working in the field on 12-28. Gmail's token has expired, so this session cannot read it. **That table is the natural seed for mapping this direction.**
+| Segment | Active in Israel | Not yet active in Israel |
+|---|---|---|
+| **Developers and operators** | MedOne / Med-1, Bezeq International, Mega DC / Mega Or, SDS (Shonfeld), **Nofar**, Bynet. *Energy companies in this segment:* Dalia / Eshkol Energies, **Enlight**, **Doral** | Tamares, Cellcom, Binat (Rad group), Serverfarm, EdgeConneX, Rami Levy, Anan, Kardan / Geva (MDC), NTT, Green Mountain, Vantage, Digital Realty, Kao Data (UK), Apto (UK), Kevlinx (Europe), CyrusOne |
+| **Infrastructure and private-equity funds** | **Phoenix, Menorah, Harel, Migdal Capital, Altshuler**, Israel Infrastructure Fund (IIF), Berkshire Partners (investor in MedOne), family offices | Blackstone, Brookfield, DigitalBridge, CVC, a16z, KKR, EQT, Stonepeak, Blue Owl, Macquarie, Apollo, GIP (BlackRock), IFM |
+| **Hyperscalers** | Google, AWS, Microsoft, Oracle | Meta (unconfirmed) |
+| **Neoclouds and AI compute** | NVIDIA (Israel-1), Nebius | CoreWeave, Hut 8, Together AI, Lambda, Nscale, Fluidstack, other GPU-as-a-service |
+| **Utilities, grid and connectivity** | **Noga**, Israel Electric Corporation, **Electricity Authority** (regulator), Bezeq International, Cellcom | -- |
+| **Enterprises and tech OEMs** | Himadhara, nGrid, Zutacore (cooling, storage), Mobileye | Hitachi |
+| **Israelis investing abroad** | Numerius, Titus, Rimon, plus institutional investors (Phoenix, Menorah, Harel, Migdal, Altshuler), Nofar, Israeli banks | Foreign co-investors and operator partners |
+| **Banks and financing** | **Hapoalim, Leumi, Discount, Mizrahi-Tefahot, First International (FIBI)** | Citi, RBC, JPMorgan, Goldman Sachs, Morgan Stanley, Deutsche Bank, MUFG, SMBC, BNP Paribas, Societe Generale, international debt funds |
 
-Search terms: data centre, חוות שרתים, AI infrastructure.
+### What this changes for the search
+
+**It confirms three directions and populates them with names.**
+
+- **Direction 2 (renewables):** Nofar, Enlight and Doral are all in the developer segment. All three are already on the board, and data centres give each of them a specific, current reason to want someone who models grid and tariff questions.
+- **Direction 7 (infrastructure capital):** Phoenix, Menorah, Harel, Migdal, Altshuler, IIF and the five Israeli banks are all active here. This direction was listed as unsearched on a hunch; the map shows it is real.
+- **Direction 3 and 4 (public sector, government energy):** Noga, IEC and the Electricity Authority sit in the grid segment, which is the exact subject of the seminar paper.
+
+**Two new channels:** the Israel Data Center Association (IDCA), whose summit Omri already attended before leaving, and the international colocation operators planning Israeli entry, who will need local commercial and regulatory analysis when they arrive.
+
+**Caveat carried from the source:** the covering note flags that part of the document was AI-assembled and may not be fully accurate. Verify any company before it goes in an application.
 
 ## Direction 6: climatech
 

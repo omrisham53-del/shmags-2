@@ -45,7 +45,7 @@ The pattern that makes the seminar paper a timing advantage rather than a creden
 
 | Date | Company | Signal |
 |---|---|---|
-| 2026-12-28 | **Multiple, table inbound** | Omri's father emailed a table of companies working in the data-centre field. **Not yet read, Gmail token expired.** This is the seed for mapping the direction |
+| 2026-12-28 | **Eight segments, ~70 companies** | Sector market map received and mapped into [directions.md](directions.md) direction 5. Confirms that renewables (Nofar, Enlight, Doral), infrastructure capital (the insurers, IIF, the five Israeli banks) and the grid bodies (Noga, IEC, Electricity Authority) are all active in this field. Confidential columns excluded |
 | 2026-12-27 | **Altura** | Their own site names **דאטה סנטרס** among project areas, alongside solar. Went into the cover letter on Omri's call |
 | 2026-12-13 | **Enlight** | Board carries "PMO - AI Data Center" and "Senior Data Center Engineer", both Israel |
 | 2026-12-13 | **Israel Democracy Institute** | Erez Sommer, who heads the Climate Project: the institute is entering the data-centre subject "in the coming months", and passed Omri's approach to his superiors |
