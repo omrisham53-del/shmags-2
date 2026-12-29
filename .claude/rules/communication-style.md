@@ -73,7 +73,7 @@ A living list of AI-tell words, phrases, and structural patterns Omri never want
 
 **Structural Tics**
 - Rule-of-three padding (three adjectives/examples used for rhythm, not because three is actually right)
-- **The contrast-correction construction, in every variant.** "It's not just X, it's Y" / "it isn't X, it's Y" / "X wasn't Y, it was actually Z" / "the real question isn't X, it's Y" / "that's not a quibble, it's Z". Flagged twice by Omri on 2026-12-28 as a major pain point: *"they make no sense and they just frustrate me."* State the thing directly and stop. If a correction is needed, give the correct version on its own without staging the wrong one first for contrast
+- **The contrast-correction construction, in every variant.** "It's not just X, it's Y" / "it isn't X, it's Y" / "X wasn't Y, it was actually Z" / "the real question isn't X, it's Y" / "that's not a quibble, it's Z". Flagged twice by Omri on 2026-12-28 as a major pain point: *"they make no sense and they just frustrate me."* State the thing directly and stop. If a correction is needed, give the correct version on its own without staging the wrong one first for contrast. **Hebrew counts too, and is where it keeps slipping through** (flagged a third time 2026-12-29): `זה לא X, זה Y`, `זו לא X, זו Y`, `לא X אלא Y`, `זה לא רק X, זה גם Y`, `השאלה היא לא X אלא Y`. Check Hebrew output against this rule explicitly, because scanning for the English phrasings does not catch it.
 - Restating the question before answering it
 - Random mid-sentence bolding for false emphasis
 - Bullet lists where every line opens with a bolded 2-3 word header + colon, used indiscriminately
