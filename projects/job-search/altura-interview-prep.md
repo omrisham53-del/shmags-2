@@ -35,6 +35,28 @@ He is an analyst there, over a year in the team, currently a student doing data 
 
 ---
 
+## שאלות לשאול בראיון
+
+נבנה תוך כדי הלמידה. לכל שאלה מצוין למי היא מיועדת, כי שאלה טכנית בראיון HR נופלת בחלל.
+
+### לעודד, הראיון המקצועי
+
+**1. נמל חיפה, למה למחזר דווקא עכשיו.**
+
+> קראתי על מיחזור החוב בנמל חיפה. מה הוביל להחלטה למחזר דווקא בשלב הזה? האם מבנה מימון הרכישה המקורי תוכנן מראש להיות ממוחזר, למשל פריסה קצרה עם בלון, או שההזדמנות נוצרה אחרי כמה שנות הפעלה שהורידו את פרופיל הסיכון?
+
+למה היא עובדת: היא פשוטה לשאול ומראה שמבינים איך מימון רכישה בנוי ולמה הוא מתוכנן מראש להתחלף. היא גם מוציאה את עמרי מהסיכון לקבוע עובדה שלא אומתה, שכן מבנה ההלוואה המקורית אינו מדווח בשום מקור שנבדק.
+
+**2. ערך שייר במודלים שלהם.**
+
+> איך אתם מתמחרים ערך שייר במודלים, ובאיזה שלב הוא נכנס לדיון מול המלווים? בדימונה 2, במבנה PPP, הוא אפס מבחינת היזם, ובפרויקט פרטי הוא יכול להיות חלק משמעותי מהתשואה.
+
+**3. חשיפת מטבע בדליה 2.**
+
+> החוב בדליה 2 נקוב ביורו וההכנסה שקלית. אני מניח שזה נגזר מכך שהציוד המרכזי נרכש ביורו. איך מטפלים בחשיפה הזו לאורך תקופת ההפעלה?
+
+---
+
 ## What this changes
 
 **He would be among the first new hires.** A two-month-old firm that has recruited nobody and intends to roughly double headcount inside a year is a different proposition from a settled 15-person shop. Early hires at a growing firm get responsibility sooner, which is the career-capital argument the whole direction is built on. It is also a genuine reason to want this specific job, which is what HR will test.
