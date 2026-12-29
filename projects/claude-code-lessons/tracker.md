@@ -527,6 +527,54 @@ Row colors are HTML, so they only render as color in **VS Code Markdown Preview*
 <td>Caught only because git diff was reviewed before committing and showed content nobody in this session had written. Habit to adopt: after any scripted edit to a shared file such as today.md or a tracker, grep the file for the string just inserted rather than trusting the success message, and read git diff before commit rather than after. The Edit tool would have failed loudly here instead of overwriting, so prefer it over whole-file rewrites on files a hook may touch.</td>
 </tr>
 
+<tr style="background-color:#d4f4dd;">
+<td>2026-12-28</td>
+<td>A Google account password change revokes OAuth refresh tokens for every connected app at once. The Gmail MCP connector returned only a generic "token expired", which I reported at face value and told Omri to reconnect. It kept failing. Omri asked whether his password change could be the cause, and the gws CLI answered it in one call: invalid_grant, Token has been expired or revoked.</td>
+<td>Auth</td>
+<td><strong>Done</strong></td>
+<td>When one auth path fails with a vague message and a second independent path to the same account exists, test the second one before advising a fix. A generic expiry message and a revocation look identical from the connector and need completely different responses. Reconnecting the connector alone would never have fixed the CLI.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;">
+<td>2026-12-28</td>
+<td>The gws CLI is an npm shim, so Python subprocess cannot launch it on Windows without shell=True; bare subprocess.run(["gws", ...]) raises FileNotFoundError WinError 2. Separately, Gmail attachment IDs are very long and an attachmentId truncated for display returns a 400 "Invalid attachment token".</td>
+<td>Tooling</td>
+<td><strong>Done</strong></td>
+<td>Both cost a round trip today. Use shell=True for npm-installed CLIs on Windows. Never truncate an identifier that will later be passed back to an API, even in debug output, because the truncated value gets copied.</td>
+</tr>
+
+<tr style="background-color:#eaeaea;">
+<td>2026-12-28</td>
+<td>Canva /view pages do not reach networkidle reliably. The 2026-12-27 lesson said to render with Playwright, and that worked once, then timed out at 70s on the next run.</td>
+<td>Tooling</td>
+<td><strong>Not Started</strong></td>
+<td>Use wait_until="domcontentloaded" plus a poll for known page text, rather than networkidle, on any heavy SPA. Script kept in the session scratchpad; worth promoting to scripts/ if Canva checks keep recurring.</td>
+</tr>
+
+<tr style="background-color:#eaeaea;">
+<td>2026-12-28</td>
+<td>Git Bash /tmp and Windows Python /tmp are different directories. A curl writing to /tmp/file followed by Python reading /tmp/file fails with FileNotFoundError, and a Python open('/tmp/x','w') followed by a bash read does too. Hit twice today.</td>
+<td>Tooling</td>
+<td><strong>Not Started</strong></td>
+<td>Always use an explicit absolute path, such as the session scratchpad, when a bash command and a Python script share a file.</td>
+</tr>
+
+<tr style="background-color:#eaeaea;">
+<td>2026-12-28</td>
+<td>Files written with io.open(path, 'w') on Windows get CRLF, so a bash while-read loop over such a file carries a trailing carriage return into the variable and breaks the next command. Surfaced as a Python SyntaxError on an "unterminated string literal".</td>
+<td>Tooling</td>
+<td><strong>Not Started</strong></td>
+<td>Do the whole job in one script rather than piping identifiers from Python into a bash loop. Related to the existing heredoc-escapes entry, which also bit today: a quoted heredoc ate the backslashes in a Windows path patch, and the fix was again to use the Write tool for the patch script.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;">
+<td>2026-12-28</td>
+<td>Dry-run modes must not write state. The portfolio CV sync hook recorded the export as synced during a dry run, which would have made the next real run short-circuit and leave the live site stale forever with no error anywhere.</td>
+<td>Design</td>
+<td><strong>Done</strong></td>
+<td>Generalises beyond this hook: any no-op or rehearsal mode has to skip every side effect, not just the visible one. Found only because a dry run was executed before the real run, which is now the habit worth keeping for anything that pushes.</td>
+</tr>
+
 </table>
 
 ---

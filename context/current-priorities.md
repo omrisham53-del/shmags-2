@@ -5,6 +5,8 @@
 
 The trip has a hard end date for the first time since September: **Omri flies Pai to Israel on 2026-12-22.** Ten days left abroad, and he has named what they are for. Everything below is ordered against that.
 
+> **Updated 2026-12-28.** Two things below are now out of date and are corrected here rather than rewritten in place, since this file is due a full re-derivation rather than a patch. **The trip is over** -- Omri landed 2026-12-23, so Priority 3 (trip close-out) is closed and the framing of "ten days left abroad" throughout is historical. **The job search has been restructured**: it now lives in four files plus a generated board, the direction carries two employer types Omri named himself (public sector economic work, government energy roles), and the strategy is connections before applications. See `projects/job-search/README.md`, `directions.md` and `market.md`.
+
 ## Priority 1: Job search, with the direction now settled
 
 **Q4 Goal 1 is DONE as of 2026-12-12.** Career direction was settled in a six-question `grill-me` session on the Probably Good method (`brainstorms/2026-12-12_career-direction.md`), and the result graduated into `projects/job-search/career-direction.md`.
@@ -41,11 +43,11 @@ Then the LinkedIn post, which is the point of the whole exercise -- explicit per
 
 **Status:** Active, one phase from done.
 
-## Priority 3: Trip close-out
+## Priority 3: Trip close-out -- CLOSED
 
-Ten days in Pai, then home. Nothing left to plan.
+Omri landed in Israel 2026-12-23. Nothing outstanding.
 
-**Status:** Winding down.
+**Status:** Done.
 
 ## Parked until Israel
 

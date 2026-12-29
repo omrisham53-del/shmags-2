@@ -1,9 +1,9 @@
 **Where it stands:** Omri landed in Israel 2026-12-23 and the search is now running from home against a mid-February horizon. Five applications are in: Taglit, OPC and Energix Project Finance are silent at 13/12/12 days, and Bank of Israel and Altura both went in on 12-27. Probably Good rejected the advising application on 12-21, which closes the item that had been carried as the highest-value thing on the page. The Reichman channel replaced it and then some: a 1:1 consultation is booked for 2027-01-27, and **Reichman's Government and Sustainability Career Week is running right now, 12-27 to 01-04**, with a renewable-energy headhunter tonight and Enlight's project development manager in the room on 12-30. Three finished drafts have been sitting unsent for two weeks, and that is the only part of this picture fully inside Omri's control.
 
-# Today - 2026-12-28
+# Today - 2026-12-29
 
-**Date:** 2026-12-28
-**Updated:** 2026-12-28
+**Date:** 2026-12-29
+**Updated:** 2026-12-29
 
 ---
 
@@ -30,6 +30,8 @@
 
 *Nothing yet.*
 
+## Recent Work (December 28)
+
 1. **Restructured the whole job search**, which was Omri's real ask once the tier discussion opened up: *"I want to arrange the job search better so I can understand what directions I'm searching, the status of every job role and field of interest and the trends in the job market and in company activity."* Four files now answer four questions. **New: `directions.md`** (nine directions, each with status, the stated experience bar, an own-and-present read and a next action) and **`market.md`** (sector weather and company activity, which had never been written down anywhere). `README.md` rewritten as the index, having been a year stale describing a gaming-industry data analyst search. `target-map.md` and yesterday's review marked superseded in place.
 
 2. **Three decisions recorded.** Omri named a sixth employer type, **public sector economic work**, plus government energy roles; and reversed how the search filters: **cast wide, screen at the application decision rather than the search query**, in his words *"I would rather search on less filters and apply only on things I like."* He also corrected a real error of mine: the **Bank of Israel is independent of government**, not a government body, which is why the diverse-client-book test never barred this type.
@@ -39,6 +41,16 @@
 4. **Corrected the repo against reality:** the Reichman 1:1 is on the calendar (the tracker claimed the RSVP was unanswered), the 12-27 headhunter session was not attended, 01-03 is registered and 01-04 is dropped as irrelevant.
 
 5. **The headhunter became an outreach item rather than a lost event.** Ayelet Elbaz places into Energix, Enlight, Doral, Ellomay and OPC; the reasoning for rating her highly does not depend on having sat in her session.
+
+6. **Four connections sent in one day, against zero in the previous fortnight.** **Ayelet Elbaz**, the renewables headhunter, emailed at ayelet.elbaz@ayeletelbaz.com; her own site names **Enlight, Nofar and Volta Solar** as clients, which closed the Nofar question since she represents them and no separate LinkedIn hunt is needed. Reading her site also changed the email: she works for employers rather than candidates, so the ask became being on her radar for live searches. **Doral** emailed at info@doral-energy.com after checking the careers form, which has a Careers dropdown but no CV upload. **Ellomay** via a LinkedIn request to **Itamar Levin, Head of Economics and Operations**, who owns the function rather than sitting beside it, did his bachelor's at Reichman, and shares five mutual connections. Both Doral and Ellomay had been written and unsent for 15 days.
+
+7. **Energy CV corrected before it went out.** The Canva file was two revisions behind: no GPA and English only under Languages. Verified by rendering the design rather than trusting the export. Now carries GPA 93 and Hebrew (Native).
+
+8. **Fixed the portfolio CV chain end to end, and found it was broken in a way nobody would have noticed.** The sync hook watched Downloads, but exports now go straight to `c:\עמרי\עבודה\CV`, so the live site was publishing a two-week-old CV. Hook repointed. Dry-running it first exposed **two real bugs**: a dry run wrote the state file, which would have made the next real run skip and leave the site stale indefinitely; and subprocess output was decoded as cp1255, so the Hebrew path killed the reader thread and any error message with it. Both fixed. Chain then verified by decoding the CV back out of the live page: byte-identical, GPA and Hebrew present.
+
+9. **Found that the only portfolio URL written down anywhere was the wrong one.** `omri-portfolio-topaz.vercel.app` serves the old React portfolio, whose page still calls Omri a student. The live one is **https://portfolio-2-0-six-chi.vercel.app/**, now recorded in memory. The QR code in brand-assets pointed at the stale URL and was **regenerated and verified by decoding it back**; it encodes the address only, so it never needs redoing when the CV changes.
+
+10. **Communication correction taken, twice.** Omri flagged the "it isn't X, it's Y" construction as a major pain point. It was already on the Kill List and I used it again in the same session. The entry now covers every variant and a memory was saved.
 
 ## Recent Work (December 27)
 
