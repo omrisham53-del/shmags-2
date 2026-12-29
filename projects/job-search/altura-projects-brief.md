@@ -1,3 +1,5 @@
+> **Superseded 2026-12-29 by [altura-projects-brief-he.md](altura-projects-brief-he.md).** Omri will be interviewing in Hebrew and needs the terminology ready, so the brief was rewritten in Hebrew with a paragraph per project and a prepared answer for "what interested you about it". The English version is kept for the research trail. All six deals have since been checked against the Israeli financial press, not only the firm site.
+
 # Altura: the projects, researched
 
 **For the 2026-12-31 HR interview and the Oded professional interview after it.** Naftali's first piece of advice was to read about the firm's projects. Sources: altura.co.il, plus Israeli financial press for the two largest deals.
