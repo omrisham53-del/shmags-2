@@ -26,6 +26,13 @@
 
 ---
 
+## Booked: Friday 2027-01-01
+
+Two jobs, agreed 2026-12-28. The scheduled `/weekly-review` cloud routine also fires that morning, so read its report first.
+
+1. **Write the Q1 2027 goals.** `context/goals.md` has nothing past Q4, and Q4 ends 2026-12-31. Q4 Goal 1 (career direction) is achieved; Goal 2 (chess) needs restating against games actually played; Goal 3 (HoTake) is parked and should be named as such or dropped.
+2. **System check on the whole repo**, which has not had one since 2026-07-01. Folders against the CLAUDE.md folder map, stale files, dead scripts and skills, orphaned memories, and anything describing a system that no longer runs.
+
 ## Today's Completed
 
 *Nothing yet.*
