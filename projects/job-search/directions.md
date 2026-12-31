@@ -45,7 +45,7 @@ Status values: **Unsearched** (never looked) | **Mapped** (real employers and ro
 | 4 | **Government roles in the energy sector** | Type | **Unsearched** | 0 | Typically none or low | Varies by seat | Search, then screen hard on interest per Omri's 12-28 caveat |
 | 5 | **Data centres** | **Field**, cuts across types | **Mapped 12-28** | 0 | Varies by segment | Varies by segment | Pick targets from the segment map below. Overlaps directions 2, 3, 4 and 7 |
 | 6 | **Climatech** | Type | **Unsearched** | 0 | Startup-variable, often lower | Variable, less structured | ~147 Israeli roles as of Oct 2026. Highest volume, zero touched |
-| 7 | **Infrastructure capital**: bank project-finance desks, insurers, infra funds | Type | **Unsearched**, now named | 0 | Usually 2+, but structured junior intake | Moderate. Investment-committee facing | Real names from the 12-28 segment map: Phoenix, Menorah, Harel, Migdal, Altshuler, IIF, and the five Israeli banks |
+| 7 | **Infrastructure capital**: bank project-finance desks, insurers, infra funds | Type | **Live lead 12-31** | 0 | Usually 2+, but structured junior intake | Moderate. Investment-committee facing | **Bank Hapoalim project finance, via Iftach Assael (1st degree, invites approaches).** Then the rest: Phoenix, Menorah, Harel, Migdal, Altshuler, IIF, Leumi, Discount |
 | 8 | **Strong modelling outside energy** | Type | **Dormant** | 0 directly | Varies | Varies | Thin once the exclusion list applies. BOI and Altura cover the honest version |
 | 9 | **Energy project finance** | Type | **Applied into** | 1 (Energix PF) | 2 years minimum, hardest tier to enter junior | Lower. Most modelling-pure | Opportunistic only |
 
