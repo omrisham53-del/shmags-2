@@ -1,9 +1,9 @@
 **Where it stands:** Omri landed in Israel 2026-12-23 and the search is now running from home against a mid-February horizon. Five applications are in: Taglit, OPC and Energix Project Finance are silent at 13/12/12 days, and Bank of Israel and Altura both went in on 12-27. Probably Good rejected the advising application on 12-21, which closes the item that had been carried as the highest-value thing on the page. The Reichman channel replaced it and then some: a 1:1 consultation is booked for 2027-01-27, and **Reichman's Government and Sustainability Career Week is running right now, 12-27 to 01-04**, with a renewable-energy headhunter tonight and Enlight's project development manager in the room on 12-30. Three finished drafts have been sitting unsent for two weeks, and that is the only part of this picture fully inside Omri's control.
 
-# Today - 2026-12-29
+# Today - 2026-12-31
 
-**Date:** 2026-12-29
-**Updated:** 2026-12-29
+**Date:** 2026-12-31
+**Updated:** 2026-12-31
 
 ---
 
