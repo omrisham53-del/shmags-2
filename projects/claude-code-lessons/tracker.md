@@ -575,6 +575,22 @@ Row colors are HTML, so they only render as color in **VS Code Markdown Preview*
 <td>Generalises beyond this hook: any no-op or rehearsal mode has to skip every side effect, not just the visible one. Found only because a dry run was executed before the real run, which is now the habit worth keeping for anything that pushes.</td>
 </tr>
 
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-30</td>
+<td>A style rule written only in English does not catch violations in another language. The banned contrast construction was in the Kill List and in memory, and I still used it three times in Hebrew (זה לא X, זה Y) and twice in the imperative form (A, not B), because my self-check was scanning for the English phrasings.</td>
+<td>Writing</td>
+<td><strong>Done</strong></td>
+<td>Rule now lists the Hebrew forms explicitly and the imperative order, plus a test for when the construction is legitimate: does the negated half carry information. Worth generalising: when a style rule exists and output is produced in another language, the rule needs that language's forms written out.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2026-12-30</td>
+<td>Preparing something the user will say in their own voice, I supplied the opinion instead of asking for it. Omri corrected two of them in one session, and both of his were better than mine.</td>
+<td>Workflow</td>
+<td><strong>Done</strong></td>
+<td>Saved as the feedback_dont_invent_his_view memory. Supply research, verification and structure; ask which parts struck him and build around that.</td>
+</tr>
+
 </table>
 
 ---

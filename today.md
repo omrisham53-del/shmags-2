@@ -37,6 +37,23 @@ Two jobs, agreed 2026-12-28. The scheduled `/weekly-review` cloud routine also f
 
 *Nothing yet.*
 
+## Recent Work (December 29-30)
+
+**Altura became the whole focus.** A call came in on 12-28 inviting Omri to an **HR interview on Thursday 2026-12-31 at 13:00**, in person at Migdal LYFE, Bnei Brak. The connection to Omri Naftali went out on 12-28 and the interview was booked inside a day, which is the connections-first strategy working on its first real test.
+
+1. **The Naftali call gave the inside picture.** Altura is a **two-month-old spinout from Variance**, which moved its renewables and infrastructure projects into a new company. **It has recruited nobody yet and plans to go from about 15 to 30 people within the year.** Clients, projects and reputation carried over. New analysts start on short PV and storage projects in Israel; the long projects are Haifa Port, Dalia 2, the Nofar deal and Europe. Teams are 1-2 analysts plus a project manager and a partner. The role is Excel models, PowerPoint and presenting, with client contact growing over time. Fast pace, official hours 9-18 with staying later expected, and **no remote days at all**. Process is four stages: HR, then **Oded** (partner, professional), an **Excel home task**, then **Amnon** (managing partner).
+
+2. **Researched every project in their book**, in Hebrew at Omri's request so the terminology is ready for the room. `altura-projects-brief-he.md` carries a paragraph per deal plus a prepared answer for "what interested you". Verified against the Israeli press rather than the firm site alone: Haifa Port is Adani-Gadot refinancing a January 2023 acquisition of ₪3.974bn; **Dalia 2** is an 850 MW H-Class plant at ₪4.5bn with ₪780m equity, where **Altura advised the banks**; **Dimona 2** is 265 MW at **under 6.5 agorot/kWh, the lowest tariff ever set in Israel**, EDF Renewables, a 25-year PPP, with Altura again on the **lender side**; Clal put ₪300m into Nofar Israel at a ₪1.3bn pre-money valuation; and the Shapir deal turned out to hold **two different revenue models at once**, with Highway 16 on quarterly indexed availability payments from the state and Highway 6 on tolls.
+
+3. **Built a project finance concepts file** (`project-finance-concepts-he.md`) because Omri wanted to enter the field quickly using the firm's own deals as the worked examples. Covers DSCR, debt sizing, tenor, refinancing, the facility structure, production assumptions and P50 versus P90, and closes on the chain that connects them: revenue mechanism to cash flow to DSCR to debt service to debt size to equity return.
+
+4. **Built the HR interview document** (`altura-hr-interview-he.md`), eleven sections. The hours answer is the centre of it, since the ad's נכונות לעבודה מאומצת is the exact objection that ruled out the Big Four on 12-13. **Omri's call: say he is willing**, because hedging at HR stage is a near-certain filter and he would rather reach Oded and Amnon and decide against real options. Salary researched and set at **14,000-16,000 gross**, revised up after Omri pushed back that 13 anchored too low; he was right, the figures found were for research analysts, which is a cheaper function than transaction advisory.
+
+5. **Two corrections from Omri that improved the work.** The Dimona 2 answer was rebuilt around **his** observation, that PPP exists at all for a PV plant, replacing the tariff angle I had written for him. And the overload story was swapped from the sustainability paper, which had plenty of time and got pushed to the last minute, to the EcoTraders closing push, where Daniel added a fourth deliverable on 16 August against a 19 August last day.
+
+6. **Attended the Reichman alumni roundtable** on the evening of 12-30, with Naor Kanfi of Enlight in the room, a CV review desk and free professional LinkedIn photographs.
+
+
 ## Recent Work (December 28)
 
 1. **Restructured the whole job search**, which was Omri's real ask once the tier discussion opened up: *"I want to arrange the job search better so I can understand what directions I'm searching, the status of every job role and field of interest and the trends in the job market and in company activity."* Four files now answer four questions. **New: `directions.md`** (nine directions, each with status, the stated experience bar, an own-and-present read and a next action) and **`market.md`** (sector weather and company activity, which had never been written down anywhere). `README.md` rewritten as the index, having been a year stale describing a gaming-industry data analyst search. `target-map.md` and yesterday's review marked superseded in place.
