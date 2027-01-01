@@ -1,4 +1,4 @@
-Run Omri's end-of-session chess review. This is M2 of the learning system (`projects/chess/learning-system-plan.md`) -- the daily driver, meant to run once at the end of a session after he's played his rapid games. The division of labour: Stockfish supplies the number, you supply the reason the move loses. That translation is the thing he actually asked for.
+Run Omri's end-of-session chess review. This is M2 of the learning system (`projects/chess/blunderbook/learning-system-plan.md`) -- the daily driver, meant to run once at the end of a session after he's played his rapid games. The division of labour: Stockfish supplies the number, you supply the reason the move loses. That translation is the thing he actually asked for.
 
 ## 1. Pull and prep new games
 
@@ -95,7 +95,7 @@ Call out the interesting failure explicitly when it happens: naming a move he wo
 
 ## 6. Write the study log entry
 
-Append one dated entry to `projects/chess/study-log.md`: his guess (verbatim or close to it), the engine's findings (condensed, not the raw JSON), the gap assessment from step 5, and anything worth remembering as a pattern (e.g. "second time this week a cliff came in under 10s on the clock").
+Append one dated entry to `projects/chess/game-review/study-log.md`: his guess (verbatim or close to it), the engine's findings (condensed, not the raw JSON), the gap assessment from step 5, and anything worth remembering as a pattern (e.g. "second time this week a cliff came in under 10s on the clock").
 
 ## 7. Mark reviewed
 

@@ -1,18 +1,18 @@
 # About Me
 
-**Name:** Omri Shamgar (Hebrew spelling: עמרי — not עומרי)  
-**Role:** Economic Analyst & 3rd Year Student  
-**Timezone:** GMT+3  
-**Location:** Israel  
+**Name:** Omri Shamgar (Hebrew spelling: עמרי — not עומרי)
+**Role:** Economic Analyst, job searching
+**Timezone:** GMT+3
+**Location:** Israel
 
-**What I Do:**  
-Third-year student at [Reichman University], working part-time as a policy analyst at EcoTraders. I analyze techno-economic policies for government decision-makers, specializing in energy efficiency and market impact assessment.
+**What I Do:**
+BA Economics, Reichman University, GPA 93 -- degree complete as of August 2026. Previously a part-time policy analyst at EcoTraders (ended August 2026), analyzing techno-economic policies for Israel's Ministry of Energy: tax incentives, grants, loan funds, market sizing. Currently searching for a full-time role: economic/financial modelling analyst who owns and presents his own analysis, energy and climate preferred but not exclusive, Israel-based. See `projects/job-search/career-direction.md` for the full direction and `context/goals.md` for the current quarter's target.
 
-**My #1 Priority:**  
-Make my student life more efficient while building my personal brand and analytical skills. I want to grow as an analyst and strategically position myself for a better role post-graduation.
+**My #1 Priority:**
+Land a full-time offer. See `context/current-priorities.md` for what's live right now.
 
-**Personal Interests:**  
-- Policy and economics
-- Data analysis and market research
-- D&D: I run a weekly campaign for friends (planning, session design, game mastery)
-
+**Personal Interests:**
+- Chess: shamgi on chess.com, Improvers Club member, working toward 1600 rapid. `projects/chess/`
+- Policy, economics, and data analysis
+- Blunderbook: a public, self-built chess analysis tool (`github.com/omrisham53-del/Blunderbook`) -- AI-assisted engineering as a demonstrated skill, not just a hobby project
+- D&D: ran a weekly campaign for friends; currently dead/shelved (see `context/current-priorities.md`)

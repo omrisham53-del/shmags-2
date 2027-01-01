@@ -1,7 +1,7 @@
 """
 Local Stockfish wrapper: full-game analysis at depth 18, one evaluation per
 position (never re-analyzed once cached in the store). See
-projects/chess/learning-system-plan.md M1.
+projects/chess/blunderbook/learning-system-plan.md M1.
 
 Evaluation convention: eval_cp is always stored from White's point of view,
 in centipawns. best_move_san / is_best_move / cp_loss describe the move that

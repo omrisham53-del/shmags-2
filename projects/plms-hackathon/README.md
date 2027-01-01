@@ -1,5 +1,7 @@
 # HoTake - Microsoft x Premier League Hackathon
 
+**Status: PARKED.** Not submitted to the hackathon (deadline passed 2026-10-27). No active work, no deadline, no Q1 2027 goal. Everything in this file and `tracker.md` below the status line is pre-deadline planning, kept for the record. Before any future work: the Anthropic API key (`hotake`) expired 2026-11-20 and needs rotating.
+
 **What it is:** Omri's solo entry to the Microsoft x Premier League "Inside the Game" Developer Hackathon (Sep 29 - Oct 27, 2026).
 
 **The product:** **HoTake** - a single-seat AI football pundit named **Clive**, with an old CRT monitor for a head. He watches a synthetic match alongside you, notices tactical shifts before anything obvious happens, provokes you into committing to a take, makes his own falsifiable calls, and then grades both of you against the evidence.

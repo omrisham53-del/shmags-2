@@ -1,7 +1,7 @@
 """
 Batch driver for M1: works through games lacking evaluations, newest first,
 checkpointing after every single game so it's safe to interrupt and resume
-at any point -- just re-run it. See projects/chess/learning-system-plan.md M1.
+at any point -- just re-run it. See projects/chess/blunderbook/learning-system-plan.md M1.
 
 Usage:
     python scripts/chess/analyze_batch.py                      # all unanalyzed 2026+ rapid games

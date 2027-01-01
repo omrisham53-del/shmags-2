@@ -19,7 +19,9 @@ Restructured 2026-12-28 at Omri's request, because the state of the search was s
 
 **The dashboard view:** [Nine Directions](https://claude.ai/code/artifact/b016d697-dd91-409d-badf-8081001600e7) -- the four files above rendered as one scannable page (directions with status, every live role with days silent against a 21-day reference, the market timeline, and the week). The files stay the source of truth; the page is a view. Rebuild it when they change.
 
-Everything else in this folder is a per-application artifact (cover letters, CV edit lists, application packs), named by employer and date.
+## Where things live (split by company/contact, 2027-01-01 system check)
+
+Per-application artifacts (cover letters, application packs, interview prep) are sorted into one subfolder per company/contact: `altura/`, `bank-of-israel/`, `opc/`, `energix/`, `enlight/`, `idi/`, `doral/`, `ellomay/`, `probably-good/`, `reichman/`, `elbaz/`. `cv-edits-2026-12-13.md` stays at this top level since it isn't company-specific.
 
 ---
 
@@ -38,9 +40,11 @@ Reversed 2026-12-28, in Omri's words: *"I would rather search on less filters an
 - **4 of 9 directions never searched**, two of which Omri named himself on 12-28
 - **1 appointment**: Reichman career centre 1:1, 2027-01-27 10:00, on the calendar, CV owed by 01-26
 
-## Superseded, kept as record
+## Superseded, moved to `archives/job-search-superseded-2026/` (2027-01-01 system check)
 
-- [target-map.md](target-map.md) — replaced by `directions.md` on 12-28. Carried Tier 1 as ruled out, which was wrong
-- [search-directions-2026-12-27.md](search-directions-2026-12-27.md) — the one-night review that triggered the restructure. Folded into `directions.md` and `market.md`
+- [target-map.md](../../archives/job-search-superseded-2026/target-map.md) — replaced by `directions.md` on 12-28. Carried Tier 1 as ruled out, which was wrong
+- [search-directions-2026-12-27.md](../../archives/job-search-superseded-2026/search-directions-2026-12-27.md) — the one-night review that triggered the restructure. Folded into `directions.md` and `market.md`
+- [company-targets.md](../../archives/job-search-superseded-2026/company-targets.md), [preferences.md](../../archives/job-search-superseded-2026/preferences.md), [UA_MANAGER_PREP.md](../../archives/job-search-superseded-2026/UA_MANAGER_PREP.md) — artifacts of the 2026 gaming-era search
+
+**Still in this folder, not superseded:**
 - [tracker-archive.md](tracker-archive.md) — found-but-unactioned roles from the May 2026 search
-- [company-targets.md](company-targets.md), [preferences.md](preferences.md), [UA_MANAGER_PREP.md](UA_MANAGER_PREP.md) — artifacts of the 2026 gaming-era search

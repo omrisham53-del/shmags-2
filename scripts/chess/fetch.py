@@ -1,6 +1,6 @@
 """
 Pull games from the chess.com public API (no auth, no membership) and store
-them locally. See projects/chess/learning-system-plan.md M0.
+them locally. See projects/chess/blunderbook/learning-system-plan.md M0.
 
 Usage:
     python scripts/chess/fetch.py              # fetch all archive months

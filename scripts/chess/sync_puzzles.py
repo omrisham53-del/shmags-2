@@ -2,7 +2,7 @@
 One-time sync of Lichess's openly-licensed puzzle database (CC0), filtered
 to a rating band around your own level. Downloaded as a data file -- no
 account and no use of the site itself is required. See
-projects/chess/learning-system-plan.md M3.
+projects/chess/blunderbook/learning-system-plan.md M3.
 
 The rating band defaults to YOUR current rating +/- 200, read from the games
 already fetched into the local database (falling back to chess.com's public

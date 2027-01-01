@@ -1,7 +1,7 @@
 """
 M4 conversion drills: replay your own blown winning positions against a live
 local Stockfish, from your own side, repeatedly. See
-projects/chess/learning-system-plan.md M4.
+projects/chess/blunderbook/learning-system-plan.md M4.
 
 Gated on M0's verdict: if the clock analysis shows plenty of time left on
 reaching the endgame, the slow-dissolve failure mode is a technique problem

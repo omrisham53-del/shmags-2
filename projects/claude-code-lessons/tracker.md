@@ -1,6 +1,6 @@
 # Claude Code Lessons Tracker
 
-**Last Updated:** December 6, 2026
+**Last Updated:** January 1, 2027
 
 Backlog of lessons/ideas from the 6-hour Claude Code manual, plus meta-lessons that surface organically during regular work sessions (auto-fed by `/save-context`). Add new rows as lessons come up; work them in any order across sessions.
 
@@ -649,6 +649,46 @@ Row colors are HTML, so they only render as color in **VS Code Markdown Preview*
 <td>Habit-workflow</td>
 <td><strong>Done</strong></td>
 <td>A background agent wrote an accurate, well-researched 230-line setup manual that was deleted wholesale minutes later: on review Omri rejected the underlying install flow (git clone, hand-edited JSON) as too complicated, which changed every step. The fix was a product change (an <code>engine/</code> folder plus an interactive <code>setup_wizard.py</code>), not a writing change. Cheap to have asked first.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2027-01-01</td>
+<td>A SKILL.md <code>description</code> field cannot contain a bare colon followed by a space anywhere in the text, only at the key's own <code>description:</code>. Claude Code's own skill loader tolerates it, but a stricter frontmatter parser (the skill-browser view Omri was using) fails outright with "Nested mappings are not allowed in compact mappings", and reads at first like missing frontmatter rather than a buried mid-string colon.</td>
+<td>Gotcha</td>
+<td><strong>Done</strong></td>
+<td>Found in a newly-built skill (<code>system-review</code>) and, on sweeping every other SKILL.md for the same pattern, in a pre-existing one (<code>dnd-session-prep</code>) that had been broken for any strict parser the whole time without anyone noticing, since Claude Code's own loader never complained. Fixed both by rephrasing to remove the colon rather than quoting the field (descriptions often carry embedded double quotes and apostrophes, which makes YAML quoting fragile). Saved as the <code>reference_yaml_frontmatter_colon_gotcha</code> memory with a one-line check: colon-space count in the description line should be exactly 1.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2027-01-01</td>
+<td><code>RemoteTrigger</code> (<code>action: list/get/update</code>) can inspect and edit Omri's live scheduled cloud routines directly, not just the repo's own command files. Two things this makes visible that a file-only audit cannot: a routine's stored prompt is a frozen snapshot from creation/update time, not a live read of the matching on-disk command, so it can silently drift once the on-disk file changes or a path it references gets moved; and a routine's prompt can hold an embedded credential pasted directly into the instructions, which never touches the repo and so never shows up in any grep or git-history check.</td>
+<td>Capability / Harness quirk</td>
+<td><strong>Done</strong></td>
+<td>Found both in the same pass, prompted by Gmail's disconnect-impact dialog naming automations outside the repo: the live <code>weekly-review</code> routine still read a path (<code>projects/university/tracker.md</code>) just archived earlier the same session, fixed via <code>action: update</code>; and a disabled-but-undeleted "Daily Dashboard" routine held a plaintext Notion token from May 2026, which Omri rotated and then deleted the routine entirely (disabling alone does not remove an embedded credential). Saved as the <code>reference_remote_trigger_routines</code> memory and written into <code>system-review</code>'s own integrations-audit step, since this is exactly the kind of blind spot that skill exists to catch.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2027-01-01</td>
+<td>An MCP connector reporting "requires re-authorization (token expired)" is not fixed by refreshing its tool list -- that only re-fetches the connector's available actions, not the underlying sign-in session. Confirmed directly: refreshed the tool list, retried a read call, same error. The actual fix is Disconnect then reconnect from the connector's own settings page, which forces a fresh OAuth sign-in.</td>
+<td>Auth</td>
+<td><strong>Done</strong></td>
+<td>Hit on the Gmail connector. Verified the distinction mattered: after Omri disconnected and reconnected (not just refreshed), both a read call (<code>list_labels</code>) and a real send (<code>send_message</code>) succeeded immediately. Saved as the <code>feedback_gmail_mcp_vs_gws</code> memory.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2027-01-01</td>
+<td>skill-creator's default process assumes formal test cases and quantitative pass/fail evals for every new skill, but that only fits a fixed, objectively-checkable output (a file transform, a data extraction). A skill whose output is judgment calls (diagnosing root causes, proposing a reorganization) has no such checkable target, and building evals for it would measure the wrong thing.</td>
+<td>Skill/config pattern</td>
+<td><strong>Done</strong></td>
+<td>Asked Omri directly rather than defaulting to the skill-creator process as written; he chose to skip formal evals for the new <code>system-review</code> skill and refine it the way <code>/weekly-review</code> was refined, from real quarterly use. Saved as the <code>feedback_skip_evals_for_judgment_skills</code> memory -- check this before building any future skill's test harness.</td>
+</tr>
+
+<tr style="background-color:#d4f4dd;"> <!-- Done -->
+<td>2027-01-01</td>
+<td>The AI Kill List applies to instructional text written for a future session of Claude itself (a skill or command file), not only to chat replies and user-facing documents. A section heading in the newly-built <code>system-review</code> skill read as a catchy slogan rather than plain instruction, and Omri's question was sharper than "fix that line": whether writing in that register when self-authoring instructions predicts it leaking into direct conversation too.</td>
+<td>Writing</td>
+<td><strong>Done</strong></td>
+<td>Reworded the flagged phrasing and added a line to <code>system-review</code>'s own Style section making this explicit for any future output that skill produces. Saved as the <code>feedback_kill_list_applies_to_self_written_text</code> memory. Honest answer given at the time: no confirmed instance of it happening in direct chat that session, but that is not evidence the habit is contained to skill-writing -- worth Omri continuing to flag it wherever he notices it.</td>
 </tr>
 
 </tbody>

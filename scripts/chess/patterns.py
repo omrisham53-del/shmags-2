@@ -1,7 +1,7 @@
 """
 M5 position-pattern matcher: back-searches your whole archive for positions
 where a concept you have studied was actually live, then shows what you did
-about it. See projects/chess/learning-system-plan.md M5.
+about it. See projects/chess/blunderbook/learning-system-plan.md M5.
 
 The point is the sequence, chapter first and then the games. The concept
 supplies the lens; this script finds every position in your own play where

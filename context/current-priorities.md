@@ -1,7 +1,7 @@
 # Current Priorities
 
-*Full re-derivation 2026-12-28. Previous re-derivations: 2026-12-12, 2026-11-13, 2026-10-19.*
-*Q4 goals live in `context/goals.md`. **Q4 ends 2026-12-31 and Q1 2027 goals are not yet written.***
+*Full re-derivation 2026-12-28, board patched 2027-01-01. Previous re-derivations: 2026-12-12, 2026-11-13, 2026-10-19.*
+*Q1 2027 goals are written in `context/goals.md`: land a full-time offer, weekly chess-review cadence, Blunderbook LinkedIn post this week, HoTake parked.*
 
 Omri landed in Israel on 2026-12-23. The trip is over and the search is running from home. He is **focusing on finding a job as soon as possible**, so speed drives the ordering below rather than the mid-February horizon that used to.
 
@@ -28,14 +28,17 @@ Board: https://claude.ai/code/artifact/b016d697-dd91-409d-badf-8081001600e7
 
 **Nine directions, three never searched.** Boutique economic and financial advisory; renewables and IPPs; public sector economic work; government roles in energy; data centres (a field cutting across the others, mapped 12-28); climatech; infrastructure capital; modelling outside energy; energy project finance. The unsearched three are **government energy, climatech and infrastructure capital**.
 
-**State of the board:**
-- **4 applications, all silent.** OPC and Energix Project Finance at 13 days, Bank of Israel and Altura sent 12-27
-- **4 connections sent 12-27 and 12-28**: Omri Naftali (Altura), Ayelet Elbaz (renewables headhunter, whose clients include Enlight, Nofar and Volta Solar), Doral, and Itamar Levin (Head of Economics and Operations at Ellomay)
-- **1 to apply: Ministry of Finance**, Accountant General, junior economist pool. **Deadline 2027-01-15.** No experience requirement at all. Omri's call is to find a contact there before applying
-- **1 warm thread**: IDI, follow-up sent 12-27
-- Nothing left unsent
+**State of the board (patched 01-01):**
+- **Altura is the lead item.** HR interview passed 2026-12-31. Next: an Excel home task, then Oded (partner), then Amnon. HR named 12-13k gross; Omri countered with the researched 14-16k range
+- **4 applications, 2 silent 17 days (OPC, Energix Project Finance), 1 silent 5 days (Bank of Israel)**
+- **Bank Hapoalim project finance (Iftach Assael) -- CV sent 12-31.** Direction 7, infrastructure capital, surfaced from his own LinkedIn post; he asked for the CV directly
+- **Enlight data-centre analyst (Naor Kanfi)** -- friendly, said he's busy, asked for a reminder the week of 2027-01-05. The PMO role itself is out (asks 7 years); the ask is an analyst seat and a contact inside the data-centre team
+- **Avigail (BOI, public-sector channel)** gave Omri a contact (Noam, Markets Division) -- not yet called. Separately, **a BOI student is connecting Omri to a full-time Markets Division economist** -- a further-along thread than Noam, opened 12-31
+- **Connections sent 12-27/28**: Omri Naftali (Altura), Ayelet Elbaz (renewables headhunter), Doral, Itamar Levin (Ellomay)
+- **1 to apply: Ministry of Finance**, Accountant General, junior economist pool. **Deadline 2027-01-15.** No experience requirement at all. Contact-first, none back yet
+- **1 warm thread**: IDI, follow-up sent 12-27, no reply recorded
 
-**This week:** Career Week has one event left that matters, the **12-30 alumni roundtable in person**, with Enlight's project development manager in the room and a CV review desk that needs a printed copy. The Israeli market reopens 2027-01-05.
+**This week:** Sun 01-03 LinkedIn workshop closes Career Week. The Israeli market reopens 2027-01-05 -- worth a check-in on the two 17-day-silent applications once it does.
 
 **Reichman career centre 1:1, 2027-01-27 10:00**, on the calendar. Demoted from main channel to a kept appointment, since four weeks out is too far to sequence a fast search around. CV still owed to Vered Danziger by 01-26.
 

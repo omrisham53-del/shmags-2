@@ -75,24 +75,48 @@ BASE_SECONDS, INCREMENT_SECONDS = _parse_time_control()
 # case everything lands in an output/ folder next to these scripts, created
 # on demand -- so a freshly-downloaded copy writes somewhere sensible with
 # zero configuration. "output_dir" in config.json overrides both.
+_IN_REPO = False
+
+
 def _resolve_output_dir():
+    global _IN_REPO
     configured = _cfg.get("output_dir")
     if configured:
         return Path(configured).expanduser()
     in_repo = Path(__file__).resolve().parents[2] / "projects" / "chess"
     if in_repo.is_dir():
+        _IN_REPO = True
         return in_repo
     return Path(__file__).parent / "output"
 
 
 OUTPUT_DIR = _resolve_output_dir()
 
+# Only meaningful inside the SHMAGS 2 repo, where projects/chess/ is split
+# into blunderbook/ (the public product's build artifacts) and game-review/
+# (Omri's own rating/game-review content) -- 2027-01-01 system check. A
+# standalone downloaded copy has no such split and everything stays flat in
+# its own output/ folder, which is also what "output_dir" overrides to.
+_SUBFOLDER_BY_FILENAME = {
+    "engine-analysis-report.md": "game-review",
+    "clock-patterns-report.md": "game-review",
+    "clock-analysis-report.md": "game-review",
+    "concept-log.md": "game-review",
+    "drill-set.json": "blunderbook",
+    "drill-board.html": "blunderbook",
+}
+
 
 def output_path(filename: str) -> Path:
     """A writable path for one generated file, creating the output folder the
     first time anything needs it."""
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    return OUTPUT_DIR / filename
+    base = OUTPUT_DIR
+    if _IN_REPO:
+        subfolder = _SUBFOLDER_BY_FILENAME.get(filename)
+        if subfolder:
+            base = OUTPUT_DIR / subfolder
+    base.mkdir(parents=True, exist_ok=True)
+    return base / filename
 
 
 _SETUP_HINT = (

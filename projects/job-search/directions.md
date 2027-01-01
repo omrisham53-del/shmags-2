@@ -2,7 +2,7 @@
 
 **What this file is:** the answer to "which directions am I searching, and where does each one stand." Role-level status lives in [tracker.md](tracker.md). Market and company movement lives in [market.md](market.md). The reasoning behind the whole direction lives in [career-direction.md](career-direction.md).
 
-**Built 2026-12-28**, replacing [target-map.md](target-map.md), which is kept as a superseded record rather than deleted. Organised by **employer type**, Omri's call on 12-28 when offered a re-sort by experience bar and own-and-present instead. Those two fields are carried as columns inside this structure, because they are what actually predicted which roles were worth applying to.
+**Built 2026-12-28**, replacing [target-map.md](../../archives/job-search-superseded-2026/target-map.md), which is kept as a superseded record rather than deleted. Organised by **employer type**, Omri's call on 12-28 when offered a re-sort by experience bar and own-and-present instead. Those two fields are carried as columns inside this structure, because they are what actually predicted which roles were worth applying to.
 
 ---
 

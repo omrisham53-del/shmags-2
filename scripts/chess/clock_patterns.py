@@ -558,7 +558,7 @@ def main():
         out.write_text(
             "# Clock-usage patterns\n\n"
             "Archive-wide timing patterns -- goes beyond a single game's longest/fastest move. "
-            "See `scripts/chess/clock_patterns.py` and `projects/chess/learning-system-plan.md` M0.\n\n"
+            "See `scripts/chess/clock_patterns.py` and `projects/chess/blunderbook/learning-system-plan.md` M0.\n\n"
             f"{report}\n",
             encoding="utf-8",
         )

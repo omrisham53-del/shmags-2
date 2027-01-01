@@ -1,6 +1,6 @@
 """
 Six detectors over the engine evaluations M1 produces, joined against M0's
-clock data. See projects/chess/learning-system-plan.md M1.
+clock data. See projects/chess/blunderbook/learning-system-plan.md M1.
 
 What goes wrong in your own moves:
 

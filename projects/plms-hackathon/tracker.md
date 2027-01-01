@@ -54,9 +54,9 @@ If Oct 20 slips, cut the third specialist immediately rather than compressing th
 
 ---
 
-## Eligibility checklist (pass/fail, not polish)
+## Eligibility checklist (pass/fail, not polish) -- HISTORICAL, not live while parked
 
-More hackathon entries die here than on code quality.
+More hackathon entries die here than on code quality. None of this is actionable now -- the submission window closed 2026-10-27.
 
 - [ ] Public GitHub repo
 - [ ] Demo video **under 2:00**, public URL (YouTube/Vimeo)
@@ -83,15 +83,17 @@ The 2-minute video rests entirely on this, so the match is designed, not random.
 
 ---
 
-## Open items
+## Open items -- HISTORICAL (pre-deadline), not a live backlog
+
+Everything below was relevant only while the hackathon was live. Not being worked, not due anywhere. The one item that still matters if this project ever un-parks: the Anthropic API key (`hotake`) expired 2026-11-20 and needs rotating before any live-LLM test.
 
 | Item | Owner | Status |
 |---|---|---|
-| Check Azure credits inside Innovation Studio | Omri | **Blocking-ish, Oct 20.** If none, Foundry inference is out of pocket; the provider interface makes falling back a 10-minute job |
-| Clive's personality specifics (voice, verbal tics, how rude) | Omri | 10-minute call on build day, better made with the thing in front of him |
-| LinkedIn post text | Omri | Deliberately deferred to Oct 25-27, after the build |
-| Lift global rules (AI Kill List, comms style, identity) to user-level CLAUDE.md | Omri + Claude | Not started. Logged in `projects/claude-code-lessons/tracker.md` |
-| Anthropic API key `hotake` expires **2026-11-20 (UTC)** | Omri | Confirmed from the Console email 2026-11-13. After expiry every request with that key gets an authentication error. Fix: create a new key in the Anthropic Console, update HoTake's local env var, delete the old key. Only the live-LLM path is affected, the fallback path needs no key. Not urgent while HoTake is parked, but rotate before the first live test. |
+| Check Azure credits inside Innovation Studio | Omri | Moot -- never submitted |
+| Clive's personality specifics (voice, verbal tics, how rude) | Omri | Moot -- never submitted |
+| LinkedIn post text (about the hackathon entry) | Omri | Moot -- never submitted |
+| Lift global rules (AI Kill List, comms style, identity) to user-level CLAUDE.md | Omri + Claude | Still genuinely open, unrelated to the hackathon. Logged in `projects/claude-code-lessons/tracker.md` |
+| Anthropic API key `hotake` expired **2026-11-20 (UTC)** | Omri | Still open. Rotate before any live-LLM test, whenever this project un-parks. |
 
 ---
 

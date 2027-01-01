@@ -2,8 +2,7 @@ Run Omri's weekly review. This is the cleanup + reconcile ritual that keeps the 
 
 ## 1. Reconcile today.md
 
-- Read `today.md`. Move any items in "Today's Completed" that are from a past date into a dated "Recent Work" section, and clear "Today's Completed".
-- If "Recent Work" has grown beyond the last ~3 dates, move the oldest blocks into `archives/today-log-YYYY.md` (append, create if missing). today.md should stay a live dashboard, not a journal.
+- Read `today.md`. If "Today's Completed" has items from a past date, clear it -- today.md holds only Current Priority, This Week's Focus, and today's own completed items. It does not hold a narrative history (that belongs in the relevant project tracker, or `decisions/log.md` if it was a real decision). If you find a "Recent Work" block that predates this rule, that's a one-time migration: check each item against the ownership model (status -> its project's tracker; a real decision -> `decisions/log.md`) and remove it from today.md once moved, rather than archiving it wholesale.
 
 ## 2. Priorities re-derivation (not a status patch)
 
@@ -17,7 +16,7 @@ This replaces a simple "does this still look right" skim. The failure mode this 
 
 ## 3. Deadline radar
 
-- Read `projects/university/tracker.md`, `projects/job-search/tracker.md`, `context/goals.md`, and today.md.
+- Read `projects/job-search/tracker.md`, `context/goals.md`, and today.md. (University and energy-program are both finished and archived -- no live deadlines there.)
 - List every dated deadline. Flag: (a) anything past-due still marked open, (b) anything due within 7 days, (c) any goal milestone whose date has slipped.
 - Convert relative dates to absolute against today's date.
 
@@ -28,14 +27,15 @@ This replaces a simple "does this still look right" skim. The failure mode this 
 - If the tracker/current-priorities.md indicates the search is paused/deprioritized (e.g. for travel), skip nudging entirely and just note the pause is still in effect — don't manufacture urgency around a deliberately paused search.
 - Do not draft or send anything. Just surface the list.
 
-## 5. Stale-automation sweep (the anti-cruft check)
+## 5. Stale-automation sweep (the anti-cruft check, persistent)
 
-This is the step that prevents the mess this ritual was built to fix.
+This is the step that prevents the mess this ritual was built to fix. It has a memory now -- `reviews/open-issues.md` -- so it stops re-discovering the same dead script three times with nobody ever fixing it.
 
-- Check `scripts/`, `.claude/skills/`, `.claude/commands/`, and `.claude/agents/` against how they're actually described/used.
-- Flag anything that looks abandoned: a script that hasn't run (check git log for its last real commit vs "chore" noise), a skill with no recent invocation, duplicate artifacts (e.g. a `.py` and a `.md` doing the same job), empty folders.
-- Cross-check the memory index `C:\Users\User\.claude\projects\c-------Shmags-2\memory\MEMORY.md`: flag any memory that describes a system that no longer exists.
-- Report flags as a checklist. Do NOT archive anything without confirming with Omri first (except obvious no-brainers like clearing a completed today.md item).
+- Read `reviews/open-issues.md` first. For every row marked OPEN, check it against current state: has it actually been fixed since it was logged? If yes, flip it to `RESOLVED (YYYY-MM-DD)`. If no, leave the row exactly as it is -- do not re-describe or re-word an unresolved item, that's what created the repeat-flagging problem in the first place.
+- Then do a fresh sweep for genuinely new findings: check `scripts/`, `.claude/skills/`, `.claude/commands/`, `.claude/agents/`, and `projects/*/` against the folder map and how they're actually used. Flag anything abandoned (a script that hasn't run, a skill with no recent invocation, duplicate artifacts, empty or orphaned folders, a finished project still sitting in `projects/` instead of `archives/`, a `context/` file describing a state that no longer holds).
+- Cross-check the memory index `C:\Users\User\.claude\projects\c-------Shmags-2\memory\MEMORY.md`: flag any memory describing a system that no longer exists.
+- Append only the genuinely new findings to `reviews/open-issues.md` as new OPEN rows (with today's date). Do not touch rows that already exist and are unchanged.
+- This step reads and writes the ledger file directly -- that's a safe, reversible text edit, not an archive/delete action. Do NOT archive, delete, or rewrite any other file without confirming with Omri first (except the today.md "Today's Completed" clear, which is a no-brainer).
 
 ## 6. Report
 
@@ -45,9 +45,9 @@ Output a tight review, skipping empty sections:
 - **PRIORITIES:** stalled/dead priorities, possible missing priorities, character mismatches (see step 2) -- this is a standing flag list, not a rewrite
 - **DEADLINES:** past-due / due-soon / slipping (each with a date)
 - **FOLLOW-UPS:** stale applications worth a nudge (skip if search is paused)
-- **CRUFT FLAGGED:** anything to archive, with a one-line why each (ask before acting)
+- **CRUFT FLAGGED:** from `reviews/open-issues.md` -- how many rows resolved this run, the still-OPEN rows (one line each), and any genuinely new ones just added. Do not repeat the full history, just the current state of the ledger.
 
-Then ask which flagged cruft to archive, and stop.
+Then ask which still-open cruft to act on, and stop.
 
 ## Style
 

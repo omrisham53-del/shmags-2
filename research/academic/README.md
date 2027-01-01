@@ -22,7 +22,7 @@ academic/
 2. **Document sources** as you find them in `sources.md` (save DOI links)
 3. **Verify data** against peer-reviewed research in `data-verification.md`
 4. **Keep notes** on key findings, concepts, and connections
-5. **Save final work** to projects/university/notes/ with bibliography
+5. **Save final work** to `archives/university/notes/` with bibliography (degree complete as of 2026-08; this folder is now dormant unless further study happens)
 
 ## File Naming
 

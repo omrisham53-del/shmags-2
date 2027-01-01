@@ -5,6 +5,8 @@ description: Write university assignments from research notes. Trigger whenever 
 
 # Assignment Writer
 
+**Dormant as of 2027-01-01.** Omri's Reichman degree is complete, so this has no active trigger right now. Kept deliberately for two likely futures: document-writing tasks at his next job, and a future MA. Before reusing it in either context, check every reference below to `projects/university/...` (now `archives/university/...`) and the AI-disclosure template -- those are Reichman-specific wiring and will need adapting to whatever the new context actually is, not assumed to still apply.
+
 Produces a complete, submission-ready university assignment draft from existing research notes. Follows Omri's documented style conventions and handles both Hebrew (RTL) and English assignments.
 
 ---

@@ -1,5 +1,26 @@
 # Goals & Milestones
 
+**Q1 2027 (set 2027-01-01)**
+
+## Q1 Goal 1: Start a new full-time job
+- The finish line is an accepted offer and a start date, not just "applications in motion."
+- Live board going in: Altura (HR passed, next is the Excel home task then Oded), Bank of Israel (applied, silent 5 days), OPC and Energix Project Finance (applied, silent 17 days), Bank Hapoalim project finance via Iftach Assael (CV sent), Enlight data-centre analyst via Naor Kanfi (friendly, needs a reminder week of 01-05), Ministry of Finance Accountant General pool (deadline 01-15, contact-first, no contact yet).
+- Strategy carried over from Q4: connections before applications, cast wide and screen at the application decision.
+
+## Q1 Goal 2: Chess review cadence, at least once a week
+- Not a rating target and not a games-analyzed count -- the goal is the habit: run `/chess-review` at least once every week, all 13 weeks of the quarter.
+- `projects/chess/study-log.md` has been stalled since 2026-11-28; this restarts it.
+- Rating is expected to follow from the review habit rather than being chased directly, per the Q4 finding that the real gap was review, not play.
+
+## Q1 Goal 3 (this week, not the quarter): Ship the Blunderbook LinkedIn post
+- Due this week (by 2027-01-08). Omri's own framing: it's taking too long for a project that's already a working, public product.
+- Still owed before posting: the conversion-drills explanation held over from 2026-12-06, and the setup questionnaire flow.
+
+## HoTake: parked, no Q1 goal
+- On hold for now, by Omri's explicit call. Not part of this quarter's scope. API key (`hotake`) still expired since 2026-11-20 -- irrelevant while parked.
+
+---
+
 **Q4 2026 (set 2026-11-13, revised 2026-12-12)**
 
 **Revision 2026-12-12:** the return date is now fixed -- Omri flies home on 2026-12-22, so Q4 ends with him in Israel. Two changes follow. The job search no longer waits for Goal 1 to complete; both run in parallel for the ten days left abroad, because the two feed each other and Israeli hiring goes quiet over the last week of December. And Goal 2's 36-game target is formally conceded rather than carried as if it were still live.

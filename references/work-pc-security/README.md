@@ -1,5 +1,7 @@
 # Work-PC Security Kit for Claude Code
 
+**Currently dormant, not installed.** Work went online-only as of 2026-06-02 (decided in `decisions/log.md`), so Claude Code on the work PC runs in an isolated cloud sandbox that can't touch the physical machine -- this kit's threat model doesn't apply there. Kept here, not archived, because it's genuinely reusable if desktop Claude Code on the work PC is ever used again.
+
 Purpose: make sure Claude Code on the work computer cannot leak client data or
 damage the machine, without me having to manually inspect every command. This is
 the deterministic safety layer we decided on instead of a "guardian agent" (an

@@ -1,7 +1,7 @@
 """
 Bakes drill-set.json into a single self-contained HTML page: no live engine,
 no external libraries, no network calls at runtime. Works offline, on bad
-wifi, from any device. See projects/chess/learning-system-plan.md M3.
+wifi, from any device. See projects/chess/blunderbook/learning-system-plan.md M3.
 
 Drill clock: a stopwatch, not a countdown, and never a forced cutoff. It
 counts up from the moment a drill loads and never ends the drill itself.

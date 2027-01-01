@@ -46,8 +46,7 @@
 ## Daily Work Blocks (Suggested)
 
 **Morning Block 1 (9:00-10:30 AM):** Most demanding work
-- University assignments
-- Job search deep work
+- Job search deep work (applications, outreach, interview prep)
 - Analysis/writing that needs focus
 
 **Morning Block 2 (10:45-12:15 PM):** Continued focused work
@@ -60,8 +59,7 @@
 - Eat properly
 
 **Afternoon Block 3 (1:00-2:30 PM):** Medium-demand work
-- Project work
-- D&D prep
+- Project work (chess/Blunderbook, etc.)
 - Administrative tasks
 
 **Afternoon Block 4 (2:45-4:15 PM):** Lighter/varied work
@@ -80,7 +78,7 @@
 - [ ] Update `today.md` with what got done
 - [ ] Move incomplete items to tomorrow's priorities
 - [ ] Note any blockers or issues
-- [ ] Update relevant project status files (university, job-search, etc.)
+- [ ] Update the relevant project's `tracker.md` -- nowhere else (see CLAUDE.md "Keep the System Coherent")
 - [ ] Close all work files
 - [ ] Clear desk/close laptop
 - [ ] Mental note: Done for the day
@@ -91,12 +89,9 @@
 
 ## Weekly Review (Friday afternoon, 30 min)
 
-- [ ] Review week's priorities vs. what got done
-- [ ] Update `context/current-priorities.md` for next week
-- [ ] Check all project status files (university, job-search, energy-program)
+- [ ] Run `/weekly-review` (see its own cadence and the persistent `reviews/open-issues.md` ledger)
 - [ ] Note learnings or patterns
 - [ ] Plan next week's focus
-- [ ] Update `CLAUDE.md` context if priorities shifted
 
 ---
 
@@ -130,9 +125,7 @@
 - End of day: 15 min before closing
 
 **Respond quickly to:**
-- Daniel (EcoTraders work - manager priority)
-- University deadlines/announcements
-- Job search opportunities
+- Job search opportunities and live interview threads (see `projects/job-search/tracker.md`)
 
 **Batch respond to:**
 - LinkedIn messages
@@ -191,9 +184,9 @@
 
 ## Tracking Progress
 
-See: `projects/university/tracker.md` for assignment deadlines
 See: `projects/job-search/tracker.md` for job search tasks
-See: `context/current-priorities.md` for quarterly focus
+See: `context/current-priorities.md` for the alive/dead index
+See: `context/goals.md` for quarterly commitments
 See: `today.md` for daily focus
 
 ---

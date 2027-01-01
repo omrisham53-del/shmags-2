@@ -1,7 +1,7 @@
 """
 Local SQLite store for the chess learning system. Everything downstream
 (fetch, clock analysis, engine detectors, drills) reads and writes through
-this -- see projects/chess/learning-system-plan.md M0.
+this -- see projects/chess/blunderbook/learning-system-plan.md M0.
 """
 
 import sqlite3

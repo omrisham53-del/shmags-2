@@ -181,7 +181,7 @@ Ship Blunderbook and the LinkedIn post behind it. It is the only thing that make
 - [x] **Blunderbook goes on the portfolio and into the CV Projects section, once finished.** Supersedes the 2026-11-24 call to reserve it for LinkedIn. This makes shipping Blunderbook a job-search dependency, not a parallel hobby
 - [x] **Newsletter re-subscribed**, confirmed
 - [x] **AI-tooling work ruled out permanently**, including as paid short-term work. Not his direction
-- [ ] **Advising application drafted** at [probably-good-application.md](probably-good-application.md) -- the form is JavaScript-rendered so it needs Omri to paste and submit
+- [ ] **Advising application drafted** at [probably-good-application.md](probably-good/probably-good-application.md) -- the form is JavaScript-rendered so it needs Omri to paste and submit
 
 **Still owed**
 

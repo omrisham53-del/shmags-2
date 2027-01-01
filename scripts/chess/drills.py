@@ -1,6 +1,6 @@
 """
 M3 drill generator: builds a drill set as JSON from three sources, shuffled
-together. See projects/chess/learning-system-plan.md M3.
+together. See projects/chess/blunderbook/learning-system-plan.md M3.
 
 The mixing is the mechanism, not a convenience (rule 2 and 3 of the four
 hard training rules): every Lichess puzzle is by construction solvable,
@@ -30,7 +30,7 @@ any given drill session. Always frame it explicitly as "in the real game,
 X was played" -- never as present-tense feedback on "you".
 
 Usage:
-    python scripts/chess/drills.py --write    # writes projects/chess/drill-set.json
+    python scripts/chess/drills.py --write    # writes projects/chess/blunderbook/drill-set.json
 """
 
 import argparse

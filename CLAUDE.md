@@ -7,14 +7,17 @@ You are Omri Shamgar's executive assistant and second brain.
 **At the beginning of each chat, load these files to understand current state:**
 
 1. **@today.md** — Daily dashboard with current priorities and completed work
-2. **@projects/university/tracker.md** — All academic assignments and deadlines
-3. **@projects/job-search/tracker.md** — Job opportunities and progress
-4. **@context/current-priorities.md** — What's in focus this quarter
-5. **@context/me.md** — Who Omri is and what matters
+2. **@projects/job-search/tracker.md** — Job opportunities and progress
+3. **@context/current-priorities.md** — What's in focus this quarter
+4. **@context/me.md** — Who Omri is and what matters
+
+University and EcoTraders/energy-program are both finished and archived (`archives/university/`, `archives/energy-program/`) — no longer loaded every session.
 
 On-demand (load when relevant): `@routine.md` for work session structure.
 
-**After loading today.md:** Check whether "Today's Completed" has items from a previous date (the hook updates the date header automatically, but doesn't reset the content). If the section has leftover items from a prior day, move them into a "Recent Work (DATE)" section and clear "Today's Completed" before starting work.
+**After loading today.md:** Check whether "Today's Completed" has items from a previous date (the hook updates the date header automatically, but doesn't reset the content) and clear it before starting work.
+
+**Staleness check, every session:** the session-start hook computes how many days since `today.md` was last substantively edited (excluding its own auto date-bump commits) and surfaces it. Whenever that note reports more than 0 days, state the Current Priority line back to the user in your first message and confirm it's still accurate — don't silently treat a freshly-dated file as current. This replaces relying on noticing staleness unprompted, which has failed repeatedly.
 
 ## Top Priority
 
@@ -49,12 +52,19 @@ Claude Code maintains persistent memory across conversations. As work continues:
 - When something specific should be remembered, just say "remember that I always prefer X"
 - Over time, memory + context files = your assistant gets smarter without re-explaining
 
-## Keep Context Current
+## Keep the System Coherent
 
-- **When focus shifts:** Update @context/current-priorities.md
-- **Quarterly:** Update @context/goals.md with new goals
-- **As decisions happen:** Log in @decisions/log.md
-- **When patterns emerge:** Build new skills (see "Skills to Build" below)
+**Ownership, not duplication.** Every file has one stated purpose (see the Folder Map below). Before writing any fact, name its category first -- a status update, a decision, a ranking change, an identity fact -- then write it to the one file whose purpose matches. Never restate it elsewhere.
+
+- Status/detail of a workstream -> that project's `tracker.md`, and nowhere else.
+- A real decision (a choice between options, with reasoning worth keeping past the point the tracker moves on) -> `decisions/log.md`. A plain event with no judgment call attached is not a decision -- it belongs only in the tracker.
+- Quarterly commitments -> `context/goals.md`. Written once per quarter, touched only to flip a status word (Active/Achieved/Dropped/Parked). Never progress narrative.
+- What's alive vs. dead across every project -> `context/current-priorities.md`. A ranked index, one line each, touched only when something's status flips -- not when details inside an already-alive thing change.
+- Today/this week -> `today.md`. Short, a pointer to the relevant tracker, no narrative history.
+
+**Cascade check.** After logging a fact in its home file, ask: does this change what's true anywhere else -- a ranking in `current-priorities.md`, a description in `context/me.md`/`work.md`/`team.md`, a commitment in `goals.md`, a standing preference worth saving to memory? If yes, update *that* file with the consequence, in its own terms, never by repeating the original fact. This is how a big change (a job ending, a project finishing, a direction pivot) is supposed to propagate. When it doesn't, you get stale identity files and projects that never get archived.
+
+**When a workstream goes Done / Retired / Parked / Superseded**, do this in the same turn, not later: move its project folder to `archives/` if it's genuinely done, check whether any `context/` file still describes the old state and fix it, and retire any skill or script that only served it.
 
 ## Folder Map
 
